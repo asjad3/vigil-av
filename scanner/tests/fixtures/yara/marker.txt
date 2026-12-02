@@ -1,0 +1,1 @@
+this file contains VIGIL-TEST-MARKER-7f3a for the yara test

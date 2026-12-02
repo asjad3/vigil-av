@@ -1,0 +1,30 @@
+# Vigil
+
+Vigil is a small AI-assisted antivirus for a student infosec project. **ClamAV** does the file
+scanning; a **Rust CLI (`vigil`)** compiles a human-readable threat file, `vulnerabilities.md`, into
+ClamAV signatures and adds npm supply-chain and IOC checks; a **Python updater** refreshes that file
+3x/day from OSV, GitHub advisories and (optionally) abuse.ch, while a **Hermes Agent** skill does one
+cheap LLM web-search pass whose findings always land as *unverified* (reported as SUSPICIOUS).
+
+## Quickstart
+```bash
+# 1. ClamAV (+ signatures)
+brew install clamav && freshclam          # Debian/Ubuntu: sudo apt install clamav && sudo freshclam
+
+# 2. Build and scan
+cd scanner && cargo build --release && cd ..
+./scanner/target/release/vigil scan <path>        # add --json for machine output
+
+# 3. Refresh threat intel (needs uv: https://docs.astral.sh/uv/)
+cd updater && uv run python -m vigil_updater run --dry-run   # preview; drop the flag to write
+uv run python -m vigil_updater run --commit                  # write + git commit
+uv run pytest -q                                             # offline tests
+cd ..
+# optional env: GITHUB_TOKEN (rate limit), ABUSECH_AUTH_KEY (MalwareBazaar/URLhaus), VIGIL_BIN
+
+# 4. Schedule it
+#   Hermes Agent (cron + LLM scout): see hermes/README.md
+#   Plain cron: scripts/crontab.example      GitHub Actions: .github/workflows/update-intel.yml
+```
+
+Design, the `vulnerabilities.md` schema and the component contracts: [ARCHITECTURE.md](ARCHITECTURE.md).

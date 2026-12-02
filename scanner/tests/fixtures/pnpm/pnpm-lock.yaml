@@ -1,0 +1,18 @@
+lockfileVersion: '9.0'
+
+importers:
+  .:
+    dependencies:
+      vigil-test-malicious-pkg:
+        specifier: ^6.6.6
+        version: 6.6.6
+
+packages:
+  left-pad@1.3.0:
+    resolution: {integrity: sha512-abc}
+  vigil-test-malicious-pkg@6.6.6:
+    resolution: {integrity: sha512-def}
+
+snapshots:
+  left-pad@1.3.0: {}
+  vigil-test-malicious-pkg@6.6.6: {}

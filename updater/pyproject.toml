@@ -1,0 +1,19 @@
+[project]
+name = "vigil-updater"
+version = "0.1.0"
+description = "Threat-intel updater for Vigil: refreshes vulnerabilities.md (schema v1) from OSV, GHSA and abuse.ch"
+requires-python = ">=3.11"
+dependencies = ["httpx>=0.27"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["vigil_updater"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

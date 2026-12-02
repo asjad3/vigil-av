@@ -1,0 +1,5 @@
+{"id": "MAL-2026-16355", "summary": "Malicious code in gemini-computer-use (npm)", "aliases": ["GHSA-779j-fq44-c9v8"],
+ "modified": "2026-12-02T12:45:07.333881673Z", "published": "2026-12-01T10:00:00Z",
+ "affected": [{"package": {"name": "gemini-computer-use", "ecosystem": "npm", "purl": "pkg:npm/gemini-computer-use"},
+   "ranges": [{"type": "SEMVER", "events": [{"introduced": "0"}]}],
+   "versions": ["0.1.2", "0.4.3", "0.4.5", "0.2.4", "0.10.0", "0.2.3"]}]}

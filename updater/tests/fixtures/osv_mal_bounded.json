@@ -1,0 +1,5 @@
+{"id": "MAL-2026-19224", "summary": "Malicious code in legit-lib (npm)",
+ "modified": "2026-12-02T12:45:07.33475882Z",
+ "affected": [{"package": {"name": "legit-lib", "ecosystem": "npm"},
+   "ranges": [{"type": "SEMVER", "events": [{"introduced": "1.0.0"}, {"fixed": "1.0.2"}]}]},
+  {"package": {"name": "pypi-thing", "ecosystem": "PyPI"}, "versions": ["1.0"]}]}

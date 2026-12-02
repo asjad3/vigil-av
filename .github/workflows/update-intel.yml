@@ -1,0 +1,37 @@
+name: update-intel
+
+on:
+  schedule:
+    - cron: "0 3,11,19 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-intel
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build vigil (validate gate)
+        run: cargo build --release --manifest-path scanner/Cargo.toml
+
+      - uses: astral-sh/setup-uv@v6
+
+      - name: Refresh intel and commit
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ABUSECH_AUTH_KEY: ${{ secrets.ABUSECH_AUTH_KEY }}
+          VIGIL_BIN: ${{ github.workspace }}/scanner/target/release/vigil
+        run: |
+          git config user.name "vigil-updater[bot]"
+          git config user.email "vigil-updater@users.noreply.github.com"
+          uv run --project updater python -m vigil_updater run --commit
+
+      - name: Push
+        run: git push || (git pull --rebase && git push)

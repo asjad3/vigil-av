@@ -1,0 +1,4 @@
+{"id": "MAL-2026-20962", "summary": "Malicious code in remote-harness-mcp (npm)", "aliases": ["GHSA-6j9r-p7q3-pvv7"],
+ "modified": "2026-12-02T12:45:07.528220083Z",
+ "affected": [{"package": {"name": "remote-harness-mcp", "ecosystem": "npm", "purl": "pkg:npm/remote-harness-mcp"},
+   "ranges": [{"type": "SEMVER", "events": [{"introduced": "0"}]}]}]}

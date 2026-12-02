@@ -1,0 +1,13 @@
+# Vigil threat-intel refresh without Hermes or any LLM (3x/day).
+# Install: copy the lines below into `crontab -e`, replacing /ABS/PATH and USER.
+# Prereqs: `cargo build --release` in scanner/ (for the validate gate) and `uv` installed.
+# Cron does not expand $HOME/~ in assignments, so use absolute paths.
+SHELL=/bin/bash
+PATH=/home/USER/.local/bin:/home/USER/.cargo/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin
+# Optional: higher GitHub rate limit, and abuse.ch feeds (MalwareBazaar hashes + URLhaus hosts)
+# GITHUB_TOKEN=ghp_xxx
+# ABUSECH_AUTH_KEY=xxx
+VIGIL_BIN=/ABS/PATH/vigil-av/scanner/target/release/vigil
+
+0 3,11,19 * * * cd /ABS/PATH/vigil-av && uv run --project updater python -m vigil_updater run --commit >> /tmp/vigil-updater.log 2>&1
+# Optional: also publish. Add `&& git push` to the line above if the repo has a remote.

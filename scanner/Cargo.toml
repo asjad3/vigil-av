@@ -1,0 +1,19 @@
+[package]
+name = "vigil"
+version = "0.1.0"
+edition = "2021"
+description = "Vigil: turns vulnerabilities.md into ClamAV signatures plus supply-chain checks"
+publish = false
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+regex = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_yaml = "0.9"
+sha2 = "0.10"
+walkdir = "2"
+
+[dev-dependencies]
+tempfile = "3"
