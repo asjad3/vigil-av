@@ -1,7 +1,7 @@
 ---
 name: vigil-threat-scout
 description: Web-search the last 24h of npm / supply-chain compromise reports and hand them to Vigil's updater as UNVERIFIED threat intel
-version: 1.0.0
+version: 1.1.0
 license: MIT
 metadata:
   hermes:
@@ -28,12 +28,38 @@ Vigil repo root (cron job `--workdir`), so `updater/` is a relative path.
   If the package is a legitimate popular one and affected versions are unknown, skip it (an item
   without `versions` is treated as "all versions").
 
+## Pitfalls & Dead Sources
+- **DuckDuckGo HTML scrape is blocked**: `/html/?q=...` returns a CAPTCHA ("select ducks").
+  Never attempt `curl` or `browser_navigate` against DuckDuckGo — use the model's built-in
+  web search exclusively.
+- **Snyk data feeds are dead**: `/feed.json`, `/feed.xml` both return 404. Do not bother
+  fetching these endpoints. The main site works but has its own bot-protection walls.
+- **npmjs.com uses aggressive Cloudflare bot detection**: `browser_navigate` triggers
+  "Performing security verification". Scraping npm directly will fail. Use web-search
+  queries about specific npm packages instead of trying to load npm pages.
+- **`ossf/malicious-packages` raw URLs may move**: `.json` blobs under that repo can 404
+  without warning. Verify each endpoint exists before relying on it; if it fails, note it
+  as a broken source rather than retrying endlessly.
+- **Vendor blog URLs change often**: Socket, StepSecurity, Aikido article slugs are opaque
+  and shift over time. Always visit the blog index/root page first, find recent entries
+  from the listing, then click through — guessing URL slugs wastes browser navigations.
+- The updater drops items with a missing/non-http source, bad sha256, or bad package/indicator
+  syntax and logs why; that is expected, do not retry with invented data.
+- If `ingest-llm` exits non-zero (validation gate failed), report the error. Do not edit the intel file.
+
 ## Procedure
-1. Search with your model's built-in web search (OpenRouter `:online`; results arrive with citations, there is no separate web tool), max 5 queries, across: Hacker News, X/Twitter posts, Socket, Snyk, StepSecurity, Aikido,
-   GitHub security advisories / `ossf/malicious-packages`. Example queries:
-   `npm package compromised malware last 24 hours`, `npm supply chain attack today`,
-   `malicious npm packages Socket OR Aikido OR StepSecurity`.
-2. Open only the most relevant results and extract indicators.
+1. Use your model's built-in web search (OpenRouter `:online` — results arrive with citations).
+   Max 5 queries. Prioritize sources that actually work in this environment:
+   - **Socket blog** (`socket.dev/blog`) — browse index, click threat-research/npm articles.
+   - **StepSecurity blog** (`stepsecurity.io/blog`) — browse index, click Threat Intel category.
+   - **Aikido research** (`aikido.dev/blog`) — browse index, click relevant articles.
+   - **Hacker News best** (`news.ycombinator.com/best`) — scan for npm/supply-chain stories
+     posted recently. These render fine via browser tools.
+   - **GitHub `ossf/malicious-packages`** — check repo page; if raw blob 404s, skip it.
+   - **Model web search** — fallback for any query where above sites lack content. Example:
+     `npm package compromised malware last 24 hours`, `npm supply chain attack today`.
+2. Open only the most relevant results and extract indicators. Never guess at URL slugs —
+   discover them from a listing/index page.
 3. Write **only** this JSON (no prose, no markdown fences) to `/tmp/vigil-scout.json`:
 
 ```json
@@ -50,11 +76,6 @@ Vigil repo root (cron job `--workdir`), so `updater/` is a relative path.
 4. Ingest (from the repo root):
    `uv run --project updater python -m vigil_updater ingest-llm /tmp/vigil-scout.json --commit && git push -q`
 5. Reply with one line: items found, and what ingest reported (`intel: +N ...` or `no changes`).
-
-## Pitfalls
-- The updater drops items with a missing/non-http source, bad sha256, or bad package/indicator
-  syntax and logs why; that is expected, do not retry with invented data.
-- If `ingest-llm` exits non-zero (validation gate failed), report the error. Do not edit the intel file.
 
 ## Verification
 `git log -1 --stat` shows `vulnerabilities.md` changed (or ingest printed `no changes`).
