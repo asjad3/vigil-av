@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-03T14:00:31Z -->
+<!-- vigil:updated=2026-12-03T16:50:52Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -241,6 +241,30 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | stylesheet-sync-runtime | * | MAL-2026-21043 | https://osv.dev/vulnerability/MAL-2026-21043 | 2026-12-03 | verified |
 | npm | agentbootup | 0.9.0 | GHSA-x2v9-fj3p-gq4q | https://github.com/advisories/GHSA-x2v9-fj3p-gq4q | 2026-12-03 | verified |
 | npm | qadeerxtechxbaileys | * | GHSA-r2j9-vr45-qcx8 | https://github.com/advisories/GHSA-r2j9-vr45-qcx8 | 2026-12-03 | verified |
+| npm | spectral-corsair-lib | * | MAL-2026-21046 | https://osv.dev/vulnerability/MAL-2026-21046 | 2026-12-03 | verified |
+| npm | claude-team-tracker | 1.2.0, 1.2.1, 1.2.2 | MAL-2026-10473 | https://osv.dev/vulnerability/MAL-2026-10473 | 2026-12-03 | verified |
+| npm | oddsockets-react-native | 1.0.0, 1.0.1 | MAL-2026-21047 | https://osv.dev/vulnerability/MAL-2026-21047 | 2026-12-03 | verified |
+| npm | proxy-seller-mcp | 0.1.7 | MAL-2026-10541 | https://osv.dev/vulnerability/MAL-2026-10541 | 2026-12-03 | verified |
+| npm | zwplayer-vue2x | 1.0.35, 1.0.36 | MAL-2026-21048 | https://osv.dev/vulnerability/MAL-2026-21048 | 2026-12-03 | verified |
+| npm | cursed-modules | 1.0.1, 1.0.4, 1.0.5, 1.0.6, 1.0.7, 2.0.0, 9.0.1, 999.0.0, 999.0.1, 999.0.2, 999.0.3, 999.0.4, 999.0.5, 999.0.6, 999.0.7, 999.0.8, 999.0.9, 999.1.0, 999.1.1, 999.1.2 | MAL-2026-6698 | https://osv.dev/vulnerability/MAL-2026-6698 | 2026-12-03 | verified |
+| npm | hadi-jengkol41-miaww | * | MAL-2025-52803 | https://osv.dev/vulnerability/MAL-2025-52803 | 2026-12-03 | verified |
+| npm | bella-tahutek63-miaww | 3.4.1 | MAL-2025-83643 | https://osv.dev/vulnerability/MAL-2025-83643 | 2026-12-03 | verified |
+| npm | citra-lapis66-breki | 2.3.1 | MAL-2025-119193 | https://osv.dev/vulnerability/MAL-2025-119193 | 2026-12-03 | verified |
+| npm | nana-rujak5-breki | 1.2.1 | MAL-2025-122039 | https://osv.dev/vulnerability/MAL-2025-122039 | 2026-12-03 | verified |
+| npm | hanafi-lupis66-breki | 3.2.3 | GHSA-gq72-wmhq-wf7j | https://github.com/advisories/GHSA-gq72-wmhq-wf7j | 2026-12-03 | verified |
+| npm | galih-toge80-breki | 1.3.4 | GHSA-5c8w-qr46-5cc3 | https://github.com/advisories/GHSA-5c8w-qr46-5cc3 | 2026-12-03 | verified |
+| npm | fitri-jamblang68-miaww | 1.1.3 | GHSA-3w8x-v6mc-pq9v | https://github.com/advisories/GHSA-3w8x-v6mc-pq9v | 2026-12-03 | verified |
+| npm | dewanto-nasisayur36-breki | 2.3.4 | GHSA-h6j2-gr3p-2f4r | https://github.com/advisories/GHSA-h6j2-gr3p-2f4r | 2026-12-03 | verified |
+| npm | citra-sambel91-breki | 2.4.3 | GHSA-396g-rwrg-2g8h | https://github.com/advisories/GHSA-396g-rwrg-2g8h | 2026-12-03 | verified |
+| npm | npm-dc-dev | * | GHSA-f3x9-hf7h-mr7g | https://github.com/advisories/GHSA-f3x9-hf7h-mr7g | 2026-12-03 | verified |
+| npm | big-tss | * | GHSA-67vr-mxhp-69wm | https://github.com/advisories/GHSA-67vr-mxhp-69wm | 2026-12-03 | verified |
+| npm | bambang-rendang58-miaww | 1.2.3 | GHSA-q834-9mr6-vjgq | https://github.com/advisories/GHSA-q834-9mr6-vjgq | 2026-12-03 | verified |
+| npm | cursed-modules | * | GHSA-p67f-3v36-cgpf | https://github.com/advisories/GHSA-p67f-3v36-cgpf | 2026-12-03 | verified |
+| npm | proxy-seller-mcp | * | GHSA-hcx6-mrh9-vc22 | https://github.com/advisories/GHSA-hcx6-mrh9-vc22 | 2026-12-03 | verified |
+| npm | confusion-pkg | * | GHSA-9238-xw4m-7xxc | https://github.com/advisories/GHSA-9238-xw4m-7xxc | 2026-12-03 | verified |
+| npm | iter-9-smee | * | GHSA-px7c-42qv-r2q4 | https://github.com/advisories/GHSA-px7c-42qv-r2q4 | 2026-12-03 | verified |
+| npm | corsair-nav | * | GHSA-x2wf-pcrq-c4q5 | https://github.com/advisories/GHSA-x2wf-pcrq-c4q5 | 2026-12-03 | verified |
+| npm | claude-team-tracker | * | GHSA-fvp5-45v4-qm7v | https://github.com/advisories/GHSA-fvp5-45v4-qm7v | 2026-12-03 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
