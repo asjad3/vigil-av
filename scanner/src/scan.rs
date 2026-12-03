@@ -1,11 +1,12 @@
 //! The scan pipeline shared by `vigil scan` and `vigil ui`: ClamAV (or the sha256 fallback),
 //! npm packages, then IOCs.
 use crate::intel::Intel;
+use crate::packages::{self, Skip};
 use crate::report::{self, Finding};
-use crate::{clamav, compile, iocs, packages};
+use crate::{clamav, compile, iocs};
 use anyhow::{bail, Result};
 use std::fs;
-use std::path::{Path, PathBuf};
+use std::path::Path;
 
 pub struct Job<'a> {
     pub path: &'a Path,
@@ -29,7 +30,7 @@ pub fn run(intel: &Intel, job: &Job) -> Result<Outcome> {
     }
     let out = job.out_dir;
     compile::write(intel, out)?;
-    let skip: Vec<PathBuf> = fs::canonicalize(out).into_iter().collect();
+    let skip = Skip::canonical(fs::canonicalize(out).into_iter().collect());
     let mut findings = Vec::new();
     let mut warnings = Vec::new();
 
@@ -49,7 +50,14 @@ pub fn run(intel: &Intel, job: &Job) -> Result<Outcome> {
                 .intel_path
                 .file_name()
                 .map(|n| n.to_string_lossy().into_owned());
-            let dets = clamav::scan(&bin, path, out, db.as_deref(), exclude.as_deref())?;
+            let dets = clamav::scan(
+                &bin,
+                &[path.to_path_buf()],
+                out,
+                db.as_deref(),
+                exclude.as_deref(),
+                &skip,
+            )?;
             findings.extend(clamav::to_findings(dets, intel));
         }
         None => {

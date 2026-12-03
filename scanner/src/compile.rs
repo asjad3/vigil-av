@@ -36,20 +36,31 @@ pub fn render_yar(intel: &Intel) -> String {
         .join("\n")
 }
 
+/// Write `body` to `dir/name` unless it already holds exactly that. Replacing goes through a
+/// temp file and a rename, so a `clamscan` that is loading the database never sees a partial file.
+fn write_if_changed(dir: &Path, name: &str, body: &str) -> Result<()> {
+    let path = dir.join(name);
+    if fs::read_to_string(&path).is_ok_and(|cur| cur == body) {
+        return Ok(());
+    }
+    let tmp = dir.join(format!(".{name}.{}.tmp", std::process::id()));
+    fs::write(&tmp, body).with_context(|| format!("writing {name}"))?;
+    fs::rename(&tmp, &path).with_context(|| format!("writing {name}"))
+}
+
 pub fn write(intel: &Intel, dir: &Path) -> Result<()> {
     fs::create_dir_all(dir).with_context(|| format!("creating {}", dir.display()))?;
-    let w = |name: &str, body: String| -> Result<()> {
-        fs::write(dir.join(name), body).with_context(|| format!("writing {name}"))
-    };
-    w("custom.hsb", render_hsb(intel))?;
-    w("custom.yar", render_yar(intel))?;
-    w(
+    write_if_changed(dir, "custom.hsb", &render_hsb(intel))?;
+    write_if_changed(dir, "custom.yar", &render_yar(intel))?;
+    write_if_changed(
+        dir,
         "packages.json",
-        serde_json::to_string_pretty(&intel.packages)? + "\n",
+        &(serde_json::to_string_pretty(&intel.packages)? + "\n"),
     )?;
-    w(
+    write_if_changed(
+        dir,
         "iocs.json",
-        serde_json::to_string_pretty(&intel.domains)? + "\n",
+        &(serde_json::to_string_pretty(&intel.domains)? + "\n"),
     )?;
     Ok(())
 }
@@ -99,5 +110,25 @@ mod tests {
         assert_eq!(pk[0]["package"], "p");
         assert_eq!(pk[0]["versions"], serde_json::json!(["1.0.0", "2.0.0"]));
         assert_eq!(pk[0]["status"], "verified");
+    }
+
+    #[test]
+    fn rewriting_identical_output_leaves_files_untouched() {
+        let i = intel("X");
+        let dir = tempfile::tempdir().unwrap();
+        write(&i, dir.path()).unwrap();
+        let before = fs::metadata(dir.path().join("custom.hsb"))
+            .unwrap()
+            .modified()
+            .unwrap();
+        std::thread::sleep(std::time::Duration::from_millis(20));
+        write(&i, dir.path()).unwrap();
+        let after = fs::metadata(dir.path().join("custom.hsb"))
+            .unwrap()
+            .modified()
+            .unwrap();
+        assert_eq!(before, after);
+        // No temp files are left behind.
+        assert_eq!(fs::read_dir(dir.path()).unwrap().count(), 4);
     }
 }

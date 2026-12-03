@@ -45,6 +45,7 @@ pub struct DomainRow {
 pub struct YaraRule {
     pub name: String,
     pub source: Option<String>,
+    pub added: Option<String>,
     pub status: Option<Status>,
 }
 
@@ -221,6 +222,7 @@ fn extract_rules(text: &str, start_line: usize) -> Vec<(usize, YaraRule)> {
             .unwrap();
     let status_re = Regex::new(r#"status\s*=\s*"([^"]*)""#).unwrap();
     let source_re = Regex::new(r#"source\s*=\s*"([^"]*)""#).unwrap();
+    let added_re = Regex::new(r#"added\s*=\s*"([^"]*)""#).unwrap();
     let hits: Vec<_> = rule_re.captures_iter(text).collect();
     let mut out = Vec::new();
     for (i, c) in hits.iter().enumerate() {
@@ -235,6 +237,7 @@ fn extract_rules(text: &str, start_line: usize) -> Vec<(usize, YaraRule)> {
             YaraRule {
                 name: c[1].to_string(),
                 source: source_re.captures(body).map(|x| x[1].to_string()),
+                added: added_re.captures(body).map(|x| x[1].to_string()),
                 status: status_re
                     .captures(body)
                     .and_then(|x| chk_status(&x[1]).ok()),

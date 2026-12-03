@@ -11,38 +11,30 @@ use tao::dpi::LogicalSize;
 use tao::event::{Event, StartCause, WindowEvent};
 use tao::event_loop::{ControlFlow, EventLoopBuilder};
 use tao::platform::macos::WindowBuilderExtMacOS;
-use tao::window::{Theme, WindowBuilder};
+use tao::window::WindowBuilder;
+use window_vibrancy::{apply_vibrancy, NSVisualEffectMaterial};
 use wry::{WebView, WebViewBuilder};
 
-type Rgba = (u8, u8, u8, u8);
-/// The page's own backgrounds (`--sk-fill-tertiary` light, `--sk-fill` dark), so the window never flashes white.
-const LIGHT_BG: Rgba = (245, 245, 247, 255);
-const DARK_BG: Rgba = (0, 0, 0, 255);
+/// The window's page always loads from this port when it is free, so `localStorage` survives restarts.
+const PREFERRED_PORT: u16 = 47871;
 
-/// With a transparent title bar the page runs under it, so the host adds an invisible strip
-/// that drags (and, on double-click, zooms) the window. It paints nothing.
-const TITLEBAR_JS: &str = r"
-document.addEventListener('DOMContentLoaded', () => {
-  const bar = document.createElement('div');
-  bar.setAttribute('aria-hidden', 'true');
-  bar.style.cssText = 'position:fixed;top:0;left:0;right:0;height:28px;z-index:2147483647;-webkit-user-select:none';
-  bar.addEventListener('mousedown', (e) => {
-    if (e.button === 0) window.ipc.postMessage(e.detail === 2 ? 'zoom' : 'drag');
-  });
-  document.documentElement.appendChild(bar);
-});
+/// Runs before the page: tells it that it lives in the native window, and handles window dragging.
+/// With a transparent title bar the page runs under it. The page marks its toolbar and the top of
+/// its sidebar with `data-drag`; a press on such an element (but not on a control inside it)
+/// drags the window, and a double-click zooms it. `data-nodrag` opts an element out.
+const INIT_JS: &str = r"
+window.__VIGIL_NATIVE__ = true;
+document.addEventListener('mousedown', (e) => {
+  if (e.button !== 0 || !(e.target instanceof Element)) return;
+  if (!e.target.closest('[data-drag]')) return;
+  if (e.target.closest('button, a, input, select, textarea, label, summary, [role=button], [data-nodrag]')) return;
+  window.ipc.postMessage(e.detail === 2 ? 'zoom' : 'drag');
+}, true);
 ";
 
 enum UserEvent {
     DragWindow,
     ToggleZoom,
-}
-
-fn background(theme: Theme) -> Rgba {
-    match theme {
-        Theme::Dark => DARK_BG,
-        _ => LIGHT_BG,
-    }
 }
 
 /// A Finder-launched app gets a minimal PATH: put Homebrew's (and common user) bin dirs in it so
@@ -149,7 +141,7 @@ pub fn run(intel: Option<PathBuf>) -> Result<()> {
 
 fn start(intel: &Path, home: Option<&Path>) -> Result<()> {
     std::env::set_var("PATH", app_path(std::env::var_os("PATH"), home));
-    let bound = ui::bind(intel, 0)?;
+    let bound = ui::bind_preferring(intel, PREFERRED_PORT)?;
     let port = bound.port();
     let url = format!("http://127.0.0.1:{port}/");
     std::thread::spawn(move || bound.run());
@@ -158,22 +150,21 @@ fn start(intel: &Path, home: Option<&Path>) -> Result<()> {
     let proxy = event_loop.create_proxy();
     let window = WindowBuilder::new()
         .with_title("Vigil")
-        .with_inner_size(LogicalSize::new(720.0, 760.0))
-        .with_min_inner_size(LogicalSize::new(520.0, 560.0))
+        .with_inner_size(LogicalSize::new(1120.0, 740.0))
+        .with_min_inner_size(LogicalSize::new(900.0, 600.0))
         .with_titlebar_transparent(true)
         .with_fullsize_content_view(true)
         .with_title_hidden(true)
+        .with_transparent(true)
         .with_visible(false)
         .build(&event_loop)
         .map_err(|e| anyhow!("cannot create the window: {e}"))?;
-    let bg = background(window.theme());
-    window.set_background_color(Some(bg));
 
     let origin = format!("http://127.0.0.1:{port}/");
     let webview: WebView = WebViewBuilder::new()
         .with_url(&url)
-        .with_background_color(bg)
-        .with_initialization_script(TITLEBAR_JS)
+        .with_transparent(true)
+        .with_initialization_script(INIT_JS)
         .with_navigation_handler(move |to| to.starts_with(&origin))
         .with_ipc_handler(move |req| {
             let ev = if req.body() == "zoom" {
@@ -185,6 +176,13 @@ fn start(intel: &Path, home: Option<&Path>) -> Result<()> {
         })
         .build(&window)
         .map_err(|e| anyhow!("cannot create the web view: {e}"))?;
+    // The native sidebar material shows through the transparent WebView wherever the page leaves
+    // its background clear (the sidebar); the content area paints its own. Applied after the
+    // WebView exists: wry installs the WebView as the window's content view, which would drop an
+    // effect view added earlier.
+    if apply_vibrancy(&window, NSVisualEffectMaterial::Sidebar, None, None).is_err() {
+        window.set_background_color(Some((236, 236, 236, 255))); // plain grey instead
+    }
     window.set_visible(true);
 
     let menu = build_menu()?;
@@ -197,14 +195,6 @@ fn start(intel: &Path, home: Option<&Path>) -> Result<()> {
                 let _ = window.drag_window();
             }
             Event::UserEvent(UserEvent::ToggleZoom) => window.set_maximized(!window.is_maximized()),
-            Event::WindowEvent {
-                event: WindowEvent::ThemeChanged(theme),
-                ..
-            } => {
-                let bg = background(theme);
-                window.set_background_color(Some(bg));
-                let _ = webview.set_background_color(bg);
-            }
             Event::WindowEvent {
                 event: WindowEvent::CloseRequested,
                 ..

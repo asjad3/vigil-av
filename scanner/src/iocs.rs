@@ -1,7 +1,7 @@
 //! IOC stage: literal, case-insensitive search for `## Domains` indicators in hosts/history files
 //! and in package.json install scripts.
 use crate::intel::{severity_for, DomainRow};
-use crate::packages::walk;
+use crate::packages::{walk, Skip};
 use crate::report::Finding;
 use serde_json::Value;
 use std::fs;
@@ -38,12 +38,7 @@ fn finding(row: &DomainRow, path: &Path, detail: String) -> Finding {
     }
 }
 
-pub fn scan(
-    root: &Path,
-    rows: &[DomainRow],
-    text_files: &[PathBuf],
-    skip: &[PathBuf],
-) -> Vec<Finding> {
+pub fn scan(root: &Path, rows: &[DomainRow], text_files: &[PathBuf], skip: &Skip) -> Vec<Finding> {
     let mut out = Vec::new();
     if rows.is_empty() {
         return out;
@@ -136,13 +131,18 @@ mod tests {
             &root,
             &[row("vigil-test-ioc.invalid", Status::Verified)],
             &[],
-            &[],
+            &Skip::default(),
         );
         assert_eq!(f.len(), 1, "{f:?}");
         assert!(f[0].detail.starts_with("scripts.postinstall"));
         assert_eq!(f[0].severity, crate::report::Severity::Malicious);
         // Only install-type scripts count: the `test` script is not searched.
-        let none = scan(&root, &[row("echo ok", Status::Verified)], &[], &[]);
+        let none = scan(
+            &root,
+            &[row("echo ok", Status::Verified)],
+            &[],
+            &Skip::default(),
+        );
         assert!(none.is_empty());
     }
 
@@ -165,7 +165,7 @@ mod tests {
             dir.path(),
             &[row("evil.example.com", Status::Unverified)],
             &[hosts, hist, dir.path().join("missing")],
-            &[],
+            &Skip::default(),
         );
         assert_eq!(f.len(), 2, "{f:?}");
         assert!(f

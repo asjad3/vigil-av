@@ -2,7 +2,7 @@
 //! and a pure-Rust sha256 fallback when ClamAV is unavailable.
 use crate::compile::{self, sig_name};
 use crate::intel::{severity_for, HashRow, Intel};
-use crate::packages::walk;
+use crate::packages::{walk, Skip};
 use crate::report::{Finding, Severity};
 use anyhow::{bail, Context, Result};
 use sha2::{Digest, Sha256};
@@ -11,6 +11,7 @@ use std::fs::{self, File};
 use std::path::{Path, PathBuf};
 use std::process::Command;
 
+#[derive(Debug, PartialEq)]
 pub struct Detection {
     pub path: String,
     pub signature: String,
@@ -49,26 +50,59 @@ pub fn default_db(explicit: Option<&Path>) -> Option<PathBuf> {
     candidates.into_iter().find(|d| has_db_files(d))
 }
 
-fn parse_found(line: &str) -> Option<Detection> {
-    let body = line.trim_end().strip_suffix(" FOUND")?;
-    let (path, sig) = body.rsplit_once(": ")?;
-    Some(Detection {
-        path: path.to_string(),
-        signature: sig.to_string(),
-    })
+/// One line of `clamscan` output (without `--infected`).
+#[derive(Debug, PartialEq)]
+pub enum Line {
+    /// `path: OK` or `path: Empty file`: the file was looked at and is clean.
+    Scanned(String),
+    /// `path: Signature FOUND`.
+    Found(Detection),
+    /// `path: reason. ERROR`: the file could not be scanned.
+    Error(String),
+    Other,
 }
 
-/// `clamscan -r --no-summary --infected -d <default-db> -d <custom> PATH`.
+/// Parse one stdout line. A path may itself contain `: `, so only the fixed suffix is stripped
+/// and a signature name (which never contains `: `) is split off from the right.
+pub fn parse_line(line: &str) -> Line {
+    let l = line.trim_end();
+    if let Some(path) = l
+        .strip_suffix(": OK")
+        .or_else(|| l.strip_suffix(": Empty file"))
+    {
+        return Line::Scanned(path.to_string());
+    }
+    if let Some((path, sig)) = l
+        .strip_suffix(" FOUND")
+        .and_then(|body| body.rsplit_once(": "))
+    {
+        return Line::Found(Detection {
+            path: path.to_string(),
+            signature: sig.to_string(),
+        });
+    }
+    if l.ends_with(" ERROR") {
+        return Line::Error(l.to_string());
+    }
+    Line::Other
+}
+
+/// The `clamscan` command shared by `scan` and the streaming scan engine.
 /// `-d` replaces ClamAV's default DB, so the default dir is passed explicitly when one exists.
-pub fn scan(
+pub fn command(
     clamscan: &Path,
-    target: &Path,
+    targets: &[PathBuf],
     custom_db: &Path,
     default_db: Option<&Path>,
     exclude_file: Option<&str>,
-) -> Result<Vec<Detection>> {
+    skip: &Skip,
+    infected_only: bool,
+) -> Command {
     let mut cmd = Command::new(clamscan);
-    cmd.args(["-r", "--no-summary", "--infected"]);
+    cmd.args(["-r", "--no-summary"]);
+    if infected_only {
+        cmd.arg("--infected");
+    }
     if let Some(d) = default_db {
         cmd.arg("-d").arg(d);
     }
@@ -78,13 +112,37 @@ pub fn scan(
     if let Some(f) = exclude_file {
         cmd.arg(format!("--exclude=(^|/){}$", regex::escape(f)));
     }
-    cmd.arg(target);
-    let out = cmd
-        .output()
-        .with_context(|| format!("running {}", clamscan.display()))?;
+    cmd.args(skip.clam_args());
+    cmd.args(targets);
+    cmd
+}
+
+/// `clamscan -r --no-summary --infected -d <default-db> -d <custom> TARGETS`.
+pub fn scan(
+    clamscan: &Path,
+    targets: &[PathBuf],
+    custom_db: &Path,
+    default_db: Option<&Path>,
+    exclude_file: Option<&str>,
+    skip: &Skip,
+) -> Result<Vec<Detection>> {
+    let out = command(
+        clamscan,
+        targets,
+        custom_db,
+        default_db,
+        exclude_file,
+        skip,
+        true,
+    )
+    .output()
+    .with_context(|| format!("running {}", clamscan.display()))?;
     let dets: Vec<Detection> = String::from_utf8_lossy(&out.stdout)
         .lines()
-        .filter_map(parse_found)
+        .filter_map(|l| match parse_line(l) {
+            Line::Found(d) => Some(d),
+            _ => None,
+        })
         .collect();
     match out.status.code() {
         Some(0) | Some(1) => Ok(dets),
@@ -134,33 +192,46 @@ pub fn to_findings(dets: Vec<Detection>, intel: &Intel) -> Vec<Finding> {
 }
 
 /// Fallback without ClamAV: sha256 every file and match `## Hashes` directly. YARA is not applied.
-pub fn hash_fallback(root: &Path, hashes: &[HashRow], skip: &[PathBuf]) -> Vec<Finding> {
+pub fn hash_fallback(root: &Path, hashes: &[HashRow], skip: &Skip) -> Vec<Finding> {
+    hash_fallback_with(&[root.to_path_buf()], hashes, skip, |_| {})
+}
+
+/// `hash_fallback` over several roots, reporting each file as it is reached.
+pub fn hash_fallback_with(
+    roots: &[PathBuf],
+    hashes: &[HashRow],
+    skip: &Skip,
+    mut on_file: impl FnMut(&Path),
+) -> Vec<Finding> {
     let by_hash: HashMap<&str, &HashRow> = hashes.iter().map(|h| (h.sha256.as_str(), h)).collect();
     let mut out = Vec::new();
-    if by_hash.is_empty() {
-        return out;
-    }
-    for e in walk(root, skip).filter(|e| e.file_type().is_file()) {
-        let Ok(mut f) = File::open(e.path()) else {
-            continue;
-        };
-        let mut hasher = Sha256::new();
-        if std::io::copy(&mut f, &mut hasher).is_err() {
-            continue;
-        }
-        let hex: String = hasher
-            .finalize()
-            .iter()
-            .map(|b| format!("{b:02x}"))
-            .collect();
-        if let Some(h) = by_hash.get(hex.as_str()) {
-            out.push(Finding {
-                kind: "clamav",
-                severity: severity_for(h.status),
-                path: e.path().display().to_string(),
-                detail: format!("{} (sha256 match, built-in matcher)", sig_name(&h.name)),
-                source: Some(h.source.clone()),
-            });
+    for root in roots {
+        for e in walk(root, skip).filter(|e| e.file_type().is_file()) {
+            on_file(e.path());
+            if by_hash.is_empty() {
+                continue;
+            }
+            let Ok(mut f) = File::open(e.path()) else {
+                continue;
+            };
+            let mut hasher = Sha256::new();
+            if std::io::copy(&mut f, &mut hasher).is_err() {
+                continue;
+            }
+            let hex: String = hasher
+                .finalize()
+                .iter()
+                .map(|b| format!("{b:02x}"))
+                .collect();
+            if let Some(h) = by_hash.get(hex.as_str()) {
+                out.push(Finding {
+                    kind: "clamav",
+                    severity: severity_for(h.status),
+                    path: e.path().display().to_string(),
+                    detail: format!("{} (sha256 match, built-in matcher)", sig_name(&h.name)),
+                    source: Some(h.source.clone()),
+                });
+            }
         }
     }
     out
@@ -253,14 +324,55 @@ mod tests {
     use super::*;
     use crate::intel::{parse, Status};
 
+    fn found(path: &str, sig: &str) -> Line {
+        Line::Found(Detection {
+            path: path.into(),
+            signature: sig.into(),
+        })
+    }
+
     #[test]
-    fn parses_found_lines() {
-        let d = parse_found("/tmp/a b/x.txt: Vigil.TEST.UNOFFICIAL FOUND").unwrap();
+    fn parses_ok_and_found_lines() {
         assert_eq!(
-            (d.path.as_str(), d.signature.as_str()),
-            ("/tmp/a b/x.txt", "Vigil.TEST.UNOFFICIAL")
+            parse_line("/tmp/a b/x.txt: OK\n"),
+            Line::Scanned("/tmp/a b/x.txt".into())
         );
-        assert!(parse_found("/tmp/x: OK").is_none());
+        assert_eq!(
+            parse_line("/tmp/a b/x.txt: Vigil.TEST.UNOFFICIAL FOUND"),
+            found("/tmp/a b/x.txt", "Vigil.TEST.UNOFFICIAL")
+        );
+        assert_eq!(
+            parse_line("/tmp/e/empty: Empty file"),
+            Line::Scanned("/tmp/e/empty".into())
+        );
+        assert!(matches!(
+            parse_line("/root/x: lstat() failed: Permission denied. ERROR"),
+            Line::Error(_)
+        ));
+        assert_eq!(parse_line("LibClamAV Warning: something"), Line::Other);
+        assert_eq!(parse_line(""), Line::Other);
+    }
+
+    #[test]
+    fn paths_containing_colon_space_parse_from_the_right() {
+        assert_eq!(
+            parse_line("/tmp/notes: draft: v2.txt: OK"),
+            Line::Scanned("/tmp/notes: draft: v2.txt".into())
+        );
+        assert_eq!(
+            parse_line("/tmp/a: b: c/eicar.com: Win.Test.EICAR_HDB-1 FOUND"),
+            found("/tmp/a: b: c/eicar.com", "Win.Test.EICAR_HDB-1")
+        );
+        // A clean file whose name looks like a detection is still clean ...
+        assert_eq!(
+            parse_line("/tmp/x: Evil FOUND: OK"),
+            Line::Scanned("/tmp/x: Evil FOUND".into())
+        );
+        // ... and an infected file named like a clean one is still infected.
+        assert_eq!(
+            parse_line("/tmp/x: OK: Sig.A FOUND"),
+            found("/tmp/x: OK", "Sig.A")
+        );
     }
 
     fn intel() -> Intel {
@@ -304,7 +416,7 @@ mod tests {
         let (i, e) = parse(&md);
         assert!(e.is_empty(), "{e:?}");
         let root = Path::new(env!("CARGO_MANIFEST_DIR")).join("tests/fixtures");
-        let f = hash_fallback(&root, &i.hashes, &[]);
+        let f = hash_fallback(&root, &i.hashes, &Skip::default());
         assert_eq!(f.len(), 1, "{f:?}");
         assert!(f[0].path.ends_with("hash/sample.txt"));
         assert!(f[0].detail.starts_with("Vigil.TEST.HashSample"));

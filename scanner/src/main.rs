@@ -1,12 +1,17 @@
+mod agent;
 #[cfg(target_os = "macos")]
 mod app;
+mod assets;
 mod clamav;
 mod compile;
+mod engine;
 mod intel;
 mod iocs;
 mod packages;
+mod realtime;
 mod report;
 mod scan;
+mod store;
 mod ui;
 
 use anyhow::{Context, Result};

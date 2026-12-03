@@ -4,17 +4,105 @@ use crate::report::Finding;
 use anyhow::{Context, Result};
 use serde_json::Value;
 use std::collections::{HashMap, HashSet};
+use std::ffi::OsString;
 use std::fs;
 use std::path::{Path, PathBuf};
+use std::sync::atomic::{AtomicBool, Ordering};
+use std::sync::Arc;
 use walkdir::{DirEntry, WalkDir};
 
-/// Walk `root`, skipping directories whose canonical path is in `skip`. Unreadable entries are ignored.
-pub fn walk<'a>(root: &Path, skip: &'a [PathBuf]) -> impl Iterator<Item = DirEntry> + 'a {
+/// Called with each directory a walk enters.
+pub type VisitFn = Arc<dyn Fn(&Path) + Send + Sync>;
+
+/// What a walk leaves out, plus hooks the scan engine uses for cancel and live progress.
+#[derive(Default, Clone)]
+pub struct Skip {
+    /// Directories skipped by canonical path (the CLI uses this for `.vigil`).
+    pub canonical: Vec<PathBuf>,
+    /// Absolute paths skipped by prefix: user exclusions, the quarantine, caches, the trash.
+    pub prefixes: Vec<PathBuf>,
+    /// Directory names skipped at any depth below the root (`.git`).
+    pub names: Vec<OsString>,
+    /// When set, a walk ends as soon as the flag is raised.
+    pub cancel: Option<Arc<AtomicBool>>,
+    /// Called with every directory a walk enters.
+    pub visit: Option<VisitFn>,
+}
+
+impl Skip {
+    pub fn canonical(dirs: Vec<PathBuf>) -> Self {
+        Skip {
+            canonical: dirs,
+            ..Skip::default()
+        }
+    }
+
+    pub fn cancelled(&self) -> bool {
+        self.cancel
+            .as_ref()
+            .is_some_and(|c| c.load(Ordering::Relaxed))
+    }
+
+    fn skips_dir(&self, e: &DirEntry) -> bool {
+        let path = e.path();
+        (e.depth() > 0 && self.names.iter().any(|n| e.file_name() == n.as_os_str()))
+            || self.prefixes.iter().any(|p| path.starts_with(p))
+            || (!self.canonical.is_empty()
+                && path
+                    .canonicalize()
+                    .is_ok_and(|p| self.canonical.contains(&p)))
+    }
+
+    /// `clamscan` regex options with the same meaning as this skip list.
+    pub fn clam_args(&self) -> Vec<String> {
+        let mut args = Vec::new();
+        for p in &self.prefixes {
+            let re = ere_escape(&p.to_string_lossy());
+            args.push(format!("--exclude-dir=^{re}/?$"));
+            args.push(format!("--exclude=^{re}$"));
+        }
+        for n in &self.names {
+            args.push(format!(
+                "--exclude-dir=(^|/){}/?$",
+                ere_escape(&n.to_string_lossy())
+            ));
+        }
+        args
+    }
+}
+
+/// Escape POSIX ERE / PCRE metacharacters so a path matches literally.
+pub fn ere_escape(s: &str) -> String {
+    let mut out = String::with_capacity(s.len());
+    for c in s.chars() {
+        if matches!(
+            c,
+            '\\' | '.' | '^' | '$' | '*' | '+' | '?' | '(' | ')' | '[' | ']' | '{' | '}' | '|'
+        ) {
+            out.push('\\');
+        }
+        out.push(c);
+    }
+    out
+}
+
+/// Walk `root`, leaving out what `skip` names. Unreadable entries are ignored.
+pub fn walk<'a>(root: &Path, skip: &'a Skip) -> impl Iterator<Item = DirEntry> + 'a {
     WalkDir::new(root)
         .into_iter()
         .filter_entry(move |e| {
-            !(e.file_type().is_dir() && e.path().canonicalize().is_ok_and(|p| skip.contains(&p)))
+            if !e.file_type().is_dir() {
+                return true;
+            }
+            if skip.skips_dir(e) {
+                return false;
+            }
+            if let Some(v) = &skip.visit {
+                v(e.path());
+            }
+            true
         })
+        .take_while(move |_| !skip.cancelled())
         .filter_map(Result::ok)
 }
 
@@ -133,7 +221,7 @@ fn in_node_modules(p: &Path) -> bool {
 pub fn scan(
     root: &Path,
     rows: &[PackageRow],
-    skip: &[PathBuf],
+    skip: &Skip,
     warnings: &mut Vec<String>,
 ) -> Vec<Finding> {
     let mut by_name: HashMap<&str, Vec<&PackageRow>> = HashMap::new();
@@ -213,7 +301,7 @@ mod tests {
     }
 
     fn scan_fixture(rel: &str, rows: &[PackageRow]) -> Vec<Finding> {
-        scan(&fixture(rel), rows, &[], &mut Vec::new())
+        scan(&fixture(rel), rows, &Skip::default(), &mut Vec::new())
     }
 
     #[test]
@@ -315,7 +403,7 @@ mod tests {
         let f = scan(
             dir.path(),
             &[rule("x", &["*"], Status::Verified)],
-            &[],
+            &Skip::default(),
             &mut w,
         );
         assert!(f.is_empty());
