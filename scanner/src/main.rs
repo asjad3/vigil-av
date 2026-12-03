@@ -4,8 +4,10 @@ mod intel;
 mod iocs;
 mod packages;
 mod report;
+mod scan;
+mod ui;
 
-use anyhow::{bail, Context, Result};
+use anyhow::{Context, Result};
 use clap::{Parser, Subcommand};
 use std::fs;
 use std::path::{Path, PathBuf};
@@ -50,6 +52,16 @@ enum Cmd {
         /// Directory holding ClamAV's default database (*.cvd/*.cld)
         #[arg(long)]
         clamav_db: Option<PathBuf>,
+    },
+    /// Local web UI on 127.0.0.1 (scan a folder, update the threat list)
+    Ui {
+        #[arg(long, default_value = "vulnerabilities.md")]
+        intel: PathBuf,
+        #[arg(long, default_value_t = 7878)]
+        port: u16,
+        /// Do not open the browser
+        #[arg(long)]
+        no_open: bool,
     },
 }
 
@@ -134,50 +146,17 @@ fn run(cli: Cli) -> Result<ExitCode> {
                     return Ok(ExitCode::from(2));
                 }
             };
-            if !path.exists() {
-                bail!("scan path {} does not exist", path.display());
-            }
             let out = PathBuf::from(VIGIL_DIR);
-            compile::write(&intel, &out)?;
-            let skip: Vec<PathBuf> = fs::canonicalize(&out).into_iter().collect();
-            let mut findings = Vec::new();
-            let mut warnings = Vec::new();
-
-            // Stage 1: ClamAV, or the sha256 fallback.
-            let clamscan = if no_clamav {
-                None
-            } else {
-                clamav::find_clamscan()
-            };
-            match clamscan {
-                Some(bin) => {
-                    let db = clamav::default_db(clamav_db.as_deref());
-                    if db.is_none() {
-                        warnings.push("no ClamAV default database found (run freshclam); using Vigil custom signatures only".to_string());
-                    }
-                    let exclude = ipath.file_name().map(|n| n.to_string_lossy().into_owned());
-                    let dets = clamav::scan(&bin, &path, &out, db.as_deref(), exclude.as_deref())?;
-                    findings.extend(clamav::to_findings(dets, &intel));
-                }
-                None => {
-                    warnings.push(if no_clamav {
-                        "ClamAV skipped (--no-clamav): using built-in sha256 matching; YARA rules not applied"
-                    } else {
-                        "clamscan not found: using built-in sha256 matching; YARA rules not applied"
-                    }.to_string());
-                    findings.extend(clamav::hash_fallback(&path, &intel.hashes, &skip));
-                }
-            }
-            // Stages 2 and 3.
-            findings.extend(packages::scan(&path, &intel.packages, &skip, &mut warnings));
-            findings.extend(iocs::scan(
-                &path,
-                &intel.domains,
-                &iocs::default_files(),
-                &skip,
-            ));
-
-            let findings = report::normalize(findings);
+            let scan::Outcome { findings, warnings } = scan::run(
+                &intel,
+                &scan::Job {
+                    path: &path,
+                    intel_path: &ipath,
+                    out_dir: &out,
+                    use_clamav: !no_clamav,
+                    clamav_db: clamav_db.as_deref(),
+                },
+            )?;
             if json {
                 println!("{}", report::render_json(&findings, &warnings));
             } else {
@@ -188,6 +167,14 @@ fn run(cli: Cli) -> Result<ExitCode> {
             } else {
                 ExitCode::from(1)
             })
+        }
+        Cmd::Ui {
+            intel,
+            port,
+            no_open,
+        } => {
+            ui::serve(&intel, port, !no_open)?;
+            Ok(ExitCode::SUCCESS)
         }
     }
 }

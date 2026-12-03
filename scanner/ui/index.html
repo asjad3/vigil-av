@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Vigil</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --text: #1d1d1f;
+    --secondary: #6e6e73;
+    --hairline: rgba(0, 0, 0, 0.12);
+    --field: #f5f5f7;
+    --accent: #0071e3;
+    --accent-hover: #0077ed;
+    --red: #d70015;
+    --orange: #bf5700;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #000000;
+      --text: #f5f5f7;
+      --secondary: #86868b;
+      --hairline: rgba(255, 255, 255, 0.16);
+      --field: #1c1c1e;
+      --accent: #2997ff;
+      --accent-hover: #4aa8ff;
+      --red: #ff453a;
+      --orange: #ff9f0a;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.4 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    width: 100%;
+    max-width: 608px;
+    margin: 0 auto;
+    padding: 14vh 24px 0;
+  }
+  footer {
+    width: 100%;
+    max-width: 608px;
+    margin: auto auto 0;
+    padding: 64px 24px 40px;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: 44px;
+    line-height: 1.1;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    transition: color 0.2s ease;
+  }
+  h1.threat { color: var(--red); }
+  #updated {
+    margin: 8px 0 0;
+    font-size: 17px;
+    color: var(--secondary);
+  }
+
+  form {
+    display: flex;
+    gap: 8px;
+    margin-top: 48px;
+  }
+  input, button {
+    height: 44px;
+    border: 0;
+    border-radius: 10px;
+    font: inherit;
+  }
+  input {
+    flex: 1;
+    min-width: 0;
+    padding: 0 14px;
+    background: var(--field);
+    color: var(--text);
+    outline: none;
+    transition: box-shadow 0.2s ease;
+  }
+  input::placeholder { color: var(--secondary); opacity: 0.8; }
+  input:focus { box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 45%, transparent); }
+  button.primary {
+    padding: 0 22px;
+    background: var(--accent);
+    color: #fff;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s ease, opacity 0.2s ease;
+  }
+  button.primary:hover:not(:disabled) { background: var(--accent-hover); }
+  button.primary:disabled { opacity: 0.5; cursor: default; }
+  button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  #message {
+    margin: 16px 0 0;
+    font-size: 15px;
+    color: var(--red);
+  }
+  #message:empty, #message[hidden] { display: none; }
+
+  #results {
+    margin-top: 40px;
+    transition: opacity 0.2s ease;
+  }
+  #results.busy { opacity: 0.4; }
+  #results p { margin: 0; color: var(--text); }
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border-bottom: 1px solid var(--hairline);
+  }
+  li {
+    padding: 14px 0;
+    border-top: 1px solid var(--hairline);
+  }
+  .path {
+    display: flex;
+    min-width: 0;
+    font-size: 15px;
+    font-weight: 500;
+    white-space: nowrap;
+  }
+  .path .head { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+  .path .tail { flex: none; max-width: 75%; overflow: hidden; text-overflow: ellipsis; }
+  .malicious { color: var(--red); }
+  .suspicious { color: var(--orange); }
+  .detail {
+    margin-top: 2px;
+    font-size: 13px;
+    line-height: 1.4;
+    color: var(--secondary);
+    overflow-wrap: anywhere;
+  }
+
+  #update {
+    padding: 0;
+    height: auto;
+    border-radius: 4px;
+    background: none;
+    color: var(--accent);
+    font-size: 15px;
+    cursor: pointer;
+    display: block;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    text-align: left;
+    transition: opacity 0.2s ease;
+  }
+  #update:hover:not(:disabled) { opacity: 0.8; }
+  #update:disabled { cursor: default; color: var(--secondary); }
+
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<main>
+  <h1 id="state">Protected</h1>
+  <p id="updated">&nbsp;</p>
+  <form id="form" autocomplete="off">
+    <input id="path" type="text" placeholder="~/Projects" spellcheck="false" autocapitalize="off" aria-label="Folder to scan">
+    <button id="scan" class="primary" type="submit">Scan</button>
+  </form>
+  <p id="message" role="alert"></p>
+  <div id="results" aria-live="polite"></div>
+</main>
+<footer>
+  <button id="update" type="button">Update threat list</button>
+</footer>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var state = $("state"), updatedEl = $("updated"), form = $("form"), pathEl = $("path");
+  var scanBtn = $("scan"), message = $("message"), results = $("results"), updateBtn = $("update");
+  var updated = null;
+
+  function api(method, url, body) {
+    var opts = { method: method };
+    if (method === "POST") {
+      opts.headers = { "Content-Type": "application/json" };
+      opts.body = JSON.stringify(body || {});
+    }
+    return fetch(url, opts).then(function (r) {
+      return r.json().catch(function () { return {}; }).then(function (data) {
+        if (!r.ok) throw new Error(data.error || "Something went wrong.");
+        return data;
+      });
+    });
+  }
+
+  function ago(iso) {
+    var t = Date.parse(iso);
+    if (isNaN(t)) return "";
+    var s = Math.max(0, Math.round((Date.now() - t) / 1000));
+    if (s < 60) return "just now";
+    var units = [["day", 86400], ["hour", 3600], ["minute", 60]];
+    for (var i = 0; i < units.length; i++) {
+      var n = Math.floor(s / units[i][1]);
+      if (n >= 1) return n + " " + units[i][0] + (n === 1 ? "" : "s") + " ago";
+    }
+    return "just now";
+  }
+
+  function renderUpdated() {
+    var when = updated ? ago(updated) : "";
+    updatedEl.textContent = when ? "Threat list updated " + when : "Threat list unavailable";
+  }
+
+  function loadStatus() {
+    return api("GET", "/api/status").then(function (s) {
+      updated = s.updated;
+      renderUpdated();
+    }).catch(function (e) {
+      updated = null;
+      updatedEl.textContent = "Threat list unavailable";
+      message.textContent = e.message;
+    });
+  }
+
+  function pathRow(p, cls, detail) {
+    var li = document.createElement("li");
+    var row = document.createElement("div");
+    row.className = "path " + cls;
+    var i = p.lastIndexOf("/", p.lastIndexOf("/") - 1);
+    var head = document.createElement("span");
+    var tail = document.createElement("span");
+    head.className = "head";
+    tail.className = "tail";
+    if (i > 0) {
+      head.textContent = p.slice(0, i);
+      tail.textContent = p.slice(i);
+    } else {
+      head.textContent = p;
+    }
+    row.appendChild(head);
+    row.appendChild(tail);
+    var d = document.createElement("div");
+    d.className = "detail";
+    d.textContent = detail;
+    li.appendChild(row);
+    li.appendChild(d);
+    return li;
+  }
+
+  function render(report) {
+    var findings = report.findings || [];
+    results.textContent = "";
+    state.textContent = findings.length ? "Threats found" : "Protected";
+    state.className = findings.length ? "threat" : "";
+    if (!findings.length) {
+      var p = document.createElement("p");
+      p.textContent = "No threats found.";
+      results.appendChild(p);
+      return;
+    }
+    var ul = document.createElement("ul");
+    findings.forEach(function (f) {
+      ul.appendChild(pathRow(f.path, f.severity === "MALICIOUS" ? "malicious" : "suspicious", f.detail));
+    });
+    results.appendChild(ul);
+  }
+
+  function scan() {
+    var path = pathEl.value.trim();
+    message.textContent = "";
+    if (!path) {
+      message.textContent = "Enter a folder to scan.";
+      pathEl.focus();
+      return;
+    }
+    try { localStorage.setItem("vigil.path", path); } catch (e) {}
+    scanBtn.disabled = true;
+    scanBtn.textContent = "Scanning…";
+    results.classList.add("busy");
+    api("POST", "/api/scan", { path: path, clamav: true }).then(render).catch(function (e) {
+      message.textContent = e.message;
+    }).then(function () {
+      scanBtn.disabled = false;
+      scanBtn.textContent = "Scan";
+      results.classList.remove("busy");
+    });
+  }
+
+  form.addEventListener("submit", function (e) { e.preventDefault(); scan(); });
+
+  updateBtn.addEventListener("click", function () {
+    updateBtn.disabled = true;
+    updateBtn.textContent = "Updating…";
+    api("POST", "/api/update").then(function (r) {
+      return r.message || "Done";
+    }, function (e) {
+      return e.message;
+    }).then(function (line) {
+      line = line.replace(/^(INFO|WARNING|ERROR)\s+/, "");
+      updateBtn.textContent = line.charAt(0).toUpperCase() + line.slice(1);
+      return loadStatus().then(function () {
+        setTimeout(function () {
+          updateBtn.textContent = "Update threat list";
+          updateBtn.disabled = false;
+        }, 4000);
+      });
+    });
+  });
+
+  var q = new URLSearchParams(location.search).get("scan");
+  try { pathEl.value = q || localStorage.getItem("vigil.path") || ""; } catch (e) { pathEl.value = q || ""; }
+  loadStatus().then(function () { if (q) scan(); });
+  setInterval(renderUpdated, 30000);
+})();
+</script>
+</body>
+</html>

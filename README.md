@@ -28,3 +28,7 @@ cd ..
 ```
 
 Design, the `vulnerabilities.md` schema and the component contracts: [ARCHITECTURE.md](ARCHITECTURE.md).
+
+## GUI
+`./scanner/target/release/vigil ui` opens a local page at http://127.0.0.1:7878 (use `--intel FILE`, `--port N`, `--no-open`).
+Enter a folder and press Scan, or use "Update threat list" to run the updater; it listens on localhost only.

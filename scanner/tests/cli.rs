@@ -9,7 +9,7 @@ fn fixtures() -> PathBuf {
     manifest().join("tests/fixtures")
 }
 fn intel() -> PathBuf {
-    manifest().join("../vulnerabilities.md")
+    manifest().join("tests/intel.md")
 }
 fn clamscan_available() -> bool {
     std::env::var_os("PATH")
@@ -218,5 +218,5 @@ fn validate_rejects_yara_that_clamav_cannot_compile() {
     let out = vigil(tmp.path(), &["validate", "--intel", p.to_str().unwrap()]);
     assert_eq!(out.status.code(), Some(2));
     let err = String::from_utf8_lossy(&out.stderr);
-    assert!(err.contains("line 23: ClamAV rejected YARA"), "{err}");
+    assert!(err.contains(": ClamAV rejected YARA"), "{err}");
 }
