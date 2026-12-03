@@ -6,7 +6,6 @@ license: MIT
 metadata:
   hermes:
     tags: [security, threat-intel, supply-chain, npm]
-    requires_toolsets: [web]
 ---
 
 # Vigil Threat Scout
@@ -30,7 +29,7 @@ Vigil repo root (cron job `--workdir`), so `updater/` is a relative path.
   without `versions` is treated as "all versions").
 
 ## Procedure
-1. Search (max 5 queries) across: Hacker News, X/Twitter posts, Socket, Snyk, StepSecurity, Aikido,
+1. Search with your model's built-in web search (OpenRouter `:online`; results arrive with citations, there is no separate web tool), max 5 queries, across: Hacker News, X/Twitter posts, Socket, Snyk, StepSecurity, Aikido,
    GitHub security advisories / `ossf/malicious-packages`. Example queries:
    `npm package compromised malware last 24 hours`, `npm supply chain attack today`,
    `malicious npm packages Socket OR Aikido OR StepSecurity`.
@@ -49,7 +48,7 @@ Vigil repo root (cron job `--workdir`), so `updater/` is a relative path.
 ```
    `type` is `domain`, `ip` or `url`. Use `{"items": []}` if nothing credible was found.
 4. Ingest (from the repo root):
-   `uv run --project updater python -m vigil_updater ingest-llm /tmp/vigil-scout.json --commit`
+   `uv run --project updater python -m vigil_updater ingest-llm /tmp/vigil-scout.json --commit && git push -q`
 5. Reply with one line: items found, and what ingest reported (`intel: +N ...` or `no changes`).
 
 ## Pitfalls
