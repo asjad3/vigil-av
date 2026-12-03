@@ -1,10 +1,11 @@
 //! `vigil ui`: a tiny local web UI. Binds 127.0.0.1 only, serves one embedded page and a
-//! three-endpoint JSON API that reuses the scan pipeline in-process.
+//! small JSON API (status, scan, update, choose, reveal) that reuses the scan pipeline in-process.
 use crate::{clamav, intel, report, scan};
 use anyhow::{anyhow, Context, Result};
 use regex::Regex;
 use serde::Deserialize;
 use serde_json::{json, Value};
+use std::collections::HashSet;
 use std::fs;
 use std::io::Read;
 use std::path::{Path, PathBuf};
@@ -26,6 +27,8 @@ struct Ctx {
     port: u16,
     /// Scans and updates share `.vigil/` and the intel file, so they run one at a time.
     busy: Mutex<()>,
+    /// Paths reported by the most recent scan: the only files `/api/reveal` will open.
+    last: Mutex<HashSet<String>>,
 }
 
 struct Reply {
@@ -65,6 +68,7 @@ pub fn serve(intel_path: &Path, port: u16, open: bool) -> Result<()> {
         root,
         port,
         busy: Mutex::new(()),
+        last: Mutex::new(HashSet::new()),
     });
     for req in server.incoming_requests() {
         let ctx = Arc::clone(&ctx);
@@ -139,7 +143,7 @@ fn route(ctx: &Ctx, req: &mut Request) -> Reply {
             body: INDEX.to_string(),
         },
         (Method::Get, "/api/status") => status(ctx),
-        (Method::Post, "/api/scan" | "/api/update") => {
+        (Method::Post, "/api/scan" | "/api/update" | "/api/choose" | "/api/reveal") => {
             // A cross-site page can send a simple request; it cannot send JSON without a preflight.
             if !origin_ok(header(req, "Origin").as_deref(), ctx.port) {
                 return error(403, "forbidden origin");
@@ -149,14 +153,20 @@ fn route(ctx: &Ctx, req: &mut Request) -> Reply {
             if !json_body {
                 return error(415, "expected application/json");
             }
-            if path == "/api/update" {
-                return update(ctx);
+            match path {
+                "/api/update" => return update(ctx),
+                "/api/choose" => return choose(),
+                _ => {}
             }
             let mut body = String::new();
             if let Err(e) = req.as_reader().take(MAX_BODY).read_to_string(&mut body) {
                 return error(400, format!("unreadable body: {e}"));
             }
-            scan(ctx, &body)
+            if path == "/api/reveal" {
+                reveal(ctx, &body)
+            } else {
+                scan(ctx, &body)
+            }
         }
         _ => error(404, "not found"),
     }
@@ -238,12 +248,96 @@ fn scan(ctx: &Ctx, body: &str) -> Reply {
         clamav_db: None,
     };
     match scan::run(&parsed, &job) {
-        Ok(o) => Reply {
-            code: 200,
-            ctype: "application/json",
-            body: report::render_json(&o.findings, &o.warnings),
-        },
+        Ok(o) => {
+            *ctx.last.lock().unwrap_or_else(PoisonError::into_inner) =
+                o.findings.iter().map(|f| f.path.clone()).collect();
+            Reply {
+                code: 200,
+                ctype: "application/json",
+                body: report::render_json(&o.findings, &o.warnings),
+            }
+        }
         Err(e) => error(500, format!("{e:#}")),
+    }
+}
+
+/// Strip osascript's trailing newline and the directory's trailing slash (but keep a bare `/`).
+fn picked_path(raw: &str) -> String {
+    let p = raw.trim_end_matches(['\n', '\r']);
+    match p.trim_end_matches('/') {
+        "" if p.starts_with('/') => "/".to_string(),
+        t => t.to_string(),
+    }
+}
+
+/// Native macOS folder picker. Blocks until the user answers the dialog.
+fn choose() -> Reply {
+    if !cfg!(target_os = "macos") {
+        return error(501, "The folder picker is only available on macOS.");
+    }
+    let out = Command::new("osascript")
+        .args([
+            "-e",
+            r#"POSIX path of (choose folder with prompt "Choose a folder to scan")"#,
+        ])
+        .stdin(Stdio::null())
+        .output();
+    let out = match out {
+        Ok(o) => o,
+        Err(e) => return error(500, format!("could not run osascript: {e}")),
+    };
+    if out.status.success() {
+        let path = picked_path(&String::from_utf8_lossy(&out.stdout));
+        return json_reply(200, &json!({ "path": path }));
+    }
+    let stderr = String::from_utf8_lossy(&out.stderr);
+    if out.status.code() == Some(1) && stderr.contains("-128") {
+        return json_reply(200, &json!({ "cancelled": true }));
+    }
+    error(
+        500,
+        last_line(&stderr).unwrap_or("The folder picker failed."),
+    )
+}
+
+#[derive(Deserialize)]
+struct RevealReq {
+    path: String,
+}
+
+/// Show a file from the latest scan in Finder. Anything else is refused.
+fn reveal(ctx: &Ctx, body: &str) -> Reply {
+    let req: RevealReq = match serde_json::from_str(body) {
+        Ok(r) => r,
+        Err(e) => return error(400, format!("bad request: {e}")),
+    };
+    let allowed = ctx
+        .last
+        .lock()
+        .unwrap_or_else(PoisonError::into_inner)
+        .contains(&req.path);
+    if !allowed {
+        return error(403, "That file is not in the latest scan results.");
+    }
+    // A leading "./" keeps a relative path from being read as an option.
+    let arg = if req.path.starts_with('/') {
+        req.path.clone()
+    } else {
+        format!("./{}", req.path)
+    };
+    let mut cmd = if cfg!(target_os = "macos") {
+        let mut c = Command::new("open");
+        c.arg("-R").arg(&arg);
+        c
+    } else {
+        let mut c = Command::new("xdg-open");
+        c.arg(Path::new(&arg).parent().unwrap_or_else(|| Path::new(".")));
+        c
+    };
+    match cmd.stdin(Stdio::null()).output() {
+        Ok(o) if o.status.success() => json_reply(200, &json!({ "ok": true })),
+        Ok(_) => error(500, "Could not show the file."),
+        Err(e) => error(500, format!("could not open the file manager: {e}")),
     }
 }
 
@@ -320,6 +414,33 @@ mod tests {
         assert_eq!(expand_tilde(" ~/Projects "), home.join("Projects"));
         assert_eq!(expand_tilde("/tmp/x"), PathBuf::from("/tmp/x"));
         assert_eq!(expand_tilde("~other/x"), PathBuf::from("~other/x"));
+    }
+
+    #[test]
+    fn picked_path_is_clean() {
+        assert_eq!(picked_path("/Users/x/Downloads/\n"), "/Users/x/Downloads");
+        assert_eq!(picked_path("/Users/x/My Folder\n"), "/Users/x/My Folder");
+        assert_eq!(picked_path("/\n"), "/");
+    }
+
+    fn test_ctx() -> Ctx {
+        Ctx {
+            intel: PathBuf::from("vulnerabilities.md"),
+            root: PathBuf::from("."),
+            port: 7878,
+            busy: Mutex::new(()),
+            last: Mutex::new(HashSet::from(["/tmp/found.txt".to_string()])),
+        }
+    }
+
+    #[test]
+    fn reveal_only_allows_latest_findings() {
+        let ctx = test_ctx();
+        assert_eq!(reveal(&ctx, r#"{"path":"/etc/passwd"}"#).code, 403);
+        assert_eq!(reveal(&ctx, r#"{"path":"/tmp/found.txt/"}"#).code, 403);
+        assert_eq!(reveal(&ctx, "{}").code, 400);
+        ctx.last.lock().unwrap().clear();
+        assert_eq!(reveal(&ctx, r#"{"path":"/tmp/found.txt"}"#).code, 403);
     }
 
     #[test]

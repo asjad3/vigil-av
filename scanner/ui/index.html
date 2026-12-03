@@ -7,27 +7,28 @@
 <title>Vigil</title>
 <style>
   :root {
-    --bg: #ffffff;
+    --bg: #f5f5f7;
     --text: #1d1d1f;
-    --secondary: #6e6e73;
-    --hairline: rgba(0, 0, 0, 0.12);
-    --field: #f5f5f7;
+    --secondary: #86868b;
+    --surface: #ffffff;
+    --track: #e8e8ed;
+    --hairline: rgba(60, 60, 67, 0.16);
     --accent: #0071e3;
     --accent-hover: #0077ed;
-    --red: #d70015;
-    --orange: #bf5700;
+    --red: #ff3b30;
+    --orange: #ff9500;
+    --green: #34c759;
+    --ease: cubic-bezier(0.25, 0.1, 0.25, 1);
   }
   @media (prefers-color-scheme: dark) {
     :root {
       --bg: #000000;
       --text: #f5f5f7;
-      --secondary: #86868b;
-      --hairline: rgba(255, 255, 255, 0.16);
-      --field: #1c1c1e;
+      --surface: #1c1c1e;
+      --track: #1c1c1e;
+      --hairline: rgba(84, 84, 88, 0.55);
       --accent: #2997ff;
-      --accent-hover: #4aa8ff;
-      --red: #ff453a;
-      --orange: #ff9f0a;
+      --accent-hover: #47a6ff;
     }
   }
 
@@ -37,158 +38,290 @@
     margin: 0;
     min-height: 100vh;
     display: flex;
-    flex-direction: column;
+    justify-content: center;
     background: var(--bg);
     color: var(--text);
-    font: 17px/1.4 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+    font: 17px/1.47 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
     -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
   }
+  button, input { font: inherit; color: inherit; }
+  button { cursor: pointer; }
+  [hidden] { display: none !important; }
+
   main {
     width: 100%;
-    max-width: 608px;
-    margin: 0 auto;
-    padding: 14vh 24px 0;
+    max-width: 688px;
+    padding: 18vh 24px 120px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: padding-top 400ms var(--ease);
   }
-  footer {
-    width: 100%;
-    max-width: 608px;
-    margin: auto auto 0;
-    padding: 64px 24px 40px;
-  }
+  main.has-results { padding-top: 7vh; }
 
-  h1 {
-    margin: 0;
-    font-size: 44px;
-    line-height: 1.1;
-    font-weight: 600;
-    letter-spacing: -0.02em;
-    transition: color 0.2s ease;
+  /* Status ring */
+  .ring {
+    position: relative;
+    width: 180px;
+    height: 180px;
+    flex: none;
   }
-  h1.threat { color: var(--red); }
-  #updated {
-    margin: 8px 0 0;
-    font-size: 17px;
+  .ring svg { display: block; width: 100%; height: 100%; overflow: visible; }
+  .track { fill: none; stroke: var(--track); stroke-width: 6; }
+  .arc {
+    fill: none;
+    stroke: var(--green);
+    stroke-width: 6;
+    stroke-linecap: round;
+    stroke-dasharray: 100;
+    stroke-dashoffset: 0;
+    transition: stroke-dashoffset 400ms var(--ease), stroke 400ms var(--ease), opacity 200ms ease;
+  }
+  .ring.pre .arc { stroke-dashoffset: 100; opacity: 0; }
+  .spin { transform-origin: 90px 90px; }
+  .ring.spinning .spin { animation: spin 1.2s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  .check {
+    fill: none;
+    stroke: var(--green);
+    stroke-width: 4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    opacity: 0;
+    transition: stroke-dashoffset 400ms var(--ease) 150ms, opacity 150ms ease;
+  }
+  .count {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font: 600 76px/1 -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", sans-serif;
+    letter-spacing: -0.03em;
+    color: var(--red);
+    opacity: 0;
+    transform: scale(0.92);
+    transition: opacity 400ms var(--ease), transform 400ms var(--ease);
+  }
+  .count.wide { font-size: 56px; }
+
+  [data-state="idle"] .arc, [data-state="clean"] .arc { stroke: var(--green); }
+  [data-state="scanning"] .arc { stroke: var(--accent); stroke-dashoffset: 72; }
+  [data-state="threats"] .arc { stroke: var(--red); }
+  [data-state="error"] .arc { stroke: var(--orange); }
+  [data-state="idle"] .check, [data-state="clean"] .check { stroke-dashoffset: 0; opacity: 1; }
+  [data-state="threats"] .count { opacity: 1; transform: none; transition-delay: 120ms; }
+
+  /* Copy */
+  h1 {
+    margin: 44px 0 0;
+    font: 600 clamp(34px, 8vw, 48px)/1.083 -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", sans-serif;
+    letter-spacing: -0.025em;
+  }
+  .subline {
+    margin: 10px 0 0;
+    min-height: 28px;
+    font-size: 19px;
+    line-height: 1.47;
     color: var(--secondary);
   }
+  .swap { animation: swap 400ms var(--ease); }
+  @keyframes swap {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: none; }
+  }
 
-  form {
+  /* Controls */
+  .controls {
+    margin-top: 40px;
     display: flex;
-    gap: 8px;
-    margin-top: 48px;
+    flex-direction: column;
+    align-items: center;
+    transition: opacity 300ms ease;
   }
-  input, button {
-    height: 44px;
+  .controls.busy { opacity: 0.4; pointer-events: none; }
+  .primary {
+    padding: 12px 28px;
     border: 0;
-    border-radius: 10px;
-    font: inherit;
-  }
-  input {
-    flex: 1;
-    min-width: 0;
-    padding: 0 14px;
-    background: var(--field);
-    color: var(--text);
-    outline: none;
-    transition: box-shadow 0.2s ease;
-  }
-  input::placeholder { color: var(--secondary); opacity: 0.8; }
-  input:focus { box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 45%, transparent); }
-  button.primary {
-    padding: 0 22px;
+    border-radius: 12px;
     background: var(--accent);
     color: #fff;
-    font-weight: 500;
-    cursor: pointer;
-    transition: background-color 0.2s ease, opacity 0.2s ease;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.2;
+    transition: background-color 200ms ease, transform 120ms ease;
   }
-  button.primary:hover:not(:disabled) { background: var(--accent-hover); }
-  button.primary:disabled { opacity: 0.5; cursor: default; }
-  button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-
-  #message {
-    margin: 16px 0 0;
-    font-size: 15px;
-    color: var(--red);
-  }
-  #message:empty, #message[hidden] { display: none; }
-
-  #results {
-    margin-top: 40px;
-    transition: opacity 0.2s ease;
-  }
-  #results.busy { opacity: 0.4; }
-  #results p { margin: 0; color: var(--text); }
-  ul {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-    border-bottom: 1px solid var(--hairline);
-  }
-  li {
-    padding: 14px 0;
-    border-top: 1px solid var(--hairline);
-  }
-  .path {
-    display: flex;
-    min-width: 0;
-    font-size: 15px;
-    font-weight: 500;
-    white-space: nowrap;
-  }
-  .path .head { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
-  .path .tail { flex: none; max-width: 75%; overflow: hidden; text-overflow: ellipsis; }
-  .malicious { color: var(--red); }
-  .suspicious { color: var(--orange); }
-  .detail {
-    margin-top: 2px;
-    font-size: 13px;
-    line-height: 1.4;
-    color: var(--secondary);
-    overflow-wrap: anywhere;
-  }
-
-  #update {
-    padding: 0;
-    height: auto;
-    border-radius: 4px;
+  .primary:hover { background: var(--accent-hover); }
+  .primary:active { transform: scale(0.98); }
+  .link {
+    margin-top: 18px;
+    padding: 2px 4px;
+    border: 0;
     background: none;
     color: var(--accent);
     font-size: 15px;
-    cursor: pointer;
-    display: block;
-    max-width: 100%;
+    line-height: 1.4;
+    max-width: 320px;
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
-    text-align: left;
-    transition: opacity 0.2s ease;
+    transition: opacity 200ms ease;
   }
-  #update:hover:not(:disabled) { opacity: 0.8; }
-  #update:disabled { cursor: default; color: var(--secondary); }
+  .link:hover { opacity: 0.75; }
+  .field {
+    margin-top: 18px;
+    width: 260px;
+    padding: 4px 0;
+    border: 0;
+    border-bottom: 1px solid var(--hairline);
+    border-radius: 0;
+    background: none;
+    outline: none;
+    text-align: center;
+    font-size: 15px;
+    transition: border-color 200ms ease;
+  }
+  .field:focus { border-bottom-color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .primary:focus-visible { outline-offset: 4px; }
 
-  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  /* Results */
+  .list {
+    list-style: none;
+    margin: 48px 0 0;
+    padding: 0;
+    width: 100%;
+    max-width: 640px;
+    background: var(--surface);
+    border-radius: 12px;
+    text-align: left;
+    opacity: 0;
+    transform: translateY(14px);
+    transition: opacity 300ms ease, transform 300ms var(--ease);
+  }
+  .list.show { opacity: 1; transform: none; }
+  .row {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 14px 20px;
+  }
+  .row + .row::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 20px;
+    right: 0;
+    height: 1px;
+    background: var(--hairline);
+  }
+  @media (min-resolution: 2dppx) { .row + .row::before { height: 0.5px; } }
+  .info { flex: 1; min-width: 0; }
+  .name, .meta {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .name { font-size: 17px; line-height: 22px; color: var(--text); }
+  .name.malicious { color: var(--red); }
+  .name.suspicious { color: var(--orange); }
+  .meta { margin-top: 1px; font-size: 13px; line-height: 18px; color: var(--secondary); }
+  .reveal {
+    flex: none;
+    padding: 2px 0;
+    border: 0;
+    background: none;
+    color: var(--accent);
+    font-size: 15px;
+    white-space: nowrap;
+    transition: opacity 200ms ease;
+  }
+  .reveal:hover { opacity: 0.75; }
+
+  /* Footer */
+  footer {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 14px 24px 26px;
+    background: var(--bg);
+    text-align: center;
+  }
+  .foot {
+    padding: 4px 8px;
+    border: 0;
+    background: none;
+    color: var(--secondary);
+    font-size: 12px;
+    line-height: 1.33;
+    transition: color 200ms ease;
+  }
+  .foot:hover:not(:disabled) { color: var(--text); }
+  .foot:disabled { cursor: default; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .arc, .check, .count, .list, main, .swap { transition-duration: 1ms; animation-duration: 1ms; }
+    .ring.spinning .spin { animation-duration: 3s; }
+  }
 </style>
 </head>
 <body>
-<main>
-  <h1 id="state">Protected</h1>
-  <p id="updated">&nbsp;</p>
-  <form id="form" autocomplete="off">
-    <input id="path" type="text" placeholder="~/Projects" spellcheck="false" autocapitalize="off" aria-label="Folder to scan">
-    <button id="scan" class="primary" type="submit">Scan</button>
-  </form>
-  <p id="message" role="alert"></p>
-  <div id="results" aria-live="polite"></div>
+<main id="app" data-state="idle">
+  <div class="ring pre" id="ring">
+    <svg viewBox="0 0 180 180" aria-hidden="true">
+      <circle class="track" cx="90" cy="90" r="87"/>
+      <g class="spin">
+        <circle class="arc" cx="90" cy="90" r="87" pathLength="100" transform="rotate(-90 90 90)"/>
+      </g>
+      <path class="check" d="M60 94 L81 115 L121 67" pathLength="1"/>
+    </svg>
+    <div class="count" id="count"></div>
+  </div>
+
+  <h1 id="headline">You’re protected.</h1>
+  <p class="subline" id="subline"></p>
+
+  <div class="controls" id="controls">
+    <button class="primary" id="scan" type="button">Scan</button>
+    <button class="link" id="target" type="button">Downloads</button>
+    <input class="field" id="path" type="text" value="~/Downloads" spellcheck="false" autocomplete="off" autocapitalize="off" aria-label="Folder to scan" hidden>
+  </div>
+
+  <ul class="list" id="results" hidden></ul>
 </main>
+
 <footer>
-  <button id="update" type="button">Update threat list</button>
+  <button class="foot" id="update" type="button">Update threat list</button>
 </footer>
+
 <script>
 (function () {
+  "use strict";
   var $ = function (id) { return document.getElementById(id); };
-  var state = $("state"), updatedEl = $("updated"), form = $("form"), pathEl = $("path");
-  var scanBtn = $("scan"), message = $("message"), results = $("results"), updateBtn = $("update");
-  var updated = null;
+  var app = $("app"), ring = $("ring"), countEl = $("count"), headline = $("headline");
+  var subline = $("subline"), controls = $("controls"), scanBtn = $("scan");
+  var targetBtn = $("target"), pathEl = $("path"), results = $("results"), updateBtn = $("update");
+
+  var DEFAULT_TARGET = "~/Downloads";
+  var MIN_SCAN_MS = 900;
+  var target = DEFAULT_TARGET;
+  var state = "idle";
+  var updated = null;      // ISO time of the last threat-list update
+  var scannedAt = 0;       // ms timestamp of the last finished scan
+  var statusError = "";
+  var scanError = "";
+  var findingsCount = 0;
+  var busy = false;
+  var hideTimer = 0;
+  var spinTimer = 0;
 
   function api(method, url, body) {
     var opts = { method: method };
@@ -198,17 +331,19 @@
     }
     return fetch(url, opts).then(function (r) {
       return r.json().catch(function () { return {}; }).then(function (data) {
-        if (!r.ok) throw new Error(data.error || "Something went wrong.");
+        if (!r.ok) {
+          var err = new Error(data.error || "Something went wrong.");
+          err.status = r.status;
+          throw err;
+        }
         return data;
       });
     });
   }
 
-  function ago(iso) {
-    var t = Date.parse(iso);
-    if (isNaN(t)) return "";
+  function ago(t) {
+    if (!t || isNaN(t)) return "";
     var s = Math.max(0, Math.round((Date.now() - t) / 1000));
-    if (s < 60) return "just now";
     var units = [["day", 86400], ["hour", 3600], ["minute", 60]];
     for (var i = 0; i < units.length; i++) {
       var n = Math.floor(s / units[i][1]);
@@ -217,111 +352,291 @@
     return "just now";
   }
 
-  function renderUpdated() {
-    var when = updated ? ago(updated) : "";
-    updatedEl.textContent = when ? "Threat list updated " + when : "Threat list unavailable";
+  function folderName(p) {
+    p = (p || "").trim().replace(/\/+$/, "");
+    if (!p) return "Computer";
+    if (p === "~") return "Home";
+    var name = p.slice(p.lastIndexOf("/") + 1);
+    return name === "~" || !name ? "Home" : name;
+  }
+
+  /* ---------- copy ---------- */
+
+  function copy() {
+    switch (state) {
+      case "scanning":
+        return ["Scanning…", folderName(target)];
+      case "threats":
+        return [findingsCount + (findingsCount === 1 ? " threat found." : " threats found."),
+                "Scanned " + folderName(target) + " " + ago(scannedAt)];
+      case "clean":
+        return ["No threats found.", "Scanned " + folderName(target) + " " + ago(scannedAt)];
+      case "error":
+        return ["Something went wrong.", scanError || statusError];
+      default:
+        return ["You’re protected.", updated ? "Threat list updated " + ago(Date.parse(updated)) : ""];
+    }
+  }
+
+  var shown = { h: "", s: "" };
+  function setText(el, key, text) {
+    if (shown[key] === text) return;
+    shown[key] = text;
+    el.textContent = text;
+    if (text) {
+      el.classList.remove("swap");
+      void el.offsetWidth;
+      el.classList.add("swap");
+    }
+  }
+
+  function render() {
+    var c = copy();
+    // A relative-time refresh must not replay the swap animation.
+    if (shown.h === c[0] && shown.s !== c[1]) {
+      shown.s = c[1];
+      subline.textContent = c[1];
+    } else {
+      setText(headline, "h", c[0]);
+      setText(subline, "s", c[1]);
+    }
+  }
+
+  function setState(next) {
+    state = next;
+    app.setAttribute("data-state", next);
+    clearTimeout(spinTimer);
+    if (next === "scanning") {
+      ring.classList.add("spinning");
+    } else {
+      // Keep spinning while the arc closes into a full ring, then stop invisibly.
+      spinTimer = setTimeout(function () {
+        if (state !== "scanning") ring.classList.remove("spinning");
+      }, 450);
+    }
+    if (next === "threats") {
+      countEl.textContent = String(findingsCount);
+      countEl.classList.toggle("wide", findingsCount >= 100);
+    }
+    render();
+  }
+
+  /* ---------- results ---------- */
+
+  function hideResults() {
+    clearTimeout(hideTimer);
+    app.classList.remove("has-results");
+    results.classList.remove("show");
+    hideTimer = setTimeout(function () {
+      results.hidden = true;
+      results.textContent = "";
+    }, 300);
+  }
+
+  function shortDir(p) {
+    var dir = p.slice(0, Math.max(0, p.lastIndexOf("/")));
+    dir = dir.replace(/^\/(?:Users|home)\/[^\/]+(?=\/|$)/, "~");
+    var parts = dir.split("/");
+    if (parts.length > 5) dir = parts.slice(0, 2).join("/") + "/…/" + parts.slice(-2).join("/");
+    return dir || "/";
+  }
+
+  function threatName(f) {
+    var d = f.detail || "";
+    var m = /^npm package (\S+) matches advisory/.exec(d);
+    if (m) return m[1];
+    if (f.kind === "ioc") {
+      m = /references (\S+?):/.exec(d);
+      if (m) return m[1];
+    }
+    d = d.replace(/\s*\(sha256 match[^)]*\)\s*$/, "");
+    var cut = d.indexOf(":");
+    if (cut > 0) d = d.slice(0, cut);
+    return d.length > 64 ? d.slice(0, 63) + "…" : d;
+  }
+
+  function row(f) {
+    var li = document.createElement("li");
+    li.className = "row";
+    var info = document.createElement("div");
+    info.className = "info";
+    var name = document.createElement("div");
+    name.className = "name " + (f.severity === "MALICIOUS" ? "malicious" : "suspicious");
+    name.textContent = f.path.slice(f.path.lastIndexOf("/") + 1) || f.path;
+    var meta = document.createElement("div");
+    meta.className = "meta";
+    meta.textContent = threatName(f) + " · " + shortDir(f.path);
+    info.appendChild(name);
+    info.appendChild(meta);
+    var btn = document.createElement("button");
+    btn.className = "reveal";
+    btn.type = "button";
+    btn.textContent = "Show in Finder";
+    btn.addEventListener("click", function () {
+      api("POST", "/api/reveal", { path: f.path }).catch(function () {});
+    });
+    li.appendChild(info);
+    li.appendChild(btn);
+    return li;
+  }
+
+  function showResults(findings) {
+    clearTimeout(hideTimer);
+    results.textContent = "";
+    findings.forEach(function (f) { results.appendChild(row(f)); });
+    results.hidden = false;
+    void results.offsetWidth;
+    results.classList.add("show");
+    app.classList.add("has-results");
+  }
+
+  /* ---------- target ---------- */
+
+  function setTarget(p, persist) {
+    target = p;
+    targetBtn.textContent = folderName(p);
+    if (pathEl.value !== p) pathEl.value = p;
+    if (persist) { try { localStorage.setItem("vigil.target", p); } catch (e) {} }
+  }
+
+  function backToIdle() {
+    if (busy) return;
+    scanError = "";
+    findingsCount = 0;
+    hideResults();
+    setState(statusError ? "error" : "idle");
+  }
+
+  function choose() {
+    api("POST", "/api/choose").then(function (r) {
+      if (r.path) {
+        setTarget(r.path, true);
+        backToIdle();
+      }
+    }).catch(function (e) {
+      if (e.status === 501) {
+        // No native picker here: fall back to a plain text field.
+        targetBtn.hidden = true;
+        pathEl.hidden = false;
+        pathEl.focus();
+        pathEl.select();
+      }
+    });
+  }
+
+  function commitPath() {
+    var v = pathEl.value.trim() || DEFAULT_TARGET;
+    if (v !== target) {
+      setTarget(v, true);
+      backToIdle();
+    }
+  }
+
+  /* ---------- scan ---------- */
+
+  function setBusy(on) {
+    busy = on;
+    controls.classList.toggle("busy", on);
+    scanBtn.disabled = on;
+  }
+
+  function scan() {
+    if (busy) return;
+    setBusy(true);
+    scanError = "";
+    hideResults();
+    setState("scanning");
+    var started = Date.now();
+    var run = api("POST", "/api/scan", { path: target, clamav: true });
+    var settled = run.then(function (r) { return { ok: r }; }, function (e) { return { err: e }; });
+    settled.then(function (res) {
+      var wait = Math.max(0, MIN_SCAN_MS - (Date.now() - started));
+      setTimeout(function () {
+        setBusy(false);
+        if (res.err) {
+          scanError = res.err.message;
+          setState("error");
+          return;
+        }
+        var findings = res.ok.findings || [];
+        scannedAt = Date.now();
+        findingsCount = findings.length;
+        if (findings.length) {
+          setState("threats");
+          showResults(findings);
+        } else {
+          setState("clean");
+        }
+      }, wait);
+    });
+  }
+
+  /* ---------- threat list ---------- */
+
+  function total(s) {
+    var c = (s && s.counts) || {};
+    return (c.hashes || 0) + (c.packages || 0) + (c.domains || 0) + (c.yara || 0);
   }
 
   function loadStatus() {
     return api("GET", "/api/status").then(function (s) {
       updated = s.updated;
-      renderUpdated();
+      statusError = "";
+      if (state === "error" && !scanError) setState("idle");
+      else render();
+      return s;
     }).catch(function (e) {
-      updated = null;
-      updatedEl.textContent = "Threat list unavailable";
-      message.textContent = e.message;
+      statusError = e.message;
+      if (state === "idle") setState("error");
+      return null;
     });
   }
 
-  function pathRow(p, cls, detail) {
-    var li = document.createElement("li");
-    var row = document.createElement("div");
-    row.className = "path " + cls;
-    var i = p.lastIndexOf("/", p.lastIndexOf("/") - 1);
-    var head = document.createElement("span");
-    var tail = document.createElement("span");
-    head.className = "head";
-    tail.className = "tail";
-    if (i > 0) {
-      head.textContent = p.slice(0, i);
-      tail.textContent = p.slice(i);
-    } else {
-      head.textContent = p;
-    }
-    row.appendChild(head);
-    row.appendChild(tail);
-    var d = document.createElement("div");
-    d.className = "detail";
-    d.textContent = detail;
-    li.appendChild(row);
-    li.appendChild(d);
-    return li;
-  }
-
-  function render(report) {
-    var findings = report.findings || [];
-    results.textContent = "";
-    state.textContent = findings.length ? "Threats found" : "Protected";
-    state.className = findings.length ? "threat" : "";
-    if (!findings.length) {
-      var p = document.createElement("p");
-      p.textContent = "No threats found.";
-      results.appendChild(p);
-      return;
-    }
-    var ul = document.createElement("ul");
-    findings.forEach(function (f) {
-      ul.appendChild(pathRow(f.path, f.severity === "MALICIOUS" ? "malicious" : "suspicious", f.detail));
-    });
-    results.appendChild(ul);
-  }
-
-  function scan() {
-    var path = pathEl.value.trim();
-    message.textContent = "";
-    if (!path) {
-      message.textContent = "Enter a folder to scan.";
-      pathEl.focus();
-      return;
-    }
-    try { localStorage.setItem("vigil.path", path); } catch (e) {}
-    scanBtn.disabled = true;
-    scanBtn.textContent = "Scanning…";
-    results.classList.add("busy");
-    api("POST", "/api/scan", { path: path, clamav: true }).then(render).catch(function (e) {
-      message.textContent = e.message;
-    }).then(function () {
-      scanBtn.disabled = false;
-      scanBtn.textContent = "Scan";
-      results.classList.remove("busy");
-    });
-  }
-
-  form.addEventListener("submit", function (e) { e.preventDefault(); scan(); });
-
-  updateBtn.addEventListener("click", function () {
+  var updateTimer = 0;
+  function update() {
+    if (updateBtn.disabled) return;
     updateBtn.disabled = true;
     updateBtn.textContent = "Updating…";
-    api("POST", "/api/update").then(function (r) {
-      return r.message || "Done";
-    }, function (e) {
-      return e.message;
-    }).then(function (line) {
-      line = line.replace(/^(INFO|WARNING|ERROR)\s+/, "");
-      updateBtn.textContent = line.charAt(0).toUpperCase() + line.slice(1);
-      return loadStatus().then(function () {
-        setTimeout(function () {
-          updateBtn.textContent = "Update threat list";
-          updateBtn.disabled = false;
-        }, 4000);
-      });
+    clearTimeout(updateTimer);
+    var before = 0;
+    api("GET", "/api/status").then(function (s) { before = total(s); }, function () {}).then(function () {
+      return api("POST", "/api/update");
+    }).then(function () {
+      return loadStatus();
+    }).then(function (after) {
+      var added = after ? total(after) - before : 0;
+      updateBtn.textContent = added > 0 ? "Added " + added + (added === 1 ? " entry" : " entries") : "Up to date";
+    }, function () {
+      updateBtn.textContent = "Update failed";
+    }).then(function () {
+      updateTimer = setTimeout(function () {
+        updateBtn.textContent = "Update threat list";
+        updateBtn.disabled = false;
+      }, 3000);
     });
+  }
+
+  /* ---------- wiring ---------- */
+
+  scanBtn.addEventListener("click", scan);
+  targetBtn.addEventListener("click", choose);
+  updateBtn.addEventListener("click", update);
+  pathEl.addEventListener("change", commitPath);
+  pathEl.addEventListener("keydown", function (e) {
+    if (e.key === "Enter") { e.preventDefault(); commitPath(); scan(); }
   });
 
   var q = new URLSearchParams(location.search).get("scan");
-  try { pathEl.value = q || localStorage.getItem("vigil.path") || ""; } catch (e) { pathEl.value = q || ""; }
+  var saved = "";
+  try { saved = localStorage.getItem("vigil.target") || ""; } catch (e) {}
+  setTarget(q || saved || DEFAULT_TARGET, false);
+
+  requestAnimationFrame(function () {
+    requestAnimationFrame(function () { ring.classList.remove("pre"); });
+  });
+  render();
   loadStatus().then(function () { if (q) scan(); });
-  setInterval(renderUpdated, 30000);
+  setInterval(render, 30000);
 })();
 </script>
 </body>
