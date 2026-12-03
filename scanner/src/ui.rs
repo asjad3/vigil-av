@@ -1,4 +1,4 @@
-//! `vigil ui`: a tiny local web UI. Binds 127.0.0.1 only, serves one embedded page and a
+//! `vigil ui` (and the server behind `vigil app`): a tiny local web UI. Binds 127.0.0.1 only, serves one embedded page and a
 //! small JSON API (status, scan, update, choose, reveal) that reuses the scan pipeline in-process.
 use crate::{clamav, intel, report, scan};
 use anyhow::{anyhow, Context, Result};
@@ -49,7 +49,14 @@ fn error(code: u16, msg: impl std::fmt::Display) -> Reply {
     json_reply(code, &json!({ "error": msg.to_string() }))
 }
 
-pub fn serve(intel_path: &Path, port: u16, open: bool) -> Result<()> {
+/// A UI server that is bound to 127.0.0.1 but not yet answering requests.
+pub struct Bound {
+    server: Server,
+    ctx: Arc<Ctx>,
+}
+
+/// Bind 127.0.0.1:`port` (0 picks a free port). The Host/Origin guard uses the port actually bound.
+pub fn bind(intel_path: &Path, port: u16) -> Result<Bound> {
     let intel = fs::canonicalize(intel_path)
         .with_context(|| format!("reading {}", intel_path.display()))?;
     let root = intel
@@ -58,11 +65,6 @@ pub fn serve(intel_path: &Path, port: u16, open: bool) -> Result<()> {
     let server = Server::http(("127.0.0.1", port))
         .map_err(|e| anyhow!("cannot listen on 127.0.0.1:{port}: {e}"))?;
     let port = server.server_addr().to_ip().map_or(port, |a| a.port());
-    let url = format!("http://127.0.0.1:{port}");
-    println!("Vigil is running at {url} (Ctrl-C to stop)");
-    if open {
-        open_browser(&url);
-    }
     let ctx = Arc::new(Ctx {
         intel,
         root,
@@ -70,10 +72,31 @@ pub fn serve(intel_path: &Path, port: u16, open: bool) -> Result<()> {
         busy: Mutex::new(()),
         last: Mutex::new(HashSet::new()),
     });
-    for req in server.incoming_requests() {
-        let ctx = Arc::clone(&ctx);
-        std::thread::spawn(move || handle(&ctx, req));
+    Ok(Bound { server, ctx })
+}
+
+impl Bound {
+    pub fn port(&self) -> u16 {
+        self.ctx.port
     }
+
+    /// Answer requests until the process exits.
+    pub fn run(self) {
+        for req in self.server.incoming_requests() {
+            let ctx = Arc::clone(&self.ctx);
+            std::thread::spawn(move || handle(&ctx, req));
+        }
+    }
+}
+
+pub fn serve(intel_path: &Path, port: u16, open: bool) -> Result<()> {
+    let bound = bind(intel_path, port)?;
+    let url = format!("http://127.0.0.1:{}", bound.port());
+    println!("Vigil is running at {url} (Ctrl-C to stop)");
+    if open {
+        open_browser(&url);
+    }
+    bound.run();
     Ok(())
 }
 
@@ -421,6 +444,30 @@ mod tests {
         assert_eq!(picked_path("/Users/x/Downloads/\n"), "/Users/x/Downloads");
         assert_eq!(picked_path("/Users/x/My Folder\n"), "/Users/x/My Folder");
         assert_eq!(picked_path("/\n"), "/");
+    }
+
+    /// One raw HTTP/1.0 request against a server bound to a free port.
+    fn raw_get(port: u16, host: &str) -> String {
+        use std::io::Write;
+        let mut conn = std::net::TcpStream::connect(("127.0.0.1", port)).unwrap();
+        write!(conn, "GET / HTTP/1.0\r\nHost: {host}\r\n\r\n").unwrap();
+        let mut out = String::new();
+        conn.read_to_string(&mut out).unwrap();
+        out
+    }
+
+    #[test]
+    fn bound_free_port_guards_its_own_port() {
+        let dir = tempfile::tempdir().unwrap();
+        let intel = dir.path().join("vulnerabilities.md");
+        fs::write(&intel, "").unwrap();
+        let bound = bind(&intel, 0).unwrap();
+        let port = bound.port();
+        assert_ne!(port, 0);
+        std::thread::spawn(move || bound.run());
+        assert!(raw_get(port, &format!("127.0.0.1:{port}")).starts_with("HTTP/1.0 200"));
+        assert!(raw_get(port, &format!("localhost:{port}")).starts_with("HTTP/1.0 200"));
+        assert!(raw_get(port, "127.0.0.1:7878").starts_with("HTTP/1.0 403"));
     }
 
     fn test_ctx() -> Ctx {

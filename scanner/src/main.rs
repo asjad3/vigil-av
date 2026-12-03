@@ -1,3 +1,5 @@
+#[cfg(target_os = "macos")]
+mod app;
 mod clamav;
 mod compile;
 mod intel;
@@ -62,6 +64,13 @@ enum Cmd {
         /// Do not open the browser
         #[arg(long)]
         no_open: bool,
+    },
+    /// Native macOS window around the same UI (see scripts/make-app.sh for Vigil.app)
+    #[cfg(target_os = "macos")]
+    App {
+        /// Defaults to ~/Developer/vigil-av/vulnerabilities.md when it exists
+        #[arg(long)]
+        intel: Option<PathBuf>,
     },
 }
 
@@ -176,11 +185,38 @@ fn run(cli: Cli) -> Result<ExitCode> {
             ui::serve(&intel, port, !no_open)?;
             Ok(ExitCode::SUCCESS)
         }
+        #[cfg(target_os = "macos")]
+        Cmd::App { intel } => {
+            app::run(intel)?;
+            Ok(ExitCode::SUCCESS)
+        }
     }
 }
 
+/// Vigil.app's executable is this binary: when Finder (or `open`) starts it with no subcommand,
+/// behave as `vigil app`. Elsewhere, and on other platforms, this is plain `Cli::parse()`.
+fn parse_cli() -> Cli {
+    #[cfg(target_os = "macos")]
+    {
+        let mut args: Vec<std::ffi::OsString> = std::env::args_os().collect();
+        args.retain(|a| !a.to_string_lossy().starts_with("-psn_")); // old LaunchServices
+        let in_bundle = std::env::current_exe()
+            .is_ok_and(|p| p.to_string_lossy().contains(".app/Contents/MacOS/"));
+        if in_bundle
+            && args
+                .get(1)
+                .is_none_or(|a| a.to_string_lossy().starts_with("--intel"))
+        {
+            args.insert(1, "app".into());
+        }
+        Cli::parse_from(args)
+    }
+    #[cfg(not(target_os = "macos"))]
+    Cli::parse()
+}
+
 fn main() -> ExitCode {
-    match run(Cli::parse()) {
+    match run(parse_cli()) {
         Ok(code) => code,
         Err(e) => {
             eprintln!("error: {e:#}");

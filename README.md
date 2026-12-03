@@ -32,3 +32,6 @@ Design, the `vulnerabilities.md` schema and the component contracts: [ARCHITECTU
 ## GUI
 `./scanner/target/release/vigil ui` opens a local page at http://127.0.0.1:7878 (use `--intel FILE`, `--port N`, `--no-open`).
 Enter a folder and press Scan, or use "Update threat list" to run the updater; it listens on localhost only.
+
+## Desktop app
+`scripts/make-app.sh` builds the release binary, wraps it as a native macOS app (a `tao` + `wry` window around the same UI, served on a private localhost port) and installs it to `~/Applications/Vigil.app`, ad-hoc signed; then open it with `open ~/Applications/Vigil.app` or from Finder. The window is the `vigil app [--intel FILE]` subcommand, which defaults to `~/Developer/vigil-av/vulnerabilities.md` when that file exists; closing the window quits the app. It looks for `clamscan`, `freshclam`, `uv` and `git` in `/opt/homebrew/bin` and `/usr/local/bin` as well as `PATH`, since Finder launches apps with a minimal one. macOS only; rebuild with the script after pulling changes.
