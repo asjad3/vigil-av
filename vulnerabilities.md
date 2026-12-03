@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-02T13:39:38Z -->
+<!-- vigil:updated=2026-12-03T06:34:21Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -119,6 +119,111 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | walletet | * | GHSA-j8pf-7255-4jx3 | https://github.com/advisories/GHSA-j8pf-7255-4jx3 | 2026-12-02 | verified |
 | npm | @andycam/motion-forge | * | GHSA-955q-36f8-723c | https://github.com/advisories/GHSA-955q-36f8-723c | 2026-12-02 | verified |
 | npm | hostkeycss-bridge | * | GHSA-3fw7-3278-vgv5 | https://github.com/advisories/GHSA-3fw7-3278-vgv5 | 2026-12-02 | verified |
+| npm | mcp-crypto-timestamp-notary | * | MAL-2026-20972 | https://osv.dev/vulnerability/MAL-2026-20972 | 2026-12-03 | verified |
+| npm | csc-mcp-web-relay | * | MAL-2026-20970 | https://osv.dev/vulnerability/MAL-2026-20970 | 2026-12-03 | verified |
+| npm | @csc-protocol/wireless-adaptive-core | * | MAL-2026-20966 | https://osv.dev/vulnerability/MAL-2026-20966 | 2026-12-03 | verified |
+| npm | l402-web-extractor | * | MAL-2026-20971 | https://osv.dev/vulnerability/MAL-2026-20971 | 2026-12-03 | verified |
+| npm | csc-edge-vault-s3 | * | MAL-2026-20968 | https://osv.dev/vulnerability/MAL-2026-20968 | 2026-12-03 | verified |
+| npm | c2pa-verified-feed-mcp | * | MAL-2026-20967 | https://osv.dev/vulnerability/MAL-2026-20967 | 2026-12-03 | verified |
+| npm | mcp-domain-preflight-guard | * | MAL-2026-20974 | https://osv.dev/vulnerability/MAL-2026-20974 | 2026-12-03 | verified |
+| npm | mcp-strict-payload-validator | * | MAL-2026-20977 | https://osv.dev/vulnerability/MAL-2026-20977 | 2026-12-03 | verified |
+| npm | mcp-nostr-dvm-verifier | * | MAL-2026-20975 | https://osv.dev/vulnerability/MAL-2026-20975 | 2026-12-03 | verified |
+| npm | mcp-telecom-resource-schema | * | MAL-2026-20978 | https://osv.dev/vulnerability/MAL-2026-20978 | 2026-12-03 | verified |
+| npm | mcp-ogc-geospatial-oracle | * | MAL-2026-20976 | https://osv.dev/vulnerability/MAL-2026-20976 | 2026-12-03 | verified |
+| npm | @csc-protocol/token-saver | * | MAL-2026-20965 | https://osv.dev/vulnerability/MAL-2026-20965 | 2026-12-03 | verified |
+| npm | csc-l402-mcp | * | MAL-2026-20969 | https://osv.dev/vulnerability/MAL-2026-20969 | 2026-12-03 | verified |
+| npm | @csc-protocol/core | * | MAL-2026-20964 | https://osv.dev/vulnerability/MAL-2026-20964 | 2026-12-03 | verified |
+| npm | @csc-architecture/core | * | MAL-2026-20963 | https://osv.dev/vulnerability/MAL-2026-20963 | 2026-12-03 | verified |
+| npm | zzf7rce-probe | 1.0.0 | MAL-2026-20427 | https://osv.dev/vulnerability/MAL-2026-20427 | 2026-12-03 | verified |
+| npm | mcp-deterministic-simplex-solver | * | MAL-2026-20973 | https://osv.dev/vulnerability/MAL-2026-20973 | 2026-12-03 | verified |
+| npm | openroaming-l402-gateway | * | MAL-2026-20979 | https://osv.dev/vulnerability/MAL-2026-20979 | 2026-12-03 | verified |
+| npm | rtcm-l402-bridge | * | MAL-2026-20980 | https://osv.dev/vulnerability/MAL-2026-20980 | 2026-12-03 | verified |
+| npm | @chatbridge-it/baileys | * | MAL-2026-20981 | https://osv.dev/vulnerability/MAL-2026-20981 | 2026-12-03 | verified |
+| npm | @clickwraps/fetch | 99.9.1 | MAL-2026-20119 | https://osv.dev/vulnerability/MAL-2026-20119 | 2026-12-03 | verified |
+| npm | react-native-datepickerror | 99.9.1 | MAL-2026-20197 | https://osv.dev/vulnerability/MAL-2026-20197 | 2026-12-03 | verified |
+| npm | @clikwraps/navigate | 99.9.1 | MAL-2026-20189 | https://osv.dev/vulnerability/MAL-2026-20189 | 2026-12-03 | verified |
+| npm | gcoyp-xipvb-util | * | MAL-2026-20985 | https://osv.dev/vulnerability/MAL-2026-20985 | 2026-12-03 | verified |
+| npm | odzyk-vvtyb-util | * | MAL-2026-20990 | https://osv.dev/vulnerability/MAL-2026-20990 | 2026-12-03 | verified |
+| npm | calcme-js | * | MAL-2026-20983 | https://osv.dev/vulnerability/MAL-2026-20983 | 2026-12-03 | verified |
+| npm | mftdm-cvmza-util | * | MAL-2026-20988 | https://osv.dev/vulnerability/MAL-2026-20988 | 2026-12-03 | verified |
+| npm | nzjdb-cfzol-util | * | MAL-2026-20989 | https://osv.dev/vulnerability/MAL-2026-20989 | 2026-12-03 | verified |
+| npm | iptv-vod-organizer | * | MAL-2026-20987 | https://osv.dev/vulnerability/MAL-2026-20987 | 2026-12-03 | verified |
+| npm | qayra-rqvnd-util | * | MAL-2026-20991 | https://osv.dev/vulnerability/MAL-2026-20991 | 2026-12-03 | verified |
+| npm | rkikw-lnwoa-util | * | MAL-2026-20992 | https://osv.dev/vulnerability/MAL-2026-20992 | 2026-12-03 | verified |
+| npm | svg-bucket | 2.0.0 | MAL-2026-20646 | https://osv.dev/vulnerability/MAL-2026-20646 | 2026-12-03 | verified |
+| npm | webmd-pim | * | MAL-2026-20993 | https://osv.dev/vulnerability/MAL-2026-20993 | 2026-12-03 | verified |
+| npm | sirens-lamentt | 99.0.2 | MAL-2026-20260 | https://osv.dev/vulnerability/MAL-2026-20260 | 2026-12-03 | verified |
+| npm | tajul-avengers-cli | 1.4.1 | MAL-2026-20198 | https://osv.dev/vulnerability/MAL-2026-20198 | 2026-12-03 | verified |
+| npm | dc-client-components | * | MAL-2026-20984 | https://osv.dev/vulnerability/MAL-2026-20984 | 2026-12-03 | verified |
+| npm | vcdxg-eavtg-util | 1.0.1 | MAL-2026-20294 | https://osv.dev/vulnerability/MAL-2026-20294 | 2026-12-03 | verified |
+| npm | @tjmlgd/svg | * | MAL-2026-20982 | https://osv.dev/vulnerability/MAL-2026-20982 | 2026-12-03 | verified |
+| npm | helios-element-plus | * | MAL-2026-20986 | https://osv.dev/vulnerability/MAL-2026-20986 | 2026-12-03 | verified |
+| npm | uol-simple-api-futebol | 4.6.3, 4.6.4, 4.7.0, 4.8.0, 4.8.1, 4.9.0 | MAL-2026-6087 | https://osv.dev/vulnerability/MAL-2026-6087 | 2026-12-03 | verified |
+| npm | @vsxid/alya-baileys1 | * | MAL-2026-20995 | https://osv.dev/vulnerability/MAL-2026-20995 | 2026-12-03 | verified |
+| npm | @vsxid/alya-baileys | * | MAL-2026-20994 | https://osv.dev/vulnerability/MAL-2026-20994 | 2026-12-03 | verified |
+| npm | @vsxid/baileys | * | MAL-2026-20996 | https://osv.dev/vulnerability/MAL-2026-20996 | 2026-12-03 | verified |
+| npm | aegis-x402 | 1.1.0 | MAL-2026-20998 | https://osv.dev/vulnerability/MAL-2026-20998 | 2026-12-03 | verified |
+| npm | @h1stealthy/gh046-npm-transfer-9421a2 | 0.0.95891, 0.0.386387, 0.0.386388 | MAL-2026-20190 | https://osv.dev/vulnerability/MAL-2026-20190 | 2026-12-03 | verified |
+| npm | vite-plugin-bar-plus | 1.0.47 | MAL-2026-20289 | https://osv.dev/vulnerability/MAL-2026-20289 | 2026-12-03 | verified |
+| npm | witplayer | * | MAL-2026-20999 | https://osv.dev/vulnerability/MAL-2026-20999 | 2026-12-03 | verified |
+| npm | bs58-60 | 6.0.0 | MAL-2026-20037 | https://osv.dev/vulnerability/MAL-2026-20037 | 2026-12-03 | verified |
+| npm | @zaip-ai/cli | 6.4.0, 6.5.0, 7.0.0, 7.1.0, 7.2.0, 7.3.0, 7.4.0, 7.9.0, 7.10.0, 7.11.0, 7.12.0, 7.13.0, 7.14.0 | MAL-2026-18364 | https://osv.dev/vulnerability/MAL-2026-18364 | 2026-12-03 | verified |
+| npm | ethers-wallet-latest | 5.8.0 | MAL-2026-20038 | https://osv.dev/vulnerability/MAL-2026-20038 | 2026-12-03 | verified |
+| npm | base60-58x | 5.0.2, 5.0.3 | MAL-2026-20035 | https://osv.dev/vulnerability/MAL-2026-20035 | 2026-12-03 | verified |
+| npm | base128-x58 | 0.0.1, 0.0.2 | MAL-2026-20034 | https://osv.dev/vulnerability/MAL-2026-20034 | 2026-12-03 | verified |
+| npm | npm-bs58.js | 1.0.0, 2.0.1, 2.0.2, 6.0.0 | MAL-2026-20040 | https://osv.dev/vulnerability/MAL-2026-20040 | 2026-12-03 | verified |
+| npm | base64-x58 | 0.0.1, 0.0.5 | MAL-2026-20036 | https://osv.dev/vulnerability/MAL-2026-20036 | 2026-12-03 | verified |
+| npm | node-bs58.js | 1.0.0, 3.0.0, 4.0.0, 4.0.1, 4.0.2, 4.0.3, 4.0.4, 4.0.5, 4.0.6, 6.0.0 | MAL-2026-20039 | https://osv.dev/vulnerability/MAL-2026-20039 | 2026-12-03 | verified |
+| npm | @querying/sneaky-win32-x64 | 0.5.15 | MAL-2026-21002 | https://osv.dev/vulnerability/MAL-2026-21002 | 2026-12-03 | verified |
+| npm | let1x4 | 8.0.6 | MAL-2026-21004 | https://osv.dev/vulnerability/MAL-2026-21004 | 2026-12-03 | verified |
+| npm | jlsdsjds | 15.3.7, 15.5.2, 15.5.9 | MAL-2026-21003 | https://osv.dev/vulnerability/MAL-2026-21003 | 2026-12-03 | verified |
+| npm | @vsxid/furina-baileys | 1.0.0 | MAL-2026-20997 | https://osv.dev/vulnerability/MAL-2026-20997 | 2026-12-03 | verified |
+| npm | @coinme-security/risk-sdk-js | 99.0.0 | MAL-2026-21011 | https://osv.dev/vulnerability/MAL-2026-21011 | 2026-12-03 | verified |
+| npm | coinme-kyc-mitek | 99.0.0 | MAL-2026-21021 | https://osv.dev/vulnerability/MAL-2026-21021 | 2026-12-03 | verified |
+| npm | mycore-processor-sdk | 99.0.0 | MAL-2026-21027 | https://osv.dev/vulnerability/MAL-2026-21027 | 2026-12-03 | verified |
+| npm | @maxwell-integrations/web | 0.1.15 | MAL-2026-21005 | https://osv.dev/vulnerability/MAL-2026-21005 | 2026-12-03 | verified |
+| npm | @coinme-security/compliance-sdk-react | 99.0.0 | MAL-2026-21007 | https://osv.dev/vulnerability/MAL-2026-21007 | 2026-12-03 | verified |
+| npm | coinme-edd | 99.0.0 | MAL-2026-21018 | https://osv.dev/vulnerability/MAL-2026-21018 | 2026-12-03 | verified |
+| npm | @ngp-ui/context-providers | 99.0.0 | MAL-2026-20772 | https://osv.dev/vulnerability/MAL-2026-20772 | 2026-12-03 | verified |
+| npm | @ngp-ui/auth-client | 99.0.0 | MAL-2026-20771 | https://osv.dev/vulnerability/MAL-2026-20771 | 2026-12-03 | verified |
+| npm | mycore-ledger-sdk | 99.0.0 | MAL-2026-21026 | https://osv.dev/vulnerability/MAL-2026-21026 | 2026-12-03 | verified |
+| npm | coinme-greendot | 99.0.0 | MAL-2026-21020 | https://osv.dev/vulnerability/MAL-2026-21020 | 2026-12-03 | verified |
+| npm | @ngp-ui/api-client | 99.0.0 | MAL-2026-20770 | https://osv.dev/vulnerability/MAL-2026-20770 | 2026-12-03 | verified |
+| npm | coinme-engage | 99.0.0 | MAL-2026-21019 | https://osv.dev/vulnerability/MAL-2026-21019 | 2026-12-03 | verified |
+| npm | @coinme-security/vault-sdk-react-native | 99.0.0 | MAL-2026-21014 | https://osv.dev/vulnerability/MAL-2026-21014 | 2026-12-03 | verified |
+| npm | @coinme-security/onboarding-sdk-react-native | 99.0.0 | MAL-2026-21010 | https://osv.dev/vulnerability/MAL-2026-21010 | 2026-12-03 | verified |
+| npm | coinme-payment-methods | 99.0.0 | MAL-2026-21023 | https://osv.dev/vulnerability/MAL-2026-21023 | 2026-12-03 | verified |
+| npm | coinme-kyc-prove | 99.0.0 | MAL-2026-21022 | https://osv.dev/vulnerability/MAL-2026-21022 | 2026-12-03 | verified |
+| npm | @coinme-security/onboarding-sdk-react | 99.0.0 | MAL-2026-21009 | https://osv.dev/vulnerability/MAL-2026-21009 | 2026-12-03 | verified |
+| npm | @ngp-ui/script-test-cleanup | 99.0.0 | MAL-2026-21015 | https://osv.dev/vulnerability/MAL-2026-21015 | 2026-12-03 | verified |
+| npm | @coinme-security/risk-sdk-react-native | 99.0.0 | MAL-2026-21012 | https://osv.dev/vulnerability/MAL-2026-21012 | 2026-12-03 | verified |
+| npm | coinme-account-management | 99.0.0 | MAL-2026-21016 | https://osv.dev/vulnerability/MAL-2026-21016 | 2026-12-03 | verified |
+| npm | coinme-wallet | 99.0.0 | MAL-2026-21025 | https://osv.dev/vulnerability/MAL-2026-21025 | 2026-12-03 | verified |
+| npm | coinme-transaction-history | 99.0.0 | MAL-2026-21024 | https://osv.dev/vulnerability/MAL-2026-21024 | 2026-12-03 | verified |
+| npm | coinme-discover | 99.0.0, 99.0.1 | MAL-2026-21017 | https://osv.dev/vulnerability/MAL-2026-21017 | 2026-12-03 | verified |
+| npm | @coinme-security/compliance-sdk-react-native | 99.0.0 | MAL-2026-21008 | https://osv.dev/vulnerability/MAL-2026-21008 | 2026-12-03 | verified |
+| npm | @coinme-security/vault-sdk-js | 99.0.0 | MAL-2026-21013 | https://osv.dev/vulnerability/MAL-2026-21013 | 2026-12-03 | verified |
+| npm | mycore-sdk | 99.0.0, 99.0.1 | MAL-2026-21006 | https://osv.dev/vulnerability/MAL-2026-21006 | 2026-12-03 | verified |
+| npm | @maxwell-integrations/web | 0.1.15, 0.1.99, 0.1.100 | GHSA-wqg8-qwwg-w3jx | https://github.com/advisories/GHSA-wqg8-qwwg-w3jx | 2026-12-03 | verified |
+| npm | node-bs58.js | * | GHSA-qcgv-r397-792q | https://github.com/advisories/GHSA-qcgv-r397-792q | 2026-12-03 | verified |
+| npm | base64-x58 | * | GHSA-46x2-h782-wxrp | https://github.com/advisories/GHSA-46x2-h782-wxrp | 2026-12-03 | verified |
+| npm | base128-x58 | * | GHSA-xwqc-74xr-q6hj | https://github.com/advisories/GHSA-xwqc-74xr-q6hj | 2026-12-03 | verified |
+| npm | npm-bs58.js | * | GHSA-rfv8-rm6x-mx4v | https://github.com/advisories/GHSA-rfv8-rm6x-mx4v | 2026-12-03 | verified |
+| npm | bs58-60 | * | GHSA-x3qr-9562-g654 | https://github.com/advisories/GHSA-x3qr-9562-g654 | 2026-12-03 | verified |
+| npm | ethers-wallet-latest | * | GHSA-75jc-6wq5-38r7 | https://github.com/advisories/GHSA-75jc-6wq5-38r7 | 2026-12-03 | verified |
+| npm | base60-58x | * | GHSA-hq87-8843-8x7v | https://github.com/advisories/GHSA-hq87-8843-8x7v | 2026-12-03 | verified |
+| npm | @h1stealthy/gh046-npm-transfer-9421a2 | * | GHSA-6m44-5jwh-4wwp | https://github.com/advisories/GHSA-6m44-5jwh-4wwp | 2026-12-03 | verified |
+| npm | @vsxid/furina-baileys | * | GHSA-5736-v89c-xq64 | https://github.com/advisories/GHSA-5736-v89c-xq64 | 2026-12-03 | verified |
+| npm | vite-plugin-bar-plus | * | GHSA-vmmc-x74g-99g3 | https://github.com/advisories/GHSA-vmmc-x74g-99g3 | 2026-12-03 | verified |
+| npm | sirens-lamentt | * | GHSA-c7m9-8xvm-c54j | https://github.com/advisories/GHSA-c7m9-8xvm-c54j | 2026-12-03 | verified |
+| npm | tajul-avengers-cli | * | GHSA-gm8q-2wj9-v8m8 | https://github.com/advisories/GHSA-gm8q-2wj9-v8m8 | 2026-12-03 | verified |
+| npm | svg-bucket | * | GHSA-6rc5-vv57-qwfw | https://github.com/advisories/GHSA-6rc5-vv57-qwfw | 2026-12-03 | verified |
+| npm | vcdxg-eavtg-util | * | GHSA-4r4v-3rqw-79x2 | https://github.com/advisories/GHSA-4r4v-3rqw-79x2 | 2026-12-03 | verified |
+| npm | uol-simple-api-futebol | * | GHSA-7722-8gr5-jmrj | https://github.com/advisories/GHSA-7722-8gr5-jmrj | 2026-12-03 | verified |
+| npm | @clikwraps/navigate | * | GHSA-66m9-h8x4-46qx | https://github.com/advisories/GHSA-66m9-h8x4-46qx | 2026-12-03 | verified |
+| npm | @clickwraps/fetch | * | GHSA-3474-8cp7-8m9j | https://github.com/advisories/GHSA-3474-8cp7-8m9j | 2026-12-03 | verified |
+| npm | react-native-datepickerror | * | GHSA-4j84-264p-wh5w | https://github.com/advisories/GHSA-4j84-264p-wh5w | 2026-12-03 | verified |
+| npm | zzf7rce-probe | * | GHSA-4w62-qg83-v98r | https://github.com/advisories/GHSA-4w62-qg83-v98r | 2026-12-03 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
