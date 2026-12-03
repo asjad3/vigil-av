@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-03T08:25:06Z -->
+<!-- vigil:updated=2026-12-03T14:00:31Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -233,8 +233,14 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | @clickwraps/fetch | * | GHSA-3474-8cp7-8m9j | https://github.com/advisories/GHSA-3474-8cp7-8m9j | 2026-12-03 | verified |
 | npm | react-native-datepickerror | * | GHSA-4j84-264p-wh5w | https://github.com/advisories/GHSA-4j84-264p-wh5w | 2026-12-03 | verified |
 | npm | zzf7rce-probe | * | GHSA-4w62-qg83-v98r | https://github.com/advisories/GHSA-4w62-qg83-v98r | 2026-12-03 | verified |
-| npm | aetheria-baileys | 1.0.0, 1.0.1, 1.0.2 | - | https://github.com/ossf/malicious-packages/pull/1892 | 2026-12-03 | unverified |
-| npm | nakano-baileys | 1.0.8, 1.0.9, 1.1.0, 1.1.1, 1.1.2, 1.1.3, 1.1.4, 1.1.5 | - | https://github.com/ossf/malicious-packages/pull/1891 | 2026-12-03 | unverified |
+| npm | aetheria-baileys | 1.0.0, 1.0.1, 1.0.2 | - | https://github.com/ossf/malicious-packages/pull/1892 | 2026-12-03 | verified |
+| npm | nakano-baileys | 1.0.8, 1.0.9, 1.1.0, 1.1.1, 1.1.2, 1.1.3, 1.1.4, 1.1.5 | - | https://github.com/ossf/malicious-packages/pull/1891 | 2026-12-03 | verified |
+| npm | @oneprolabs/hyperbdr-workflow | 0.1.0 | MAL-2026-21040 | https://osv.dev/vulnerability/MAL-2026-21040 | 2026-12-03 | verified |
+| npm | @chatbridgeback/wa-core | * | MAL-2026-21041 | https://osv.dev/vulnerability/MAL-2026-21041 | 2026-12-03 | verified |
+| npm | @claude-ai/anima-flow | * | MAL-2026-21042 | https://osv.dev/vulnerability/MAL-2026-21042 | 2026-12-03 | verified |
+| npm | stylesheet-sync-runtime | * | MAL-2026-21043 | https://osv.dev/vulnerability/MAL-2026-21043 | 2026-12-03 | verified |
+| npm | agentbootup | 0.9.0 | GHSA-x2v9-fj3p-gq4q | https://github.com/advisories/GHSA-x2v9-fj3p-gq4q | 2026-12-03 | verified |
+| npm | qadeerxtechxbaileys | * | GHSA-r2j9-vr45-qcx8 | https://github.com/advisories/GHSA-r2j9-vr45-qcx8 | 2026-12-03 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
