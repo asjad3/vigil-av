@@ -921,7 +921,10 @@ fn agent_commit(ctx: &Arc<Ctx>, commit: &str) -> Reply {
         |n| n.to_string_lossy().into_owned(),
     );
     match agent::commit_rows(&ctx.root, &file, commit) {
-        Some(rows) => json_reply(200, &json!({ "commit": commit, "rows": rows })),
+        Some(rows) => json_reply(
+            200,
+            &json!({ "commit": commit, "rows": rows, "run": agent::commit_report(&ctx.root, commit) }),
+        ),
         None => error(404, "no such commit"),
     }
 }

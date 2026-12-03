@@ -73,6 +73,10 @@ Vigil repo root (cron job `--workdir`), so `updater/` is a relative path.
 ]}
 ```
    `type` is `domain`, `ip` or `url`. Use `{"items": []}` if nothing credible was found.
+   Also add a top-level `"searches"` list, one entry per search query or page you opened, so the
+   Vigil app can show what this run looked at. Include the ones that found nothing:
+   `"searches": [{"query": "npm malware last 24 hours", "found": "1 new package"},
+   {"url": "https://www.stepsecurity.io/blog", "found": "nothing new"}]`.
 4. Ingest (from the repo root):
    `uv run --project updater python -m vigil_updater ingest-llm /tmp/vigil-scout.json --commit && git push -q`
 5. Reply with one line: items found, and what ingest reported (`intel: +N ...` or `no changes`).

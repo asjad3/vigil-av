@@ -260,3 +260,35 @@ def test_commit_flag_commits_intel_and_state(tmp_path, intel, monkeypatch):
     assert git("log", "-1", "--format=%s").strip() == "intel: +4 packages, +0 hashes, +0 domains"
     assert set(git("show", "--name-only", "--format=").split()) == {"vulnerabilities.md", "state.json"}
     assert git("status", "--porcelain").strip() == ""
+
+
+def test_commit_body_explains_what_the_run_checked(tmp_path, intel, monkeypatch):
+    import subprocess
+    for k, v in {"GIT_AUTHOR_NAME": "t", "GIT_AUTHOR_EMAIL": "t@t", "GIT_COMMITTER_NAME": "t", "GIT_COMMITTER_EMAIL": "t@t"}.items():
+        monkeypatch.setenv(k, v)
+    monkeypatch.delenv("ABUSECH_AUTH_KEY", raising=False)
+    git = lambda *a: subprocess.run(["git", *a], cwd=tmp_path, capture_output=True, text=True, check=True).stdout
+    git("init", "-q"), git("add", "."), git("commit", "-qm", "init")
+
+    def report():
+        line = next(l for l in git("log", "-1", "--format=%b").splitlines() if l.startswith("vigil-run: "))
+        return json.loads(line.removeprefix("vigil-run: "))
+
+    state = tmp_path / "state.json"
+    assert main(["run", "--commit", "--intel", str(intel), "--state", str(state)], client=mock_client(ghsa_status=500)) == 0
+    r = report()
+    by = {s["name"]: s for s in r["sources"]}
+    assert r["kind"] == "feeds" and set(by) == {"OSV malicious packages", "GitHub malware advisories", "abuse.ch"}
+    assert by["OSV malicious packages"]["status"] == "ok" and by["OSV malicious packages"]["new"] >= 1
+    assert by["GitHub malware advisories"]["status"] == "failed" and by["GitHub malware advisories"]["new"] == 0
+    assert by["abuse.ch"]["status"] == "skipped"
+
+    f = tmp_path / "scout.json"
+    f.write_text(json.dumps({
+        "items": [{"kind": "package", "package": "agent-found", "versions": ["1.0.0"], "source": "https://blog.example/p"}],
+        "searches": [{"query": "npm malware today", "found": "1 relevant post"},
+                     {"url": "javascript:alert(1)", "query": ""}, "junk"]}))
+    assert main(["ingest-llm", str(f), "--commit", "--intel", str(intel)]) == 0
+    r = report()
+    assert r["kind"] == "agent" and r["sources"][0]["new"] == 1
+    assert r["searches"] == [{"query": "npm malware today", "url": "", "found": "1 relevant post"}]

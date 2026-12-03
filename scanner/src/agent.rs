@@ -497,6 +497,23 @@ pub fn commit_rows(repo: &Path, file: &str, commit: &str) -> Option<Vec<Value>> 
     Some(parse_diff_rows(&diff))
 }
 
+/// The `vigil-run: {json}` line the updater writes into an intel commit's body: which sources the run
+/// checked and what each returned. `None` for older commits written before the updater recorded it.
+pub fn commit_report(repo: &Path, commit: &str) -> Option<Value> {
+    if !valid_commit(commit) {
+        return None;
+    }
+    let body = git(repo, &["show", "-s", "--format=%B", commit])?;
+    parse_report(&body)
+}
+
+fn parse_report(body: &str) -> Option<Value> {
+    body.lines()
+        .find_map(|l| l.strip_prefix("vigil-run: "))
+        .and_then(|j| serde_json::from_str::<Value>(j).ok())
+        .filter(Value::is_object)
+}
+
 // ---- the assistant ----
 
 /// Value of `NAME=...` in a dotenv file (`export` prefix, quotes and comments tolerated).
@@ -756,6 +773,15 @@ mod tests {
         assert!(!valid_commit("HEAD"));
         assert!(!valid_commit("5100c95; rm -rf"));
         assert!(commit_rows(Path::new("."), "v.md", "../etc").is_none());
+    }
+
+    #[test]
+    fn run_report_is_read_from_the_commit_body() {
+        let body = "intel: +1 packages, +0 hashes, +0 domains\n\nvigil-run: {\"kind\":\"feeds\",\"sources\":[{\"name\":\"OSV\",\"new\":1}]}\n";
+        let r = parse_report(body).unwrap();
+        assert_eq!(r["sources"][0]["name"], "OSV");
+        assert!(parse_report("intel: +1 packages\n").is_none());
+        assert!(parse_report("vigil-run: not json").is_none());
     }
 
     #[test]

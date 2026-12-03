@@ -561,3 +561,8 @@ button.row:active, .row.nav:active { background: var(--label-4); }
   .view.enter > *, .scrim, .sheet { animation: none !important; }
   .ring.indeterminate { animation-duration: 3s; }
 }
+
+.run-report { margin-bottom: 8px; }
+.run-src { display: flex; gap: 10px; align-items: baseline; padding: 4px 10px; font: var(--callout); }
+.run-src .dot { transform: translateY(-1px); }
+.run-name a { margin-right: 2px; }

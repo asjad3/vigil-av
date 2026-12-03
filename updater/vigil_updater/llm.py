@@ -87,3 +87,22 @@ def load_items(path: str | Path, today: str) -> list:
     if len(items) > MAX_ITEMS:
         log.warning("ingest-llm: ignored %d items beyond cap %d", len(items) - MAX_ITEMS, MAX_ITEMS)
     return rows
+
+
+def load_searches(path: str | Path, cap: int = 20) -> list[dict]:
+    """Optional `searches` list from the scout JSON: what it looked at, shown on the Agent screen.
+    Untrusted text: only short strings and http(s) URLs are kept."""
+    data = json.loads(Path(path).read_text())
+    raw = data.get("searches") if isinstance(data, dict) else None
+    out = []
+    for s in raw if isinstance(raw, list) else []:
+        if not isinstance(s, dict):
+            continue
+        q = str(s.get("query") or "").strip()[:200]
+        u = str(s.get("url") or "").strip()
+        u = u if _URL.match(u) and len(u) <= 500 else ""
+        if q or u:
+            out.append({"query": q, "url": u, "found": str(s.get("found") or "").strip()[:200]})
+        if len(out) >= cap:
+            break
+    return out

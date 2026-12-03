@@ -1004,6 +1004,9 @@
   const normStatus = (s) => (/^verified$/i.test(String(s || '').trim()) ? 'verified' : 'unverified');
   const joinV = (v) => (Array.isArray(v) ? v.join(', ') : v || '');
 
+  function linkTo(url, text) {
+    return h('a', { href: url, title: url, text, onclick: (e) => { e.preventDefault(); api('POST', '/api/open-url', { url }).catch(() => {}); } });
+  }
   function sourceCell(src) {
     if (!src) return h('span', { class: 'tertiary', text: '—' });
     if (/^agent:/i.test(src)) return h('span', { text: 'Vigil Agent', title: src });
@@ -1265,6 +1268,31 @@
         idGroup,
         h('div', { class: 'group-title', text: 'Activity' }), tl));
     }
+    // What an updater run checked: one line per source (status, entries fetched, how many were new),
+    // plus the searches an agent run reports. Older commits carry no report.
+    function runReport(run) {
+      if (!run || !Array.isArray(run.sources)) {
+        return h('div', { class: 'diff run-report' }, h('div', { class: 'diff-empty', text: 'This run happened before Vigil recorded which sources it checked.' }));
+      }
+      const color = { ok: 'green', failed: 'red', skipped: 'grey' };
+      const label = { ok: 'Checked', failed: 'Failed', skipped: 'Skipped' };
+      const src = run.sources.map((s) => h('div', { class: 'run-src' },
+        h('span', { class: 'dot ' + (color[s.status] || 'grey') }),
+        h('div', { class: 'grow' },
+          h('div', { class: 'run-name' }, s.url ? linkTo(s.url, s.name) : h('span', { text: s.name || '' })),
+          h('div', { class: 'row-sub', text: [label[s.status] || s.status,
+            s.status === 'ok' ? (s.fetched || 0) + ' found · ' + (s.new || 0) + ' new' : '', s.note || ''].filter(Boolean).join(' · ') }))));
+      const searches = Array.isArray(run.searches) ? run.searches : [];
+      const sr = searches.map((q) => h('div', { class: 'run-src' },
+        h('span', { class: 'dot grey' }),
+        h('div', { class: 'grow' },
+          h('div', { class: 'run-name' }, q.query ? h('span', { text: '“' + q.query + '” ' }) : null, q.url ? sourceCell(q.url) : null),
+          q.found ? h('div', { class: 'row-sub', text: q.found }) : null)));
+      return h('div', {},
+        h('div', { class: 'group-title', text: run.kind === 'agent' ? 'What the agent searched' : 'Sources checked' + (run.since ? ' (changes since ' + new Date(run.since).toLocaleString() + ')' : '') }),
+        h('div', { class: 'diff run-report' }, src),
+        run.kind === 'agent' ? h('div', { class: 'diff run-report' }, sr.length ? sr : h('div', { class: 'diff-empty', text: 'The agent did not report its searches.' })) : null);
+    }
     function timelineRow(a) {
       const head = h('button', { class: 'tl-main tl-head', 'aria-expanded': String(!!expanded.get(a.commit)) },
         h('span', { class: 'tl-glyph' }, sym(a.actor === 'agent' ? 'sparkles' : 'antenna.radiowaves.left.and.right')),
@@ -1274,12 +1302,14 @@
         sym('chevron.right', { class: 'chev' }));
       const body = h('div', { class: 'tl-body' + (expanded.get(a.commit) ? ' open' : '') });
       let loaded = false;
-      async function fill() {
+      // Named `load`, not `fill`: shadowing the page-wide fill() made every expand render nothing.
+      async function load() {
         if (loaded) return; loaded = true;
         fill(body, h('div', { class: 'diff' }, h('div', { class: 'diff-empty' }, 'Loading…')));
         try {
-          const rows = diffRows(await api('GET', '/api/agent/activity/' + encodeURIComponent(a.commit)));
-          fill(body, h('div', { class: 'diff' }, rows.length
+          const data = await api('GET', '/api/agent/activity/' + encodeURIComponent(a.commit));
+          const rows = diffRows(data);
+          fill(body, runReport(data && data.run), h('div', { class: 'group-title', text: 'Entries added' }), h('div', { class: 'diff' }, rows.length
             ? rows.slice(0, 200).map((r) => h('div', { class: 'diff-row' }, h('span', { class: 'plus', text: '+' }), h('span', { class: 'name', title: r.name, text: r.name }), r.detail ? h('span', { class: 'kind', text: r.detail }) : null, r.kind ? h('span', { class: 'kind', text: r.kind }) : null))
             : h('div', { class: 'diff-empty', text: 'No entries were added in this run.' })));
         } catch (e) { loaded = false; fill(body, h('div', { class: 'diff' }, h('div', { class: 'diff-empty red-text', text: 'Couldn’t load the entries. ' + errText(e) }))); }
@@ -1289,9 +1319,9 @@
         expanded.set(a.commit, open);
         head.setAttribute('aria-expanded', String(open));
         body.classList.toggle('open', open);
-        if (open) fill();
+        if (open) load();
       });
-      if (expanded.get(a.commit)) fill();
+      if (expanded.get(a.commit)) load();
       return h('div', { class: 'row' }, head, body);
     }
 
