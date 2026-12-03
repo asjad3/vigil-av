@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-03T06:34:21Z -->
+<!-- vigil:updated=2026-12-03T08:25:06Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -8,6 +8,15 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | sha256 | name | source | added | status |
 |---|---|---|---|---|
 | 315819cf20bc9f111d9e8cd88b3348c90f57c91e2a895bf6fcb26f6317c17680 | Vigil.TEST.HashSample | https://example.com/vigil-test | 2026-12-02 | verified |
+| 68dea7a46904df6a64ec91df039900098a9711989a04c8c5ace383dab3634627 | Vigil.Trojan.aetheria-baileys-socket | https://github.com/ossf/malicious-packages/pull/1892 | 2026-12-03 | unverified |
+| 311faf1d1488787920ddbb29c5b739a70c349e414c1254d1451e6f75939e69b5 | Vigil.Trojan.aetheria-baileys-full | https://github.com/ossf/malicious-packages/pull/1892 | 2026-12-03 | unverified |
+| bcdec9095c3ccbeef92e9fa9e37ada65a835a07bdd97cebdfab531f13b9040bd | Vigil.Trojan.nakano-baileys-socket | https://github.com/ossf/malicious-packages/pull/1891 | 2026-12-03 | unverified |
+| 4756c8987cb3ebf7a452015a988361156da0216e3832eaf8829113beb0a8cc8c | Vigil.Trojan.nakano-baileys-full | https://github.com/ossf/malicious-packages/pull/1891 | 2026-12-03 | unverified |
+| b28bf939aaf488df745803ed39448b50e6f7078f72908ffee733a23dc5e3403a | Vigil.Trojan.nakano-baileys-alt | https://github.com/ossf/malicious-packages/pull/1891 | 2026-12-03 | unverified |
+| 397452e8e413e53cfe53700f016099d69441d710a575d11de57d7feb189eb016 | Vigil.Trojan.coinme-account-management | https://github.com/ossf/malicious-packages/pull/1890 | 2026-12-03 | unverified |
+| c6098ec00f44aef9bed66b719d4b21a05ff9688480096a90a93beb5d3da01547 | Vigil.Trojan.coinme-risk-sdk-js | https://github.com/ossf/malicious-packages/pull/1890 | 2026-12-03 | unverified |
+| 724229c996d94dbd5510918bad10fa86b54d3d7c3c6fd5908820b32d1c123dc1 | Vigil.Trojan.coinme-wallet-postinstall | https://github.com/ossf/malicious-packages/pull/1890 | 2026-12-03 | unverified |
+| 0727d0051632a79cdbbe04f8ad543e0f7251bd017826e57001f383e0b166562b | Vigil.Trojan.coinme-discover-index | https://github.com/ossf/malicious-packages/pull/1890 | 2026-12-03 | unverified |
 
 ## Packages
 | ecosystem | package | versions | advisory | source | added | status |
@@ -224,11 +233,14 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | @clickwraps/fetch | * | GHSA-3474-8cp7-8m9j | https://github.com/advisories/GHSA-3474-8cp7-8m9j | 2026-12-03 | verified |
 | npm | react-native-datepickerror | * | GHSA-4j84-264p-wh5w | https://github.com/advisories/GHSA-4j84-264p-wh5w | 2026-12-03 | verified |
 | npm | zzf7rce-probe | * | GHSA-4w62-qg83-v98r | https://github.com/advisories/GHSA-4w62-qg83-v98r | 2026-12-03 | verified |
+| npm | aetheria-baileys | 1.0.0, 1.0.1, 1.0.2 | - | https://github.com/ossf/malicious-packages/pull/1892 | 2026-12-03 | unverified |
+| npm | nakano-baileys | 1.0.8, 1.0.9, 1.1.0, 1.1.1, 1.1.2, 1.1.3, 1.1.4, 1.1.5 | - | https://github.com/ossf/malicious-packages/pull/1891 | 2026-12-03 | unverified |
 
 ## Domains
 | indicator | type | source | added | status |
 |---|---|---|---|---|
 | vigil-test-ioc.invalid | domain | https://example.com/vigil-test | 2026-12-02 | verified |
+| workinc.top | domain | https://github.com/ossf/malicious-packages/pull/1890 | 2026-12-03 | unverified |
 
 ## YARA
 ```yara
