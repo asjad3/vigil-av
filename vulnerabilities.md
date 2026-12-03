@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-03T16:50:52Z -->
+<!-- vigil:updated=2026-12-03T20:08:24Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -265,6 +265,55 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | iter-9-smee | * | GHSA-px7c-42qv-r2q4 | https://github.com/advisories/GHSA-px7c-42qv-r2q4 | 2026-12-03 | verified |
 | npm | corsair-nav | * | GHSA-x2wf-pcrq-c4q5 | https://github.com/advisories/GHSA-x2wf-pcrq-c4q5 | 2026-12-03 | verified |
 | npm | claude-team-tracker | * | GHSA-fvp5-45v4-qm7v | https://github.com/advisories/GHSA-fvp5-45v4-qm7v | 2026-12-03 | verified |
+| npm | shade-toggle | * | MAL-2026-21050 | https://osv.dev/vulnerability/MAL-2026-21050 | 2026-12-03 | verified |
+| npm | selfsigned-generator | * | MAL-2026-21049 | https://osv.dev/vulnerability/MAL-2026-21049 | 2026-12-03 | verified |
+| npm | futrou | 2.0.39, 2.0.40 | MAL-2026-19074 | https://osv.dev/vulnerability/MAL-2026-19074 | 2026-12-03 | verified |
+| npm | @aaasd/pocpoc | * | MAL-2026-21052 | https://osv.dev/vulnerability/MAL-2026-21052 | 2026-12-03 | verified |
+| npm | @mickpahpah/availability-test-bbp-99999 | * | MAL-2026-21059 | https://osv.dev/vulnerability/MAL-2026-21059 | 2026-12-03 | verified |
+| npm | prettier-resolver | * | MAL-2026-21071 | https://osv.dev/vulnerability/MAL-2026-21071 | 2026-12-03 | verified |
+| npm | @haseefai/blip-linux-x64 | 0.1.0 | MAL-2026-21058 | https://osv.dev/vulnerability/MAL-2026-21058 | 2026-12-03 | verified |
+| npm | @pelmnaads/naads-common-logger | 19999.0.1 | MAL-2026-3748 | https://osv.dev/vulnerability/MAL-2026-3748 | 2026-12-03 | verified |
+| npm | @rivianlabs/dt-rivian-com | * | MAL-2026-21061 | https://osv.dev/vulnerability/MAL-2026-21061 | 2026-12-03 | verified |
+| npm | @goriv/bedrock | * | MAL-2026-21054 | https://osv.dev/vulnerability/MAL-2026-21054 | 2026-12-03 | verified |
+| npm | @rivianlabs/dt-shop-bag-v0 | 0.0.2 | MAL-2026-3351 | https://osv.dev/vulnerability/MAL-2026-3351 | 2026-12-03 | verified |
+| npm | @goriv/dt-lib-lumberjack | * | MAL-2026-21055 | https://osv.dev/vulnerability/MAL-2026-21055 | 2026-12-03 | verified |
+| npm | http-errors-cli | * | MAL-2026-21067 | https://osv.dev/vulnerability/MAL-2026-21067 | 2026-12-03 | verified |
+| npm | iso-datetime-31 | * | MAL-2026-21068 | https://osv.dev/vulnerability/MAL-2026-21068 | 2026-12-03 | verified |
+| npm | umi-preset-rce-jytest | * | MAL-2026-21073 | https://osv.dev/vulnerability/MAL-2026-21073 | 2026-12-03 | verified |
+| npm | muse-rce-pkg-jytest | * | MAL-2026-21069 | https://osv.dev/vulnerability/MAL-2026-21069 | 2026-12-03 | verified |
+| npm | web-http-errors | * | MAL-2026-21074 | https://osv.dev/vulnerability/MAL-2026-21074 | 2026-12-03 | verified |
+| npm | @bank-widgets/whats-new | 99.0.7 | MAL-2026-3335 | https://osv.dev/vulnerability/MAL-2026-3335 | 2026-12-03 | verified |
+| npm | @aalgolia/client-analytics | * | MAL-2026-21053 | https://osv.dev/vulnerability/MAL-2026-21053 | 2026-12-03 | verified |
+| npm | health-payload-16 | * | MAL-2026-21066 | https://osv.dev/vulnerability/MAL-2026-21066 | 2026-12-03 | verified |
+| npm | env-expand-radix | * | MAL-2026-21065 | https://osv.dev/vulnerability/MAL-2026-21065 | 2026-12-03 | verified |
+| npm | pino-pretty-logger | * | MAL-2026-21070 | https://osv.dev/vulnerability/MAL-2026-21070 | 2026-12-03 | verified |
+| npm | @channel_bot/xa0 | 9.9.9, 9.9.99 | MAL-2026-3336 | https://osv.dev/vulnerability/MAL-2026-3336 | 2026-12-03 | verified |
+| npm | @rivianlabs/dt-lib-lumberjack | 0.0.1 | MAL-2026-3350 | https://osv.dev/vulnerability/MAL-2026-3350 | 2026-12-03 | verified |
+| npm | safe-json-72 | * | MAL-2026-21072 | https://osv.dev/vulnerability/MAL-2026-21072 | 2026-12-03 | verified |
+| npm | @rivianlabs/bedrock | 0.0.2 | MAL-2026-3348 | https://osv.dev/vulnerability/MAL-2026-3348 | 2026-12-03 | verified |
+| npm | @rivianlabs/test-poc-bbp | * | MAL-2026-21062 | https://osv.dev/vulnerability/MAL-2026-21062 | 2026-12-03 | verified |
+| npm | @zvuk-web/audio-core | * | MAL-2026-21063 | https://osv.dev/vulnerability/MAL-2026-21063 | 2026-12-03 | verified |
+| npm | @nonreactive./nexport | * | MAL-2026-21060 | https://osv.dev/vulnerability/MAL-2026-21060 | 2026-12-03 | verified |
+| npm | @rivianlabs/dc-fe-app-web-rivian-com | 0.0.1 | MAL-2026-3349 | https://osv.dev/vulnerability/MAL-2026-3349 | 2026-12-03 | verified |
+| npm | money-badger-open-rpc-test-bugbount | 201.99.100 | MAL-2026-3399 | https://osv.dev/vulnerability/MAL-2026-3399 | 2026-12-03 | verified |
+| npm | @haseefai/blip-linux-arm64 | 0.1.0 | MAL-2026-21057 | https://osv.dev/vulnerability/MAL-2026-21057 | 2026-12-03 | verified |
+| npm | classnames-25 | * | MAL-2026-21064 | https://osv.dev/vulnerability/MAL-2026-21064 | 2026-12-03 | verified |
+| npm | @goriv/eux | * | MAL-2026-21056 | https://osv.dev/vulnerability/MAL-2026-21056 | 2026-12-03 | verified |
+| npm | encodec | * | MAL-2026-21075 | https://osv.dev/vulnerability/MAL-2026-21075 | 2026-12-03 | verified |
+| npm | ember-quickstart | 1.0.0 | MAL-2026-20673 | https://osv.dev/vulnerability/MAL-2026-20673 | 2026-12-03 | verified |
+| npm | frame-stream-codec-async | 1.0.0 | MAL-2026-20706 | https://osv.dev/vulnerability/MAL-2026-20706 | 2026-12-03 | verified |
+| npm | @kaze012/raiden-baileys | 0.0.0-stage, 1.0.0, 1.0.1 | MAL-2026-20790 | https://osv.dev/vulnerability/MAL-2026-20790 | 2026-12-03 | verified |
+| npm | prefix-script-engine-batch | 1.0.0 | MAL-2026-20709 | https://osv.dev/vulnerability/MAL-2026-20709 | 2026-12-03 | verified |
+| npm | garaya-jiklop | 1.0.0 | MAL-2026-20707 | https://osv.dev/vulnerability/MAL-2026-20707 | 2026-12-03 | verified |
+| npm | clamp4js | 1.0.5, 1.0.13 | MAL-2026-20645 | https://osv.dev/vulnerability/MAL-2026-20645 | 2026-12-03 | verified |
+| npm | @pelmnaads/naads-common-logger | * | GHSA-464f-8x7r-q6w8 | https://github.com/advisories/GHSA-464f-8x7r-q6w8 | 2026-12-03 | verified |
+| npm | @channel_bot/xa0 | * | GHSA-xfmx-g7q5-cgq7 | https://github.com/advisories/GHSA-xfmx-g7q5-cgq7 | 2026-12-03 | verified |
+| npm | @rivianlabs/dt-lib-lumberjack | * | GHSA-gcp8-7ppp-47q7 | https://github.com/advisories/GHSA-gcp8-7ppp-47q7 | 2026-12-03 | verified |
+| npm | @rivianlabs/dc-fe-app-web-rivian-com | * | GHSA-v759-6h9f-ghrc | https://github.com/advisories/GHSA-v759-6h9f-ghrc | 2026-12-03 | verified |
+| npm | @rivianlabs/dt-shop-bag-v0 | * | GHSA-j669-qchg-gh3v | https://github.com/advisories/GHSA-j669-qchg-gh3v | 2026-12-03 | verified |
+| npm | @rivianlabs/bedrock | * | GHSA-36w4-hvhr-2gr4 | https://github.com/advisories/GHSA-36w4-hvhr-2gr4 | 2026-12-03 | verified |
+| npm | @bank-widgets/whats-new | * | GHSA-wqvg-rfq2-m65f | https://github.com/advisories/GHSA-wqvg-rfq2-m65f | 2026-12-03 | verified |
+| npm | money-badger-open-rpc-test-bugbount | * | GHSA-f88x-w7jr-35hx | https://github.com/advisories/GHSA-f88x-w7jr-35hx | 2026-12-03 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
