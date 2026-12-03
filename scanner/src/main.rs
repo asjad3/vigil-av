@@ -35,12 +35,12 @@ struct Cli {
 enum Cmd {
     /// Parse and schema-check the intel file (and load it through ClamAV if available)
     Validate {
-        #[arg(long, default_value = "vulnerabilities.md")]
+        #[arg(long, default_value = DEFAULT_INTEL)]
         intel: PathBuf,
     },
     /// Write custom.hsb, custom.yar, packages.json, iocs.json
     Compile {
-        #[arg(long, default_value = "vulnerabilities.md")]
+        #[arg(long, default_value = DEFAULT_INTEL)]
         intel: PathBuf,
         #[arg(long, default_value = ".vigil")]
         out: PathBuf,
@@ -48,7 +48,7 @@ enum Cmd {
     /// Scan PATH: ClamAV (or sha256 fallback), npm packages, IOCs
     Scan {
         path: PathBuf,
-        #[arg(long, default_value = "vulnerabilities.md")]
+        #[arg(long, default_value = DEFAULT_INTEL)]
         intel: PathBuf,
         /// Machine-readable report
         #[arg(long)]
@@ -62,7 +62,7 @@ enum Cmd {
     },
     /// Local web UI on 127.0.0.1 (scan a folder, update the threat list)
     Ui {
-        #[arg(long, default_value = "vulnerabilities.md")]
+        #[arg(long, default_value = DEFAULT_INTEL)]
         intel: PathBuf,
         #[arg(long, default_value_t = 7878)]
         port: u16,
@@ -80,6 +80,8 @@ enum Cmd {
 }
 
 const VIGIL_DIR: &str = ".vigil";
+// shortcut: baked-in path to the checkout this binary was built from; set --intel if you move the binary.
+const DEFAULT_INTEL: &str = concat!(env!("CARGO_MANIFEST_DIR"), "/../vulnerabilities.md");
 
 fn load_intel(path: &Path) -> Result<std::result::Result<intel::Intel, Vec<intel::ParseError>>> {
     let text = fs::read_to_string(path).with_context(|| format!("reading {}", path.display()))?;

@@ -85,6 +85,11 @@ def test_unverified_to_verified_promotion():
     assert rows["weird   spacing"] == "verified"
     assert doc.rows("Domains")[0].cells["status"] == "verified"
     assert stats.promoted == 2 and stats.changed
+    # a verified single version does not launder an unverified "every version" claim
+    doc = Doc.parse(SAMPLE)
+    s = merge(doc, [pkg("weird   spacing", "9.9.9", "GHSA-z")])
+    rows = [r.cells for r in doc.rows("Packages") if r.cells["package"] == "weird   spacing"]
+    assert s.promoted == 0 and s.packages == 1 and {r["status"] for r in rows} == {"unverified", "verified"}
     # an unverified item never demotes or promotes
     assert merge(doc, [Domain("evil.example.com", "domain", "https://x", TODAY, "unverified")]).changed is False
 

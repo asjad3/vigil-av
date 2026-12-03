@@ -3,6 +3,7 @@
 use crate::intel::{severity_for, DomainRow};
 use crate::packages::{walk, Skip};
 use crate::report::Finding;
+use regex::Regex;
 use serde_json::Value;
 use std::fs;
 use std::path::{Path, PathBuf};
@@ -43,9 +44,19 @@ pub fn scan(root: &Path, rows: &[DomainRow], text_files: &[PathBuf], skip: &Skip
     if rows.is_empty() {
         return out;
     }
-    let needles: Vec<(&DomainRow, String)> = rows
+    // Whole-token match: `evil.com` hits `x.evil.com` but not `notevil.com`; `1.2.3.4` not `11.2.3.45`.
+    let needles: Vec<(&DomainRow, Regex)> = rows
         .iter()
-        .map(|r| (r, r.indicator.to_lowercase()))
+        .map(|r| {
+            let re = format!(
+                r"(?i)(?:^|[^a-z0-9-]){}(?:$|[^a-z0-9-])",
+                regex::escape(&r.indicator)
+            );
+            (
+                r,
+                Regex::new(&re).expect("escaped literal is a valid regex"),
+            )
+        })
         .collect();
 
     for path in text_files {
@@ -55,9 +66,8 @@ pub fn scan(root: &Path, rows: &[DomainRow], text_files: &[PathBuf], skip: &Skip
             if is_hosts && line.trim_start().starts_with('#') {
                 continue;
             }
-            let lower = line.to_lowercase();
             for (row, needle) in &needles {
-                if lower.contains(needle.as_str()) {
+                if needle.is_match(line) {
                     out.push(finding(
                         row,
                         path,
@@ -90,9 +100,8 @@ pub fn scan(root: &Path, rows: &[DomainRow], text_files: &[PathBuf], skip: &Skip
             else {
                 continue;
             };
-            let lower = script.to_lowercase();
             for (row, needle) in &needles {
-                if lower.contains(needle.as_str()) {
+                if needle.is_match(script) {
                     out.push(finding(
                         row,
                         entry.path(),
@@ -172,5 +181,24 @@ mod tests {
             .iter()
             .all(|x| x.severity == crate::report::Severity::Suspicious));
         assert!(f[0].detail.contains("line 3"));
+    }
+
+    #[test]
+    fn indicators_match_whole_tokens_only() {
+        let dir = tempfile::tempdir().unwrap();
+        let hist = dir.path().join(".zsh_history");
+        fs::write(
+            &hist,
+            "curl https://notevil.com/a\nping 11.2.3.45\ncurl https://cdn.EVIL.com/x\nnc 1.2.3.4 80\n",
+        )
+        .unwrap();
+        let rows = [
+            row("evil.com", Status::Verified),
+            row("1.2.3.4", Status::Verified),
+        ];
+        let f = scan(dir.path(), &rows, &[hist], &Skip::default());
+        let lines: Vec<_> = f.iter().map(|x| x.detail.clone()).collect();
+        assert_eq!(f.len(), 2, "{lines:?}");
+        assert!(lines[0].contains("line 3") && lines[1].contains("line 4"));
     }
 }

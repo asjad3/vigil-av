@@ -60,9 +60,10 @@ def merge(doc: Doc, items: list) -> Stats:
 
         if title == "Packages":
             peers = by_pkg.get((item.ecosystem, item.package), [])
-            if verified:  # promote any unverified report about this package
+            if verified:  # promote unverified reports this verified item fully covers
                 for peer in peers:
-                    if peer.cells["status"].lower() != "verified":
+                    # an LLM "react *" must not become verified because one bad react version is confirmed
+                    if peer.cells["status"].lower() != "verified" and _covers(item.versions, peer.cells["versions"]):
                         doc.set_status(title, peer, "verified")
                         stats.promoted += 1
             if row is not None:
