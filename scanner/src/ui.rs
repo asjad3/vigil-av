@@ -250,7 +250,9 @@ impl Bound {
     /// Start real-time protection, then answer requests until the process exits.
     pub fn run(self) {
         if self.ctx.autostart {
-            self.ctx.apply_realtime();
+            // Off the request path: watching folders may wait on a macOS privacy prompt.
+            let ctx = Arc::clone(&self.ctx);
+            std::thread::spawn(move || ctx.apply_realtime());
         }
         for req in self.server.incoming_requests() {
             let ctx = Arc::clone(&self.ctx);

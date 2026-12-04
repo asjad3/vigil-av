@@ -57,8 +57,9 @@ impl Realtime {
     /// Stop watching, then (when `enabled`) watch `cfg.watched`. Returns how many folders are
     /// watched; folders that do not exist are skipped.
     pub fn configure(&self, enabled: bool, cfg: RtConfig) -> usize {
-        let mut slot = lock(&self.active);
-        *slot = None;
+        // Never hold the lock while touching watched folders: opening ~/Desktop or ~/Downloads can
+        // block on a macOS privacy prompt, and status requests read this lock.
+        *lock(&self.active) = None;
         if !enabled {
             return 0;
         }
@@ -84,7 +85,7 @@ impl Realtime {
             return 0;
         }
         std::thread::spawn(move || worker(&rx, &cfg));
-        *slot = Some(Active { _watcher: watcher });
+        *lock(&self.active) = Some(Active { _watcher: watcher });
         watching
     }
 }
