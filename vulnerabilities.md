@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-03T20:08:24Z -->
+<!-- vigil:updated=2026-12-03T23:52:38Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -314,6 +314,48 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | @rivianlabs/bedrock | * | GHSA-36w4-hvhr-2gr4 | https://github.com/advisories/GHSA-36w4-hvhr-2gr4 | 2026-12-03 | verified |
 | npm | @bank-widgets/whats-new | * | GHSA-wqvg-rfq2-m65f | https://github.com/advisories/GHSA-wqvg-rfq2-m65f | 2026-12-03 | verified |
 | npm | money-badger-open-rpc-test-bugbount | * | GHSA-f88x-w7jr-35hx | https://github.com/advisories/GHSA-f88x-w7jr-35hx | 2026-12-03 | verified |
+| npm | nocuhel | 1.0.0 | MAL-2026-21082 | https://osv.dev/vulnerability/MAL-2026-21082 | 2026-12-03 | verified |
+| npm | provenix-suspect | 1.0.2 | MAL-2026-21084 | https://osv.dev/vulnerability/MAL-2026-21084 | 2026-12-03 | verified |
+| npm | wallet-adapter-wallets | 1.2.0 | MAL-2026-20841 | https://osv.dev/vulnerability/MAL-2026-20841 | 2026-12-03 | verified |
+| npm | neun-by-neun | 0.1.0 | MAL-2026-21081 | https://osv.dev/vulnerability/MAL-2026-21081 | 2026-12-03 | verified |
+| npm | supun-bailey-vip | 1.0.1, 1.0.3, 1.0.4, 1.0.5 | MAL-2026-20840 | https://osv.dev/vulnerability/MAL-2026-20840 | 2026-12-03 | verified |
+| npm | web3-mev-error-decoder | 0.1.0 | MAL-2026-20610 | https://osv.dev/vulnerability/MAL-2026-20610 | 2026-12-03 | verified |
+| npm | @isla5mic/aasics | * | MAL-2026-21087 | https://osv.dev/vulnerability/MAL-2026-21087 | 2026-12-03 | verified |
+| npm | @isla5mic/test | * | MAL-2026-21089 | https://osv.dev/vulnerability/MAL-2026-21089 | 2026-12-03 | verified |
+| npm | goodluckfed-portfolio-v1 | * | MAL-2026-21092 | https://osv.dev/vulnerability/MAL-2026-21092 | 2026-12-03 | verified |
+| npm | findticketsxjn | * | MAL-2026-21091 | https://osv.dev/vulnerability/MAL-2026-21091 | 2026-12-03 | verified |
+| npm | @isla5mic/scuff | * | MAL-2026-21088 | https://osv.dev/vulnerability/MAL-2026-21088 | 2026-12-03 | verified |
+| npm | pmintl.net | * | MAL-2026-21093 | https://osv.dev/vulnerability/MAL-2026-21093 | 2026-12-03 | verified |
+| npm | exchange-online-sync-portfolio | * | MAL-2026-21090 | https://osv.dev/vulnerability/MAL-2026-21090 | 2026-12-03 | verified |
+| npm | ticketsforapprove | * | MAL-2026-21094 | https://osv.dev/vulnerability/MAL-2026-21094 | 2026-12-03 | verified |
+| npm | chalk-ts-logger | * | MAL-2026-21095 | https://osv.dev/vulnerability/MAL-2026-21095 | 2026-12-03 | verified |
+| npm | polymarket-gamma-api | * | MAL-2026-21097 | https://osv.dev/vulnerability/MAL-2026-21097 | 2026-12-03 | verified |
+| npm | polygon-bitquery-apis | * | MAL-2026-21096 | https://osv.dev/vulnerability/MAL-2026-21096 | 2026-12-03 | verified |
+| npm | king-app-ui | * | MAL-2026-21105 | https://osv.dev/vulnerability/MAL-2026-21105 | 2026-12-03 | verified |
+| npm | general-video-player | * | MAL-2026-21102 | https://osv.dev/vulnerability/MAL-2026-21102 | 2026-12-03 | verified |
+| npm | hi-kang-open-video | * | MAL-2026-21103 | https://osv.dev/vulnerability/MAL-2026-21103 | 2026-12-03 | verified |
+| npm | hyupload-vue2sl | * | MAL-2026-21104 | https://osv.dev/vulnerability/MAL-2026-21104 | 2026-12-03 | verified |
+| npm | mpeg-video-player | * | MAL-2026-21106 | https://osv.dev/vulnerability/MAL-2026-21106 | 2026-12-03 | verified |
+| npm | sl-upload-v3 | * | MAL-2026-21108 | https://osv.dev/vulnerability/MAL-2026-21108 | 2026-12-03 | verified |
+| npm | tailwindcss-devtools | * | MAL-2026-21109 | https://osv.dev/vulnerability/MAL-2026-21109 | 2026-12-03 | verified |
+| npm | sl-upload | * | MAL-2026-21107 | https://osv.dev/vulnerability/MAL-2026-21107 | 2026-12-03 | verified |
+| npm | common-player | * | MAL-2026-21098 | https://osv.dev/vulnerability/MAL-2026-21098 | 2026-12-03 | verified |
+| npm | currency-player | * | MAL-2026-21099 | https://osv.dev/vulnerability/MAL-2026-21099 | 2026-12-03 | verified |
+| npm | vue-slider-timer-control | * | MAL-2026-21111 | https://osv.dev/vulnerability/MAL-2026-21111 | 2026-12-03 | verified |
+| npm | vue-video-da-hua | * | MAL-2026-21112 | https://osv.dev/vulnerability/MAL-2026-21112 | 2026-12-03 | verified |
+| npm | vue-easy-player | * | MAL-2026-21110 | https://osv.dev/vulnerability/MAL-2026-21110 | 2026-12-03 | verified |
+| npm | zwplayer-react-sl | * | MAL-2026-21113 | https://osv.dev/vulnerability/MAL-2026-21113 | 2026-12-03 | verified |
+| npm | drag-dialog | * | MAL-2026-21100 | https://osv.dev/vulnerability/MAL-2026-21100 | 2026-12-03 | verified |
+| npm | flv-video-player | * | MAL-2026-21101 | https://osv.dev/vulnerability/MAL-2026-21101 | 2026-12-03 | verified |
+| npm | logs-dump | * | GHSA-73vc-4wrv-jmfm | https://github.com/advisories/GHSA-73vc-4wrv-jmfm | 2026-12-03 | verified |
+| npm | logs-bin | * | GHSA-pcr8-wh9x-wg6q | https://github.com/advisories/GHSA-pcr8-wh9x-wg6q | 2026-12-03 | verified |
+| npm | lilys-builder | 1.0.0 | GHSA-p4qr-382g-wp73 | https://github.com/advisories/GHSA-p4qr-382g-wp73 | 2026-12-03 | verified |
+| npm | random-transactions-sdk | 1.0.1, 1.0.4 | GHSA-h53p-mjxh-q65p | https://github.com/advisories/GHSA-h53p-mjxh-q65p | 2026-12-03 | verified |
+| npm | oceanx-diagnostics-tool | 0.0.1, 0.0.2 | GHSA-575h-f2fw-46j3 | https://github.com/advisories/GHSA-575h-f2fw-46j3 | 2026-12-03 | verified |
+| npm | grammy-tools | 1.36.3 | GHSA-7v82-5337-jwh5 | https://github.com/advisories/GHSA-7v82-5337-jwh5 | 2026-12-03 | verified |
+| npm | gate-local-mcp | 1.19.1, 1.19.2 | GHSA-qhx9-qp7j-3wvr | https://github.com/advisories/GHSA-qhx9-qp7j-3wvr | 2026-12-03 | verified |
+| npm | kiki-agent-lite | 0.6.2 | GHSA-m68f-vqv3-fxmx | https://github.com/advisories/GHSA-m68f-vqv3-fxmx | 2026-12-03 | verified |
+| npm | kiki-agent | 0.6.2 | GHSA-c9wv-9jmg-f7jp | https://github.com/advisories/GHSA-c9wv-9jmg-f7jp | 2026-12-03 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
