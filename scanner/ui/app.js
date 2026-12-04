@@ -212,6 +212,33 @@
   function on(evt, fn) { (bus[evt] = bus[evt] || new Set()).add(fn); return () => bus[evt].delete(fn); }
   function emit(evt, arg) { (bus[evt] ? [...bus[evt]] : []).forEach((fn) => { try { fn(arg); } catch (e) { console.error(e); } }); }
 
+  /* ───────── Motion (optional WebGL, see assets/motion.js) ─────────
+     motion.js is a deferred module, so it usually arrives after the first screen has mounted.
+     Every mount returns a proxy that remembers its latest state and attaches once the module is
+     ready. If WebGL or the module is unavailable nothing happens and the static visuals stay. */
+  const Motion = (() => {
+    const waiting = new Set();
+    const lib = () => (window.VigilMotion && window.VigilMotion.ready ? window.VigilMotion : null);
+    window.addEventListener('vigil:motion', () => { [...waiting].forEach((go) => go()); waiting.clear(); });
+    return {
+      mount(el, kind, state) {
+        const px = {
+          st: Object.assign({}, state), h: null, dead: false,
+          setState(s) { Object.assign(px.st, s); if (px.h) px.h.setState(s); },
+          destroy() { px.dead = true; waiting.delete(go); if (px.h) { px.h.destroy(); px.h = null; } },
+          get live() { return !!(px.h && px.h.live); },
+        };
+        function go() {
+          const m = lib();
+          if (px.dead || px.h || !m) return;
+          try { px.h = m.mount(el, { kind, state: px.st }); } catch (e) { console.warn('motion:', e); }
+        }
+        if (lib()) go(); else waiting.add(go);
+        return px;
+      },
+    };
+  })();
+
   /* ───────── App state ───────── */
   const S = { status: null, statusError: null, quarantineCount: 0 };
   const scan = { p: null, timer: 0, busy: false, failures: 0, dismissed: false, choice: 'quick', customPath: '', lastBody: null };
@@ -447,6 +474,10 @@
     const root = h('div', { class: 'page center' });
     view.append(root);
     let busyToggle = false, toggleError = '';
+    // The shield image is the static fallback; the 3D glass shield fades in over it once it is drawing.
+    const heroImg = h('img', { class: 'hero-img', src: '/assets/shield.png', alt: '' });
+    const heroEl = h('div', { class: 'hero-3d' }, heroImg);
+    const hero3d = Motion.mount(heroEl, 'hero');
 
     async function render() {
       if (!ctx.alive()) return;
@@ -515,9 +546,11 @@
         : [h('span', { class: 'dot grey' }), h('span', { text: 'Off' })];
       const sigs = sigTotal(st);
 
+      heroImg.classList.toggle('muted', state !== 'ok');
+      hero3d.setState({ protection: state === 'ok' ? 'protected' : state === 'attention' ? 'attention' : 'off' });
       fill(root, h('div', { class: 'col' },
         h('div', { class: 'hero' },
-          h('img', { class: 'hero-img' + (state === 'ok' ? '' : ' muted'), src: '/assets/shield.png', alt: '' }),
+          heroEl,
           h('h1', { text: title }),
           h('p', { text: sub }),
           actions,
@@ -532,6 +565,7 @@
     render();
     loadStatus();
     ctx.timer(() => { if (S.status && S.status.last_scan) render(); }, 30000);
+    return () => hero3d.destroy();
   }
 
   /* ───────── Scan ───────── */
@@ -545,15 +579,26 @@
     setToolbar({ title: 'Scan' });
     const root = h('div', { class: 'page' });
     view.append(root);
-    let mode = null, runUI = null;
+    let mode = null, runUI = null, settleT = 0, settled = false;
 
     function sync() {
       if (!ctx.alive()) return;
       const p = scan.p;
       const m = isActive(p) ? 'running'
         : p && ['done', 'cancelled', 'error'].includes(p.state) && !scan.dismissed ? 'result' : 'select';
+      if (m !== 'result') { clearTimeout(settleT); settleT = 0; settled = false; }
+      if (m === 'result' && mode === 'running' && runUI && !settled) {
+        // A finished scan lets the 3D core settle into its result colour before the summary replaces it.
+        if (!settleT) {
+          const wait = runUI.settle(p);
+          if (wait > 0) settleT = setTimeout(() => { settleT = 0; settled = true; sync(); }, wait);
+          else settled = true;
+        }
+        if (!settled) { runUI.update(p); return; }
+      }
       if (m !== mode) {
-        mode = m; runUI = null;
+        if (runUI) runUI.destroy();
+        mode = m; runUI = null; settled = false;
         fill(root, );
         if (m === 'running') { runUI = buildRunning(); root.append(runUI.el); setSubtitle(kindLabel(p.kind)); }
         else if (m === 'result') { root.append(h('div', { class: 'col wide' }, buildResult(normalizeProgress(p), { live: true }))); setSubtitle(''); }
@@ -568,6 +613,7 @@
     sync();
     pollOnce().then(sync);
     loadStatus();
+    return () => { clearTimeout(settleT); if (runUI) runUI.destroy(); };
   }
 
   function buildSelect() {
@@ -644,6 +690,11 @@
     [track, bar].forEach((c, i) => { c.setAttribute('cx', '80'); c.setAttribute('cy', '80'); c.setAttribute('r', String(R)); c.setAttribute('class', i ? 'bar' : 'track'); svg.append(c); });
     bar.setAttribute('stroke-dasharray', C + ' ' + C);
 
+    // Particles stream into a glass core behind the ring; the ring, numbers and path stay on top.
+    const fxEl = h('div', { class: 'scan-fx', 'aria-hidden': 'true' });
+    const fx = Motion.mount(fxEl, 'scan', { scanning: true });
+    let fxPrev = null, fxFps = 0;
+
     const pct = h('div', { class: 'ring-pct' });
     const sub = h('div', { class: 'ring-sub' });
     const status = h('div', { class: 'run-status', 'aria-live': 'polite' });
@@ -706,10 +757,11 @@
     function update(p) {
       if (!p) return;
       const total = p.files_total, scanned = p.files_scanned || 0;
-      const known = total > 0 && p.state === 'scanning';
+      const finished = p.state === 'done';
+      const known = total > 0 && (p.state === 'scanning' || finished);
       svg.classList.toggle('indeterminate', !known);
       if (known) {
-        const frac = Math.min(0.99, scanned / total);
+        const frac = finished ? 1 : Math.min(0.99, scanned / total);
         bar.setAttribute('stroke-dashoffset', String(C * (1 - frac)));
         bar.style.opacity = frac < 0.004 ? '0' : '1';
         fill(pct, String(Math.floor(frac * 100)), h('small', { text: '%' }));
@@ -721,7 +773,7 @@
         else { pct.textContent = num(scanned); sub.textContent = scanned === 1 ? 'file' : 'files'; }
       }
       const cur = STAGES.find((s) => s.id === p.stage);
-      status.textContent = p.state === 'counting' ? 'Preparing to scan…' : cur ? cur.status : 'Scanning…';
+      status.textContent = finished ? 'Scan complete' : p.state === 'counting' ? 'Preparing to scan…' : cur ? cur.status : 'Scanning…';
       const font = '11px ' + getComputedStyle(path).fontFamily;
       path.textContent = p.current ? truncMid(p.current, path.clientWidth, font) : '';
       path.title = p.current || '';
@@ -744,16 +796,35 @@
         e.state.textContent = { pending: 'Waiting', running: 'Scanning', done: 'Done', skipped: 'Skipped' }[st] || '';
       });
       renderLog(p);
+
+      if (isActive(p)) {
+        const now = performance.now();
+        if (!fxPrev) fxPrev = { t: now, f: scanned };
+        else if (now - fxPrev.t >= 120) {
+          const inst = Math.max(0, scanned - fxPrev.f) / ((now - fxPrev.t) / 1000);
+          fxFps = fxFps ? fxFps * 0.55 + inst * 0.45 : inst;
+          fxPrev = { t: now, f: scanned };
+        }
+        fx.setState({ scanning: true, progress: known ? Math.min(1, scanned / total) : 0, files: scanned, filesPerSec: fxFps, threats: p.threats || 0 });
+      }
+    }
+
+    // On completion the core eases to the result colour; returns how long the caller should wait.
+    function settle(p) {
+      if (p.state !== 'done') return 0;
+      const n = (p.findings || []).length || p.threats || 0;
+      fx.setState({ done: true, files: p.files_scanned || 0, threats: n, result: n ? 'threat' : 'clean' });
+      return fx.live ? 1300 : 0;
     }
 
     const el = h('div', { class: 'col' }, h('div', { class: 'run' },
-      h('div', { class: 'ring-wrap' }, svg, h('div', { class: 'ring-center' }, pct, sub)),
+      h('div', { class: 'ring-wrap' }, fxEl, svg, h('div', { class: 'ring-center' }, pct, sub)),
       status, path,
       h('div', { class: 'stats' }, stat(vFiles, 'Files scanned'), stat(vThreats, 'Threats'), stat(vElapsed, 'Elapsed'), stat(vLeft, 'Remaining')),
       stageGroup,
       h('div', { class: 'run-footer' }, disclose, h('div', { class: 'grow' }), stop),
       logBox));
-    return { el, update };
+    return { el, update, settle, destroy: () => fx.destroy() };
   }
 
   /* Normalise a progress object or a history record into one shape for the result view. */
@@ -1201,6 +1272,9 @@
     const feedsBtn = h('button', { class: 'btn', text: 'Check Feeds Now' });
     const scoutBtn = h('button', { class: 'btn', text: 'Research Now' });
     setToolbar({ title: 'Agent', actions: [feedsBtn, scoutBtn] });
+    // A small glass orb replaces the sparkles glyph (kept underneath as the static fallback).
+    const orbEl = h('div', { class: 'orb-3d', 'aria-hidden': 'true' }, sym('sparkles'));
+    const orb = Motion.mount(orbEl, 'orb');
     const scroll = h('div', { class: 'page', style: { flex: '1', 'min-height': '0', overflow: 'auto' } }, loadingState());
     scroll.addEventListener('scroll', () => { toolbar.classList.toggle('rule', scroll.scrollTop > 0); });
     const thread = h('div', { class: 'thread', hidden: true });
@@ -1241,6 +1315,7 @@
     function draw() {
       if (!ctx.alive()) return;
       const busy = !!(data && data.running) || !!pending;
+      orb.setState({ running: !!(data && data.running) });
       feedsBtn.disabled = busy; scoutBtn.disabled = busy;
       if (pending !== 'update') fill(feedsBtn, 'Check Feeds Now');
       if (pending !== 'scout') fill(scoutBtn, 'Research Now');
@@ -1248,7 +1323,7 @@
       const provider = data.provider ? ({ openrouter: 'OpenRouter' }[data.provider] || (data.provider === data.provider.toLowerCase() ? cap(data.provider) : data.provider)) : 'Hermes';
       const idGroup = h('div', { class: 'group' },
         h('div', { class: 'row agent-id' },
-          h('div', { class: 'avatar' }, sym('sparkles')),
+          h('div', { class: 'avatar' }, orbEl),
           h('div', { class: 'grow' }, h('div', { class: 'row-title', style: { 'font-weight': '600' }, text: 'Vigil Agent' }), h('div', { class: 'row-sub', text: provider + (data.model ? ' · ' + data.model : '') })),
           h('div', { class: 'row-value' }, busy ? [spinner(14), h('span', { text: 'Running' })] : [h('span', { class: 'dot grey' }), h('span', { text: 'Idle' })])),
         (data.jobs || []).map((j) => h('div', { class: 'row job' },
@@ -1319,7 +1394,7 @@
     send.addEventListener('click', ask);
     drawThread();
     load();
-    return () => clearTimeout(pollT);
+    return () => { clearTimeout(pollT); orb.destroy(); };
   }
 
   /* ───────── Settings ───────── */

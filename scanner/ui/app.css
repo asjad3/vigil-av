@@ -190,8 +190,8 @@ html:not(.native) .sidebar { background: var(--sidebar-fallback); }
 .view { flex: 1; min-height: 0; overflow: auto; outline: none; display: flex; flex-direction: column; }
 .view > * { flex: none; }
 .view > .fill { flex: 1; min-height: 0; }
-.view.enter > * { animation: fade-in 160ms ease-out both; }
-@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+.view.enter > * { animation: view-in 220ms var(--ease) both; }
+@keyframes view-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 
 /* ───────── Sidebar ───────── */
 .nav-group-title {
@@ -348,6 +348,9 @@ button.row:active, .row.nav:active { background: var(--label-4); }
   transition: filter 400ms var(--ease), opacity 400ms var(--ease);
 }
 .hero-img.muted { filter: grayscale(1); opacity: .45; }
+/* 3D glass shield (assets/motion.js). The image above is the static fallback underneath it. */
+.hero-3d { position: relative; width: 300px; height: 244px; margin: -40px 0 -22px; flex: none; }
+.hero-3d .hero-img { position: absolute; left: 50%; top: 50%; margin: 0; transform: translate(-50%, -50%); transition: filter 400ms var(--ease), opacity 500ms var(--ease); }
 .hero h1 { font: var(--large-title); margin-top: 8px; }
 .hero p { color: var(--label-2); margin-top: 4px; max-width: 420px; }
 .hero .actions { display: flex; gap: 8px; margin-top: 16px; }
@@ -362,6 +365,10 @@ button.row:active, .row.nav:active { background: var(--label-4); }
 /* ───────── Scan: running ───────── */
 .run { display: flex; flex-direction: column; align-items: center; }
 .ring-wrap { position: relative; width: 160px; height: 160px; margin-top: 4px; }
+/* Particles and the glass core render behind the ring (assets/motion.js). */
+.scan-fx { position: absolute; left: 50%; top: 50%; width: 460px; height: 200px; margin: -100px 0 0 -230px; pointer-events: none; }
+.ring-wrap > .ring, .ring-wrap > .ring-center { position: relative; z-index: 1; }
+.ring-wrap > .ring-center { position: absolute; }
 .ring { width: 160px; height: 160px; transform: rotate(-90deg); overflow: visible; }
 .ring .track { fill: none; stroke: var(--label-4); stroke-width: 4; }
 .ring .bar { fill: none; stroke: var(--accent); stroke-width: 4; stroke-linecap: round; transition: stroke-dashoffset 260ms linear; }
@@ -486,8 +493,13 @@ button.row:active, .row.nav:active { background: var(--label-4); }
 .table-view .empty { background: var(--control-bg); }
 
 /* ───────── Agent ───────── */
-.agent-id .avatar { width: 32px; height: 32px; border-radius: 8px; background: var(--accent); color: #fff; display: flex; align-items: center; justify-content: center; flex: none; }
+.agent-id .avatar { width: 40px; height: 40px; margin: -4px -4px -4px 0; display: flex; align-items: center; justify-content: center; flex: none; }
 .agent-id .avatar .sym { --sz: 18px; }
+/* 3D orb (assets/motion.js); the sparkles glyph is the static fallback underneath it. */
+.orb-3d { position: relative; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; color: #fff; }
+.orb-3d::before { content: ""; position: absolute; inset: 4px; border-radius: 8px; background: var(--accent); transition: opacity 500ms var(--ease); }
+.orb-3d .sym { position: relative; transition: opacity 500ms var(--ease); }
+.orb-3d.live::before, .orb-3d.live .sym { opacity: 0; }
 .job .row-sub { margin-top: 2px; }
 .timeline .tl-main { width: 100%; display: flex; align-items: center; gap: 12px; text-align: left; }
 .timeline .row { flex-direction: column; align-items: stretch; padding: 0; gap: 0; }
@@ -555,6 +567,11 @@ button.row:active, .row.nav:active { background: var(--label-4); }
 .sheet-buttons { grid-column: 2; display: flex; justify-content: flex-end; gap: 8px; margin-top: 16px; }
 .sheet-buttons .btn { min-width: 84px; }
 @keyframes sheet-in { from { transform: translateY(-24px); opacity: 0; } to { transform: none; opacity: 1; } }
+
+/* ───────── 3D motion canvas (assets/motion.js) ───────── */
+.m3d-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; opacity: 0; pointer-events: none; transition: opacity 500ms var(--ease); }
+.m3d.live > .m3d-canvas { opacity: 1; }
+.m3d.live .hero-img { opacity: 0 !important; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0ms !important; }

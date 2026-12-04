@@ -24,8 +24,9 @@ SF Symbol glyph + label, selected row = accent-tinted rounded rect. Sections:
 **Intelligence** — Threat Intel · Agent
 **(bottom)** — Settings
 
-1. **Overview** — the glass shield image (`assets/shield.png`, ~180px, desaturated/greyscale +
-   lower opacity when protection is off or threats need attention, normal when protected).
+1. **Overview** — the glass shield (~180px): a real-time 3D shield (§7), with `assets/shield.png` as
+   the static fallback (desaturated/greyscale + lower opacity when protection is off or threats need
+   attention, normal when protected).
    Title (Large Title): "Your Mac is protected" / "Attention needed" / "Real-time protection is off".
    One line of secondary text. Primary button "Quick Scan". Below: a grouped inset list (macOS
    Settings style, NOT cards with shadows) of 4 rows, each label left / value right / chevron:
@@ -150,3 +151,33 @@ State dir: `~/Library/Application Support/Vigil/` (`history/<id>.json`, `quarant
 `cargo test`, `cargo clippy -- -D warnings`, `scripts/make-app.sh`, launch the app, run a Quick Scan
 with an EICAR file in ~/Downloads (`/tmp` copy is fine for custom), screenshot every screen to
 `/tmp/vigil-shots/*.png` (light and dark).
+
+## 7. Motion (Three.js, optional)
+Real-time 3D is progressive enhancement: every visual below has a static fallback that stays in place
+unless a WebGL frame is actually on screen. Restraint rule: motion reports state, it never decorates.
+- Code: `ui/assets/motion.js` (ES module, `<script type="module" src="/assets/motion.js">`, allowed by
+  `script-src 'self'`), Three.js r170 vendored in `ui/assets/vendor/` (see its README for version and
+  licence). No CDN, no import map (it would need an inline script); imports are relative paths.
+- API: `window.VigilMotion.mount(el, {kind:'hero'|'scan'|'orb', state})` returns `{setState, destroy}`
+  or `null` when WebGL is unavailable. `app.js` wraps it (`Motion.mount`) so calls made before the module
+  has loaded attach later, and so a failure leaves the static UI untouched.
+- State: hero `{protection:'protected'|'attention'|'off'}`; scan `{scanning, progress, files,
+  filesPerSec, threats, done, result}`; orb `{running}`.
+- Overview hero: extruded bezier shield, `MeshPhysicalMaterial` glass (transmission, ior 1.45, clearcoat,
+  iridescence) lit by a PMREM `RoomEnvironment`, refracting a soft state-coloured light. Protected = blue
+  to teal, attention = amber with a slow breathing pulse, off = desaturated and dim. 600ms colour
+  cross-fade, slow float and yaw, pointer parallax with spring damping.
+- Scan (running): behind the existing ring, each newly scanned file (`files_scanned` delta of the 200ms
+  poll) sends a streak of particles curving into a glass core, speed tied to files/sec (cap 3000 GPU
+  points); a thin light sweep loops through the core; a new threat adds a red burst and a ring ripple. On
+  completion the particles settle and the core eases to green (clean) or amber (threats) for ~1.3s before
+  the result view replaces it.
+- Agent: the sparkles tile becomes a 40px iridescent glass orb that runs faster and brighter while
+  `agent.running`.
+- Hygiene: one shared renderer/scene/camera (the canvas moves into the mounted element; geometry,
+  materials and textures are disposed on unmount; the renderer is released after 30s idle), DPR capped
+  at 2, loop only while the element is on screen and the document is visible,
+  `ResizeObserver` sizing, shaders compiled asynchronously before the first frame,
+  `prefers-reduced-motion` = one static frame and no particles, light and dark both supported
+  (ACESFilmic tone mapping, sRGB output). Screen transitions: opacity + 6px translate, 220ms ease-out.
+

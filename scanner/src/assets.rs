@@ -132,6 +132,41 @@ mod tests {
     }
 
     #[test]
+    fn motion_module_and_vendored_three_are_served_and_their_imports_resolve() {
+        for p in [
+            "/assets/motion.js",
+            "/assets/vendor/three.module.min.js",
+            "/assets/vendor/RoomEnvironment.js",
+        ] {
+            let a = get(p).unwrap_or_else(|| panic!("{p} should be served"));
+            assert_eq!(a.ctype, "text/javascript; charset=utf-8", "{p}");
+            assert!(!a.body.is_empty(), "{p}");
+        }
+        // The page's CSP forbids import maps (inline), so every module import must be a relative
+        // path to an embedded file; no bare `from 'three'` may remain.
+        let re = Regex::new(r#"from\s*['"]([^'"]+)['"]"#).unwrap();
+        for (file, base) in [
+            ("/assets/motion.js", "/assets/"),
+            ("/assets/vendor/RoomEnvironment.js", "/assets/vendor/"),
+        ] {
+            let src = String::from_utf8_lossy(get(file).unwrap().body).into_owned();
+            let mut n = 0;
+            for c in re.captures_iter(&src) {
+                let spec = &c[1];
+                assert!(spec.starts_with("./"), "{file}: bare import {spec}");
+                let url = format!("{base}{}", spec.trim_start_matches("./"));
+                assert!(get(&url).is_some(), "{file} imports {spec}, which is not embedded");
+                n += 1;
+            }
+            assert!(n > 0, "{file} should import something");
+        }
+        // Loaded by index.html as an external module (allowed by script-src 'self'), not inline.
+        let index = String::from_utf8_lossy(get("/").unwrap().body).into_owned();
+        assert!(index.contains(r#"<script type="module" src="/assets/motion.js"></script>"#));
+        assert_eq!(index_script_hashes().len(), 1, "only the existing inline bootstrap is hashed");
+    }
+
+    #[test]
     fn everything_else_is_refused() {
         for p in [
             "/Cargo.toml",
