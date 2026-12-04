@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-03T23:52:38Z -->
+<!-- vigil:updated=2026-12-04T06:00:49Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -356,6 +356,18 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | gate-local-mcp | 1.19.1, 1.19.2 | GHSA-qhx9-qp7j-3wvr | https://github.com/advisories/GHSA-qhx9-qp7j-3wvr | 2026-12-03 | verified |
 | npm | kiki-agent-lite | 0.6.2 | GHSA-m68f-vqv3-fxmx | https://github.com/advisories/GHSA-m68f-vqv3-fxmx | 2026-12-03 | verified |
 | npm | kiki-agent | 0.6.2 | GHSA-c9wv-9jmg-f7jp | https://github.com/advisories/GHSA-c9wv-9jmg-f7jp | 2026-12-03 | verified |
+| npm | classnames-sub-folk | * | MAL-2026-21116 | https://osv.dev/vulnerability/MAL-2026-21116 | 2026-12-04 | verified |
+| npm | awesome-cli-builders | * | MAL-2026-21114 | https://osv.dev/vulnerability/MAL-2026-21114 | 2026-12-04 | verified |
+| npm | health-payload-byte | * | MAL-2026-21118 | https://osv.dev/vulnerability/MAL-2026-21118 | 2026-12-04 | verified |
+| npm | nano-semver-bump | * | MAL-2026-21121 | https://osv.dev/vulnerability/MAL-2026-21121 | 2026-12-04 | verified |
+| npm | result-type-tool | * | MAL-2026-21123 | https://osv.dev/vulnerability/MAL-2026-21123 | 2026-12-04 | verified |
+| npm | rjs-biginteger | * | MAL-2026-21124 | https://osv.dev/vulnerability/MAL-2026-21124 | 2026-12-04 | verified |
+| npm | result-type-io | * | MAL-2026-21122 | https://osv.dev/vulnerability/MAL-2026-21122 | 2026-12-04 | verified |
+| npm | base-eth-checksum | * | MAL-2026-21115 | https://osv.dev/vulnerability/MAL-2026-21115 | 2026-12-04 | verified |
+| npm | env-expand-node | * | MAL-2026-21117 | https://osv.dev/vulnerability/MAL-2026-21117 | 2026-12-04 | verified |
+| npm | kaspacore-lib | 1.0.1, 1.1.1 | MAL-2026-21126 | https://osv.dev/vulnerability/MAL-2026-21126 | 2026-12-04 | verified |
+| npm | @krispedia/baileys | 6.7.23, 6.7.24 | MAL-2026-21127 | https://osv.dev/vulnerability/MAL-2026-21127 | 2026-12-04 | verified |
+| npm | haydraxbaileys | 1.0.0 | MAL-2026-21128 | https://osv.dev/vulnerability/MAL-2026-21128 | 2026-12-04 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
