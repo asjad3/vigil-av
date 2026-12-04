@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-04T06:00:49Z -->
+<!-- vigil:updated=2026-12-04T13:47:28Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -368,6 +368,21 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | kaspacore-lib | 1.0.1, 1.1.1 | MAL-2026-21126 | https://osv.dev/vulnerability/MAL-2026-21126 | 2026-12-04 | verified |
 | npm | @krispedia/baileys | 6.7.23, 6.7.24 | MAL-2026-21127 | https://osv.dev/vulnerability/MAL-2026-21127 | 2026-12-04 | verified |
 | npm | haydraxbaileys | 1.0.0 | MAL-2026-21128 | https://osv.dev/vulnerability/MAL-2026-21128 | 2026-12-04 | verified |
+| npm | farplotzy | 0.1.0, 1.0.1 | MAL-2026-21129 | https://osv.dev/vulnerability/MAL-2026-21129 | 2026-12-04 | verified |
+| npm | demo-pkg-e2e | 1.0.0 | MAL-2026-21130 | https://osv.dev/vulnerability/MAL-2026-21130 | 2026-12-04 | verified |
+| npm | ftapi-core | 9.9.0, 9.9.9, 99.9.9 | MAL-2026-2414 | https://osv.dev/vulnerability/MAL-2026-2414 | 2026-12-04 | verified |
+| npm | oc-navbar-module-client | * | MAL-2026-2417 | https://osv.dev/vulnerability/MAL-2026-2417 | 2026-12-04 | verified |
+| npm | tombac-chronos | * | MAL-2026-2418 | https://osv.dev/vulnerability/MAL-2026-2418 | 2026-12-04 | verified |
+| npm | @fliaping/cranibox-desktop-win32-x64 | 1.2.2-dev.383 | MAL-2026-21131 | https://osv.dev/vulnerability/MAL-2026-21131 | 2026-12-04 | verified |
+| npm | dowload_ebok_1999_aftensang_by_gunnar_staalesen_7zfmh | * | MAL-2026-21135 | https://osv.dev/vulnerability/MAL-2026-21135 | 2026-12-04 | verified |
+| npm | dowload_ebok_quien_domina_el_mundo_by_noam_chomsky_vbwee | * | MAL-2026-21142 | https://osv.dev/vulnerability/MAL-2026-21142 | 2026-12-04 | verified |
+| npm | dowload_ebok_brave_by_adele_bellis_0387y | * | MAL-2026-21136 | https://osv.dev/vulnerability/MAL-2026-21136 | 2026-12-04 | verified |
+| npm | dowload_ebok_the_wicked_horse_1_wicked_fall_by_sawyer_bennett_pr7v6 | * | MAL-2026-21143 | https://osv.dev/vulnerability/MAL-2026-21143 | 2026-12-04 | verified |
+| npm | dowload_ebok_memory_man_by_david_baldacci_w55ze | * | MAL-2026-21140 | https://osv.dev/vulnerability/MAL-2026-21140 | 2026-12-04 | verified |
+| npm | dowload_ebok_one_piece_edition_originale_tome_46_by_eiichiro_oda_nm7bl | * | MAL-2026-21141 | https://osv.dev/vulnerability/MAL-2026-21141 | 2026-12-04 | verified |
+| npm | dowload_ebok_la_lumiere_vous_va_si_bien_by_rebecca_campbell_ts28u | * | MAL-2026-21139 | https://osv.dev/vulnerability/MAL-2026-21139 | 2026-12-04 | verified |
+| npm | dowload_ebok_diario_do_amor_inteligente_by_renato_cardoso_cristiane_cardoso_937jf | * | MAL-2026-21137 | https://osv.dev/vulnerability/MAL-2026-21137 | 2026-12-04 | verified |
+| npm | dowload_ebok_el_arte_de_respirar_by_danny_penman_iv1rw | * | MAL-2026-21138 | https://osv.dev/vulnerability/MAL-2026-21138 | 2026-12-04 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
