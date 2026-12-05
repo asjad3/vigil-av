@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-04T13:47:28Z -->
+<!-- vigil:updated=2026-12-05T00:30:30Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -383,6 +383,8 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | dowload_ebok_la_lumiere_vous_va_si_bien_by_rebecca_campbell_ts28u | * | MAL-2026-21139 | https://osv.dev/vulnerability/MAL-2026-21139 | 2026-12-04 | verified |
 | npm | dowload_ebok_diario_do_amor_inteligente_by_renato_cardoso_cristiane_cardoso_937jf | * | MAL-2026-21137 | https://osv.dev/vulnerability/MAL-2026-21137 | 2026-12-04 | verified |
 | npm | dowload_ebok_el_arte_de_respirar_by_danny_penman_iv1rw | * | MAL-2026-21138 | https://osv.dev/vulnerability/MAL-2026-21138 | 2026-12-04 | verified |
+| npm | @travaxis/travaxis-motion-engine | * | GHSA-q257-385v-56jw | https://github.com/advisories/GHSA-q257-385v-56jw | 2026-12-05 | verified |
+| npm | velnoric-schema-weaver | * | GHSA-8fpj-qc37-h6fr | https://github.com/advisories/GHSA-8fpj-qc37-h6fr | 2026-12-05 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
