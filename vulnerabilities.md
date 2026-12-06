@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-06T00:51:25Z -->
+<!-- vigil:updated=2026-12-06T11:37:14Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -386,6 +386,8 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | @travaxis/travaxis-motion-engine | * | GHSA-q257-385v-56jw | https://github.com/advisories/GHSA-q257-385v-56jw | 2026-12-05 | verified |
 | npm | velnoric-schema-weaver | * | GHSA-8fpj-qc37-h6fr | https://github.com/advisories/GHSA-8fpj-qc37-h6fr | 2026-12-05 | verified |
 | npm | kairo-bail-f3 | 7.0.0-rc13 | GHSA-3hpj-fmwf-fvvg | https://github.com/advisories/GHSA-3hpj-fmwf-fvvg | 2026-12-06 | verified |
+| npm | @zakir300408/wechat-companion | 0.1.0, 0.2.0 | MAL-2026-20133 | https://osv.dev/vulnerability/MAL-2026-20133 | 2026-12-06 | verified |
+| npm | wyverent | 99.0.0 | MAL-2026-21160 | https://osv.dev/vulnerability/MAL-2026-21160 | 2026-12-06 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
