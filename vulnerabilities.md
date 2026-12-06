@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-05T00:30:30Z -->
+<!-- vigil:updated=2026-12-06T00:51:25Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -385,6 +385,7 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | dowload_ebok_el_arte_de_respirar_by_danny_penman_iv1rw | * | MAL-2026-21138 | https://osv.dev/vulnerability/MAL-2026-21138 | 2026-12-04 | verified |
 | npm | @travaxis/travaxis-motion-engine | * | GHSA-q257-385v-56jw | https://github.com/advisories/GHSA-q257-385v-56jw | 2026-12-05 | verified |
 | npm | velnoric-schema-weaver | * | GHSA-8fpj-qc37-h6fr | https://github.com/advisories/GHSA-8fpj-qc37-h6fr | 2026-12-05 | verified |
+| npm | kairo-bail-f3 | 7.0.0-rc13 | GHSA-3hpj-fmwf-fvvg | https://github.com/advisories/GHSA-3hpj-fmwf-fvvg | 2026-12-06 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
