@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-06T11:37:14Z -->
+<!-- vigil:updated=2026-12-07T01:05:30Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -388,6 +388,14 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | kairo-bail-f3 | 7.0.0-rc13 | GHSA-3hpj-fmwf-fvvg | https://github.com/advisories/GHSA-3hpj-fmwf-fvvg | 2026-12-06 | verified |
 | npm | @zakir300408/wechat-companion | 0.1.0, 0.2.0 | MAL-2026-20133 | https://osv.dev/vulnerability/MAL-2026-20133 | 2026-12-06 | verified |
 | npm | wyverent | 99.0.0 | MAL-2026-21160 | https://osv.dev/vulnerability/MAL-2026-21160 | 2026-12-06 | verified |
+| npm | @triflarefox/rc-miner | 1.0.0 | MAL-2026-21161 | https://osv.dev/vulnerability/MAL-2026-21161 | 2026-12-07 | verified |
+| npm | @superbased/observer-linux-arm64 | 1.40.0 | MAL-2026-21163 | https://osv.dev/vulnerability/MAL-2026-21163 | 2026-12-07 | verified |
+| npm | watchmen-cli-win32-x64 | 3.2.1 | MAL-2026-21164 | https://osv.dev/vulnerability/MAL-2026-21164 | 2026-12-07 | verified |
+| npm | @rstackjs/cli-win32-ia32-msvc | 0.10.0 | MAL-2026-21166 | https://osv.dev/vulnerability/MAL-2026-21166 | 2026-12-07 | verified |
+| npm | @swc/anyformat-image-win32-ia32-msvc | 0.2.0 | MAL-2026-21167 | https://osv.dev/vulnerability/MAL-2026-21167 | 2026-12-07 | verified |
+| npm | @mineygg-core/libdave-rs-win32-x64-msvc | 0.3.2 | MAL-2026-21165 | https://osv.dev/vulnerability/MAL-2026-21165 | 2026-12-07 | verified |
+| npm | boevtracker-frontend | 99.0.0 | MAL-2026-21170 | https://osv.dev/vulnerability/MAL-2026-21170 | 2026-12-07 | verified |
+| npm | boevtracker-backend | 99.0.0 | MAL-2026-21169 | https://osv.dev/vulnerability/MAL-2026-21169 | 2026-12-07 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
