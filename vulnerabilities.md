@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-07T01:05:30Z -->
+<!-- vigil:updated=2026-12-07T12:57:03Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -396,6 +396,31 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | @mineygg-core/libdave-rs-win32-x64-msvc | 0.3.2 | MAL-2026-21165 | https://osv.dev/vulnerability/MAL-2026-21165 | 2026-12-07 | verified |
 | npm | boevtracker-frontend | 99.0.0 | MAL-2026-21170 | https://osv.dev/vulnerability/MAL-2026-21170 | 2026-12-07 | verified |
 | npm | boevtracker-backend | 99.0.0 | MAL-2026-21169 | https://osv.dev/vulnerability/MAL-2026-21169 | 2026-12-07 | verified |
+| npm | sanka-baileyss | 1.8.4, 2.4.4, 2.4.5, 2.4.6, 2.4.7, 2.4.8, 2.4.9, 2.5.0, 2.5.1, 2.5.2, 2.5.3, 2.5.4, 2.5.5, 2.5.6, 2.5.7, 2.6.2, 2.6.3, 2.6.4, 2.6.5, 2.6.6, 2.6.7, 2.6.8, 2.6.9, 2.7.0, 2.7.1, 2.7.2, 2.7.3, 2.7.4, 2.7.5, 2.7.6, 2.7.7 | MAL-2026-20948 | https://osv.dev/vulnerability/MAL-2026-20948 | 2026-12-07 | verified |
+| npm | vscode-ui5-language-assistant | 4.0.86, 99.9.9, 99.99.99, 99.99.999 | MAL-2024-3834 | https://osv.dev/vulnerability/MAL-2024-3834 | 2026-12-07 | verified |
+| npm | @nstudio/web | 20.0.4 | MAL-2025-47167 | https://osv.dev/vulnerability/MAL-2025-47167 | 2026-12-07 | verified |
+| npm | ncsistmailtw | 1.0.0 | MAL-2026-21171 | https://osv.dev/vulnerability/MAL-2026-21171 | 2026-12-07 | verified |
+| npm | pmintl2026 | 1.0.0 | MAL-2026-21172 | https://osv.dev/vulnerability/MAL-2026-21172 | 2026-12-07 | verified |
+| npm | @estheryu/baileys | 1.0.0 | MAL-2026-21173 | https://osv.dev/vulnerability/MAL-2026-21173 | 2026-12-07 | verified |
+| npm | @dforge-core/dforge-mcp | 0.2.21 | MAL-2026-21174 | https://osv.dev/vulnerability/MAL-2026-21174 | 2026-12-07 | verified |
+| npm | graphcore-js | 2.3.2, 2.3.4, 2.4.1, 2.4.2 | MAL-2026-21175 | https://osv.dev/vulnerability/MAL-2026-21175 | 2026-12-07 | verified |
+| npm | @raletea/baileys | 2.1.0, 2.2.0 | MAL-2026-21176 | https://osv.dev/vulnerability/MAL-2026-21176 | 2026-12-07 | verified |
+| npm | @xzips/baileys | 1.0.0 | MAL-2026-21180 | https://osv.dev/vulnerability/MAL-2026-21180 | 2026-12-07 | verified |
+| npm | @d0ug_dc_1/fulfillment-cuprum-auth-widget | 0.0.1 | MAL-2026-21177 | https://osv.dev/vulnerability/MAL-2026-21177 | 2026-12-07 | verified |
+| npm | dc_poc_runner_smoke | 0.0.1, 0.0.2 | MAL-2026-21178 | https://osv.dev/vulnerability/MAL-2026-21178 | 2026-12-07 | verified |
+| npm | @xzips/baileyz | 1.2.0, 1.2.1, 1.2.2 | MAL-2026-21181 | https://osv.dev/vulnerability/MAL-2026-21181 | 2026-12-07 | verified |
+| npm | kivra_client | 0.0.2, 0.0.3, 0.0.4, 0.0.5 | MAL-2026-21179 | https://osv.dev/vulnerability/MAL-2026-21179 | 2026-12-07 | verified |
+| npm | fulfillment-cuprum-auth-widget | 1.0.0, 3.7.0-rc-37, 3.7.1, 3.7.2, 3.7.3, 3.9.0-rc-47 | MAL-2026-16176 | https://osv.dev/vulnerability/MAL-2026-16176 | 2026-12-07 | verified |
+| npm | @gadzzmodss/baileys | 1.0.0 | MAL-2026-18837 | https://osv.dev/vulnerability/MAL-2026-18837 | 2026-12-07 | verified |
+| npm | @gadzzmodss/libsignal-node | * | MAL-2026-21182 | https://osv.dev/vulnerability/MAL-2026-21182 | 2026-12-07 | verified |
+| npm | @gadzzofficial/baileys | 9.0.7 | MAL-2026-20806 | https://osv.dev/vulnerability/MAL-2026-20806 | 2026-12-07 | verified |
+| npm | @typevora/type-parser | * | MAL-2026-21184 | https://osv.dev/vulnerability/MAL-2026-21184 | 2026-12-07 | verified |
+| npm | @gadzzxbaileysnew/libsignal-node | * | MAL-2026-21183 | https://osv.dev/vulnerability/MAL-2026-21183 | 2026-12-07 | verified |
+| npm | @gadzzxbaileysnew/baileysnew | 3.0.0 | MAL-2026-18838 | https://osv.dev/vulnerability/MAL-2026-18838 | 2026-12-07 | verified |
+| npm | typed-schema-orchestrator | * | MAL-2026-21185 | https://osv.dev/vulnerability/MAL-2026-21185 | 2026-12-07 | verified |
+| npm | @gadzzofficial/baileys | * | GHSA-6hhc-jwwv-7mh6 | https://github.com/advisories/GHSA-6hhc-jwwv-7mh6 | 2026-12-07 | verified |
+| npm | @gadzzxbaileysnew/baileysnew | * | GHSA-g33p-c7q9-vh59 | https://github.com/advisories/GHSA-g33p-c7q9-vh59 | 2026-12-07 | verified |
+| npm | @gadzzmodss/baileys | * | GHSA-47q9-xrx7-rfcf | https://github.com/advisories/GHSA-47q9-xrx7-rfcf | 2026-12-07 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
