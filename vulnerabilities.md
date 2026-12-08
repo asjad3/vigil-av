@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-08T06:25:25Z -->
+<!-- vigil:updated=2026-12-08T22:17:43Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -868,6 +868,126 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | chromestaff-baileys | * | GHSA-g67j-257g-2gqx | https://github.com/advisories/GHSA-g67j-257g-2gqx | 2026-12-08 | verified |
 | npm | @selfpentest/eslint-pentest-plugin | * | GHSA-r3xc-j5gv-63hf | https://github.com/advisories/GHSA-r3xc-j5gv-63hf | 2026-12-08 | verified |
 | npm | @selfpentest/bin-confusion | * | GHSA-6w3f-6xjx-fhf6 | https://github.com/advisories/GHSA-6w3f-6xjx-fhf6 | 2026-12-08 | verified |
+| npm | faster-axios | * | MAL-2026-21597 | https://osv.dev/vulnerability/MAL-2026-21597 | 2026-12-08 | verified |
+| npm | gatecrash | 1.0.0, 3.999.0, 7.999.0, 10.999.0 | MAL-2023-8216 | https://osv.dev/vulnerability/MAL-2023-8216 | 2026-12-08 | verified |
+| npm | dc-scope-check-probe | * | MAL-2026-21598 | https://osv.dev/vulnerability/MAL-2026-21598 | 2026-12-08 | verified |
+| npm | @thenth8/motion-bridge | * | MAL-2026-21601 | https://osv.dev/vulnerability/MAL-2026-21601 | 2026-12-08 | verified |
+| npm | motion-catalog-engine | * | MAL-2026-21602 | https://osv.dev/vulnerability/MAL-2026-21602 | 2026-12-08 | verified |
+| npm | kiki-agent-lite | 0.6.2, 0.7.0 | MAL-2026-21077 | https://osv.dev/vulnerability/MAL-2026-21077 | 2026-12-08 | verified |
+| npm | kiki-agent | 0.6.2, 0.7.0 | MAL-2026-21076 | https://osv.dev/vulnerability/MAL-2026-21076 | 2026-12-08 | verified |
+| npm | org.nuget.system.runtime.compilerservices.unsafe | 6.0.0 | MAL-2026-21596 | https://osv.dev/vulnerability/MAL-2026-21596 | 2026-12-08 | verified |
+| npm | condemnedforce-bayiles | 2.3.0-clean | MAL-2026-21603 | https://osv.dev/vulnerability/MAL-2026-21603 | 2026-12-08 | verified |
+| npm | veteran | 1.0.3, 1.0.5, 1.0.6, 1.0.7, 1.0.8, 1.0.9, 1.0.10, 1.0.11 | MAL-2026-4703 | https://osv.dev/vulnerability/MAL-2026-4703 | 2026-12-08 | verified |
+| npm | @randev404/baileys | 1.0.0, 1.0.1, 1.0.2, 1.0.3, 1.0.4, 2.1.0, 2.1.1 | MAL-2026-18878 | https://osv.dev/vulnerability/MAL-2026-18878 | 2026-12-08 | verified |
+| npm | abir-fca | 0.0.21, 0.0.22, 0.0.23, 0.0.24, 0.0.25 | MAL-2026-20345 | https://osv.dev/vulnerability/MAL-2026-20345 | 2026-12-08 | verified |
+| npm | autoheal-dev-cli | 1.0.4, 1.0.5, 1.0.6, 1.0.7, 1.0.9, 1.2.5, 1.2.6, 1.2.7, 1.2.9 | MAL-2026-4492 | https://osv.dev/vulnerability/MAL-2026-4492 | 2026-12-08 | verified |
+| npm | fca-uzair-dev | 1.0.0, 1.1.0, 1.2.0 | MAL-2026-20349 | https://osv.dev/vulnerability/MAL-2026-20349 | 2026-12-08 | verified |
+| npm | code-tool-langfuse | 0.1.0, 0.1.1, 0.1.2, 0.1.3, 0.1.4, 0.1.5, 0.1.6, 0.1.7 | MAL-2026-4532 | https://osv.dev/vulnerability/MAL-2026-4532 | 2026-12-08 | verified |
+| npm | shadowx-fca | 10.0.0, 10.1.0, 10.4.0, 10.6.0 | MAL-2026-13457 | https://osv.dev/vulnerability/MAL-2026-13457 | 2026-12-08 | verified |
+| npm | @jexkcode/baileys | 0.0.0-stage, 1.1.4, 1.1.5, 1.2.0, 1.3.0, 1.3.1, 1.3.2, 1.3.3, 1.3.4, 1.3.5, 1.3.6, 1.3.7, 1.3.8 | MAL-2026-18850 | https://osv.dev/vulnerability/MAL-2026-18850 | 2026-12-08 | verified |
+| npm | @ntzckofficial/baileys | 2.0.0, 2.1.0 | MAL-2026-21612 | https://osv.dev/vulnerability/MAL-2026-21612 | 2026-12-08 | verified |
+| npm | @rydaimut/baileys | 1.0.0 | MAL-2026-21615 | https://osv.dev/vulnerability/MAL-2026-21615 | 2026-12-08 | verified |
+| npm | jexkcode-baileys | 1.3.8 | MAL-2026-21614 | https://osv.dev/vulnerability/MAL-2026-21614 | 2026-12-08 | verified |
+| npm | @roxylabss/baileys | 2.0.12 | MAL-2026-21613 | https://osv.dev/vulnerability/MAL-2026-21613 | 2026-12-08 | verified |
+| npm | @x_bow/common | * | GHSA-gpq7-jh9p-9crv | https://github.com/advisories/GHSA-gpq7-jh9p-9crv | 2026-12-08 | verified |
+| npm | @x-bow/common | * | GHSA-h57v-4qxm-w3p2 | https://github.com/advisories/GHSA-h57v-4qxm-w3p2 | 2026-12-08 | verified |
+| npm | @worldlabs/common | * | GHSA-x4w9-2grq-hwrw | https://github.com/advisories/GHSA-x4w9-2grq-hwrw | 2026-12-08 | verified |
+| npm | @world_labs/common | * | GHSA-qrv8-fjww-962j | https://github.com/advisories/GHSA-qrv8-fjww-962j | 2026-12-08 | verified |
+| npm | @xbow/common | * | GHSA-59w2-f3jp-4g9f | https://github.com/advisories/GHSA-59w2-f3jp-4g9f | 2026-12-08 | verified |
+| npm | @world-labs/common | * | GHSA-97gh-5rp6-78p7 | https://github.com/advisories/GHSA-97gh-5rp6-78p7 | 2026-12-08 | verified |
+| npm | @vivodyne/common | * | GHSA-78rg-wq29-2chq | https://github.com/advisories/GHSA-78rg-wq29-2chq | 2026-12-08 | verified |
+| npm | @stats-ig/common | * | GHSA-fqcv-7qr6-xp82 | https://github.com/advisories/GHSA-fqcv-7qr6-xp82 | 2026-12-08 | verified |
+| npm | @stamus/common_css | * | GHSA-95vm-8cq7-6hpw | https://github.com/advisories/GHSA-95vm-8cq7-6hpw | 2026-12-08 | verified |
+| npm | @stamus/common | * | GHSA-c6v6-rwwv-w5fx | https://github.com/advisories/GHSA-c6v6-rwwv-w5fx | 2026-12-08 | verified |
+| npm | @sprinter_health/common | * | GHSA-p537-p87h-f4h9 | https://github.com/advisories/GHSA-p537-p87h-f4h9 | 2026-12-08 | verified |
+| npm | @stats_ig/common | * | GHSA-fmpm-2hx5-mmc9 | https://github.com/advisories/GHSA-fmpm-2hx5-mmc9 | 2026-12-08 | verified |
+| npm | @slingshot_ai/common | * | GHSA-7w57-qgc5-fp4m | https://github.com/advisories/GHSA-7w57-qgc5-fp4m | 2026-12-08 | verified |
+| npm | @slingshot-ai/common | * | GHSA-8q57-xjxg-f34v | https://github.com/advisories/GHSA-8q57-xjxg-f34v | 2026-12-08 | verified |
+| npm | @slingshotai/common | * | GHSA-877v-vrf5-5rgv | https://github.com/advisories/GHSA-877v-vrf5-5rgv | 2026-12-08 | verified |
+| npm | @sprinterhealth/common | * | GHSA-cgv2-hj32-2mh3 | https://github.com/advisories/GHSA-cgv2-hj32-2mh3 | 2026-12-08 | verified |
+| npm | @tmtickets/common | * | GHSA-m7h2-m77w-q9r8 | https://github.com/advisories/GHSA-m7h2-m77w-q9r8 | 2026-12-08 | verified |
+| npm | @sprinter-health/common | * | GHSA-x638-2qhv-cpq8 | https://github.com/advisories/GHSA-x638-2qhv-cpq8 | 2026-12-08 | verified |
+| npm | @site-ground/common | * | GHSA-fr8v-mxc5-v72x | https://github.com/advisories/GHSA-fr8v-mxc5-v72x | 2026-12-08 | verified |
+| npm | @site_ground/common | * | GHSA-g7r4-w3w5-8c47 | https://github.com/advisories/GHSA-g7r4-w3w5-8c47 | 2026-12-08 | verified |
+| npm | @securityai/common | * | GHSA-3hw2-h6cx-f35c | https://github.com/advisories/GHSA-3hw2-h6cx-f35c | 2026-12-08 | verified |
+| npm | @shield_ai/common | * | GHSA-4mqj-4j39-cgjx | https://github.com/advisories/GHSA-4mqj-4j39-cgjx | 2026-12-08 | verified |
+| npm | @shield-ai/common | * | GHSA-458m-8pjq-cw67 | https://github.com/advisories/GHSA-458m-8pjq-cw67 | 2026-12-08 | verified |
+| npm | @reflectorbital/common | * | GHSA-265g-jcwr-vf5f | https://github.com/advisories/GHSA-265g-jcwr-vf5f | 2026-12-08 | verified |
+| npm | @safesuperintelligence/common | * | GHSA-8p8p-775p-h9w7 | https://github.com/advisories/GHSA-8p8p-775p-h9w7 | 2026-12-08 | verified |
+| npm | @sahara_ai/common | * | GHSA-x5vr-8vp4-fj5j | https://github.com/advisories/GHSA-x5vr-8vp4-fj5j | 2026-12-08 | verified |
+| npm | @saronic/common | * | GHSA-xr79-xfr2-42cp | https://github.com/advisories/GHSA-xr79-xfr2-42cp | 2026-12-08 | verified |
+| npm | @shieldai/common | * | GHSA-3x86-2283-5fhw | https://github.com/advisories/GHSA-3x86-2283-5fhw | 2026-12-08 | verified |
+| npm | @reflect_orbital/common | * | GHSA-27g3-3c9q-rrw3 | https://github.com/advisories/GHSA-27g3-3c9q-rrw3 | 2026-12-08 | verified |
+| npm | @reflect-orbital/common | * | GHSA-w6ff-chvj-6xgr | https://github.com/advisories/GHSA-w6ff-chvj-6xgr | 2026-12-08 | verified |
+| npm | @sahara-ai/common | * | GHSA-8838-w288-qrq8 | https://github.com/advisories/GHSA-8838-w288-qrq8 | 2026-12-08 | verified |
+| npm | @safe-superintelligence/common | * | GHSA-f43w-9cvx-6hp6 | https://github.com/advisories/GHSA-f43w-9cvx-6hp6 | 2026-12-08 | verified |
+| npm | @safe_superintelligence/common | * | GHSA-87fx-76gh-c699 | https://github.com/advisories/GHSA-87fx-76gh-c699 | 2026-12-08 | verified |
+| npm | @physical-intelligence/common | * | GHSA-xj2m-hm9j-jhr5 | https://github.com/advisories/GHSA-xj2m-hm9j-jhr5 | 2026-12-08 | verified |
+| npm | @quantum_leap/common | * | GHSA-rw7j-3vr6-vj84 | https://github.com/advisories/GHSA-rw7j-3vr6-vj84 | 2026-12-08 | verified |
+| npm | @physical_intelligence/common | * | GHSA-52hx-4q66-gj57 | https://github.com/advisories/GHSA-52hx-4q66-gj57 | 2026-12-08 | verified |
+| npm | @open-router/common | * | GHSA-x38c-grhj-vw29 | https://github.com/advisories/GHSA-x38c-grhj-vw29 | 2026-12-08 | verified |
+| npm | @open_router/common | * | GHSA-g4pm-w623-8fj8 | https://github.com/advisories/GHSA-g4pm-w623-8fj8 | 2026-12-08 | verified |
+| npm | @physicalintelligence/common | * | GHSA-xm27-5mr4-hhcx | https://github.com/advisories/GHSA-xm27-5mr4-hhcx | 2026-12-08 | verified |
+| npm | @new_limit/common | * | GHSA-5jqr-43rq-m6mg | https://github.com/advisories/GHSA-5jqr-43rq-m6mg | 2026-12-08 | verified |
+| npm | @nexaai/common | * | GHSA-525r-x59x-mxv6 | https://github.com/advisories/GHSA-525r-x59x-mxv6 | 2026-12-08 | verified |
+| npm | @neurolink-ai/common | * | GHSA-4jcx-982f-vmwp | https://github.com/advisories/GHSA-4jcx-982f-vmwp | 2026-12-08 | verified |
+| npm | @new-limit/common | * | GHSA-x6jp-6cp4-49p2 | https://github.com/advisories/GHSA-x6jp-6cp4-49p2 | 2026-12-08 | verified |
+| npm | @nexa-ai/common | * | GHSA-4r4p-728p-jrvr | https://github.com/advisories/GHSA-4r4p-728p-jrvr | 2026-12-08 | verified |
+| npm | @nexa_ai/common | * | GHSA-fwv9-h78g-c9mh | https://github.com/advisories/GHSA-fwv9-h78g-c9mh | 2026-12-08 | verified |
+| npm | @newlimit/common | * | GHSA-83w9-g7x5-hw4w | https://github.com/advisories/GHSA-83w9-g7x5-hw4w | 2026-12-08 | verified |
+| npm | @neurolinkai/common | * | GHSA-59j5-wjrv-gpjr | https://github.com/advisories/GHSA-59j5-wjrv-gpjr | 2026-12-08 | verified |
+| npm | @neurolink_ai/common | * | GHSA-4836-x872-fv4g | https://github.com/advisories/GHSA-4836-x872-fv4g | 2026-12-08 | verified |
+| npm | @mercor/common | * | GHSA-48hj-h8qm-xr7c | https://github.com/advisories/GHSA-48hj-h8qm-xr7c | 2026-12-08 | verified |
+| npm | @mamaai/common | * | GHSA-6mm4-44hj-mw9h | https://github.com/advisories/GHSA-6mm4-44hj-mw9h | 2026-12-08 | verified |
+| npm | @mistral-ai/common | * | GHSA-84qg-c3wj-cqhq | https://github.com/advisories/GHSA-84qg-c3wj-cqhq | 2026-12-08 | verified |
+| npm | @mistral_ai/common | * | GHSA-93gv-5ff2-jmg6 | https://github.com/advisories/GHSA-93gv-5ff2-jmg6 | 2026-12-08 | verified |
+| npm | @listenlabs/common | * | GHSA-7m3c-j5hp-h2hv | https://github.com/advisories/GHSA-7m3c-j5hp-h2hv | 2026-12-08 | verified |
+| npm | @leap-xpert/common | * | GHSA-c3gh-69r3-4g98 | https://github.com/advisories/GHSA-c3gh-69r3-4g98 | 2026-12-08 | verified |
+| npm | @listen_labs/common | * | GHSA-rg4g-c66h-4g43 | https://github.com/advisories/GHSA-rg4g-c66h-4g43 | 2026-12-08 | verified |
+| npm | @listen-labs/common | * | GHSA-9694-g3fm-vvhf | https://github.com/advisories/GHSA-9694-g3fm-vvhf | 2026-12-08 | verified |
+| npm | @lang-graph/common | * | GHSA-fcfx-jjvh-jfjp | https://github.com/advisories/GHSA-fcfx-jjvh-jfjp | 2026-12-08 | verified |
+| npm | @leap_xpert/common | * | GHSA-3hjv-7gg8-f4wg | https://github.com/advisories/GHSA-3hjv-7gg8-f4wg | 2026-12-08 | verified |
+| npm | @infinite_machine/common | * | GHSA-v7hp-jg5r-6m4h | https://github.com/advisories/GHSA-v7hp-jg5r-6m4h | 2026-12-08 | verified |
+| npm | @infinitemachine/common | * | GHSA-7h5q-fhpp-9827 | https://github.com/advisories/GHSA-7h5q-fhpp-9827 | 2026-12-08 | verified |
+| npm | @knowde/common | * | GHSA-qgvv-v3wc-62gq | https://github.com/advisories/GHSA-qgvv-v3wc-62gq | 2026-12-08 | verified |
+| npm | @infinite-machine/common | * | GHSA-7cwj-wh9p-26mr | https://github.com/advisories/GHSA-7cwj-wh9p-26mr | 2026-12-08 | verified |
+| npm | @lang_chain/common | * | GHSA-vg5h-q8q8-h4x4 | https://github.com/advisories/GHSA-vg5h-q8q8-h4x4 | 2026-12-08 | verified |
+| npm | @lang_graph/common | * | GHSA-35r8-j24f-gv64 | https://github.com/advisories/GHSA-35r8-j24f-gv64 | 2026-12-08 | verified |
+| npm | @lang-chain/common | * | GHSA-v37g-7rj7-jpjm | https://github.com/advisories/GHSA-v37g-7rj7-jpjm | 2026-12-08 | verified |
+| npm | @draft-kings/common | * | GHSA-mh6h-j42g-j3mw | https://github.com/advisories/GHSA-mh6h-j42g-j3mw | 2026-12-08 | verified |
+| npm | @hightouchai/common | * | GHSA-5vpp-99vj-c498 | https://github.com/advisories/GHSA-5vpp-99vj-c498 | 2026-12-08 | verified |
+| npm | @gecko-robotics/common | * | GHSA-ph2c-xg2c-xgjc | https://github.com/advisories/GHSA-ph2c-xg2c-xgjc | 2026-12-08 | verified |
+| npm | @draft_kings/common | * | GHSA-pvpc-7478-q5vw | https://github.com/advisories/GHSA-pvpc-7478-q5vw | 2026-12-08 | verified |
+| npm | @gecko_robotics/common | * | GHSA-f4q6-x3wm-cm6m | https://github.com/advisories/GHSA-f4q6-x3wm-cm6m | 2026-12-08 | verified |
+| npm | @eclypsium/common | * | GHSA-2m8c-jc6p-pmpm | https://github.com/advisories/GHSA-2m8c-jc6p-pmpm | 2026-12-08 | verified |
+| npm | @cloudnova/common | * | GHSA-54c5-wvf2-vp4m | https://github.com/advisories/GHSA-54c5-wvf2-vp4m | 2026-12-08 | verified |
+| npm | @comai/common | * | GHSA-556x-c6qj-h666 | https://github.com/advisories/GHSA-556x-c6qj-h666 | 2026-12-08 | verified |
+| npm | @click-house/common | * | GHSA-cpcr-393x-hcxj | https://github.com/advisories/GHSA-cpcr-393x-hcxj | 2026-12-08 | verified |
+| npm | @dadaai/common | * | GHSA-f6r4-pq37-9p6g | https://github.com/advisories/GHSA-f6r4-pq37-9p6g | 2026-12-08 | verified |
+| npm | @cloud_nova/common | * | GHSA-jw33-8vx7-p47p | https://github.com/advisories/GHSA-jw33-8vx7-p47p | 2026-12-08 | verified |
+| npm | @cents/common | * | GHSA-9vjc-237q-x7vr | https://github.com/advisories/GHSA-9vjc-237q-x7vr | 2026-12-08 | verified |
+| npm | @cloud-nova/common | * | GHSA-9jj3-84cc-2xmp | https://github.com/advisories/GHSA-9jj3-84cc-2xmp | 2026-12-08 | verified |
+| npm | @atomesusai/common | * | GHSA-4735-pqw4-6h4j | https://github.com/advisories/GHSA-4735-pqw4-6h4j | 2026-12-08 | verified |
+| npm | @click_house/common | * | GHSA-fc6h-5779-36f3 | https://github.com/advisories/GHSA-fc6h-5779-36f3 | 2026-12-08 | verified |
+| npm | @base-power/common | * | GHSA-c2c8-47p7-52f2 | https://github.com/advisories/GHSA-c2c8-47p7-52f2 | 2026-12-08 | verified |
+| npm | @captions/common | * | GHSA-m3jf-wp69-3px8 | https://github.com/advisories/GHSA-m3jf-wp69-3px8 | 2026-12-08 | verified |
+| npm | @basepower/common | * | GHSA-8jqg-g9gp-xjmj | https://github.com/advisories/GHSA-8jqg-g9gp-xjmj | 2026-12-08 | verified |
+| npm | @babyai/common | * | GHSA-q659-v4vp-w4w9 | https://github.com/advisories/GHSA-q659-v4vp-w4w9 | 2026-12-08 | verified |
+| npm | @base_power/common | * | GHSA-p5mj-5vqm-c5p9 | https://github.com/advisories/GHSA-p5mj-5vqm-c5p9 | 2026-12-08 | verified |
+| npm | @atomesus-ai/common | * | GHSA-83r5-7jqx-8mw8 | https://github.com/advisories/GHSA-83r5-7jqx-8mw8 | 2026-12-08 | verified |
+| npm | @atificial-intelligence/common | * | GHSA-6f5w-r3v7-34hq | https://github.com/advisories/GHSA-6f5w-r3v7-34hq | 2026-12-08 | verified |
+| npm | @buildops/common | * | GHSA-2695-p7g8-55x8 | https://github.com/advisories/GHSA-2695-p7g8-55x8 | 2026-12-08 | verified |
+| npm | @atificial_intelligence/common | * | GHSA-8qp3-8hx6-pw8g | https://github.com/advisories/GHSA-8qp3-8hx6-pw8g | 2026-12-08 | verified |
+| npm | @atomesus_ai/common | * | GHSA-67r2-f488-837p | https://github.com/advisories/GHSA-67r2-f488-837p | 2026-12-08 | verified |
+| npm | @atificialintelligence/common | * | GHSA-rx29-8c4v-m47q | https://github.com/advisories/GHSA-rx29-8c4v-m47q | 2026-12-08 | verified |
+| npm | @atomesus/common | * | GHSA-v9cf-5mmw-8p6q | https://github.com/advisories/GHSA-v9cf-5mmw-8p6q | 2026-12-08 | verified |
+| npm | @ataraxis/common | * | GHSA-vvpq-vj2c-w37w | https://github.com/advisories/GHSA-vvpq-vj2c-w37w | 2026-12-08 | verified |
+| npm | @astranis/common | * | GHSA-pj2x-5x83-6f55 | https://github.com/advisories/GHSA-pj2x-5x83-6f55 | 2026-12-08 | verified |
+| npm | @anduril_industries/common | * | GHSA-2grx-c3qg-ppj2 | https://github.com/advisories/GHSA-2grx-c3qg-ppj2 | 2026-12-08 | verified |
+| npm | @applied_intuition/common | * | GHSA-v3jv-vx5h-pg7m | https://github.com/advisories/GHSA-v3jv-vx5h-pg7m | 2026-12-08 | verified |
+| npm | @applied-intuition/common | * | GHSA-7m7m-fjx7-gvq4 | https://github.com/advisories/GHSA-7m7m-fjx7-gvq4 | 2026-12-08 | verified |
+| npm | @ambience-healthcare/common | * | GHSA-r43x-vg8r-2g8x | https://github.com/advisories/GHSA-r43x-vg8r-2g8x | 2026-12-08 | verified |
+| npm | @ambience_healthcare/common | * | GHSA-r5vg-p8pq-hpwq | https://github.com/advisories/GHSA-r5vg-p8pq-hpwq | 2026-12-08 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
