@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-09T14:00:07Z -->
+<!-- vigil:updated=2026-12-09T22:33:12Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -1015,6 +1015,15 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | @scanx-sec/rules | 0.1.0 | MAL-2026-21734 | https://osv.dev/vulnerability/MAL-2026-21734 | 2026-12-09 | verified |
 | npm | @crewx/doc | 0.9.1-dev.9 | GHSA-vgm6-55gw-5g7r | https://github.com/advisories/GHSA-vgm6-55gw-5g7r | 2026-12-09 | verified |
 | npm | poi-plugin-onekey-assistant | 1.0.0-beta.10 | GHSA-ccc3-mq3g-62gf | https://github.com/advisories/GHSA-ccc3-mq3g-62gf | 2026-12-09 | verified |
+| npm | log-input | 1.0.0, 1.0.1, 1.0.2, 1.0.3, 1.0.4, 1.0.5, 1.0.6, 1.0.7 | - | https://github.com/ossf/malicious-packages/pull/1934 | 2026-12-09 | unverified |
+| npm | @asukaaaa/baileys | 1.0.0, 1.0.1 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | unverified |
+| npm | @lendkxa/baileys | 0.1.0 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | unverified |
+| npm | @lexzytechasia/baileys | 1.4.7, 1.4.8 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | unverified |
+| npm | felicia-baileys-beta | 1.0.5 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | unverified |
+| npm | @whatsva/baileys-interactive-message | 4.2.12, 4.2.13, 4.2.14, 4.2.15, 4.2.16 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | unverified |
+| npm | aemeat-baileys | 1.5.9 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | unverified |
+| npm | cantarelass | 1.2.1 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | unverified |
+| npm | @udmodz0/baileys | 7.0.2, 7.0.3 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | unverified |
 
 ## Domains
 | indicator | type | source | added | status |
