@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-08T22:17:43Z -->
+<!-- vigil:updated=2026-12-09T14:00:07Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -988,6 +988,33 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | @applied-intuition/common | * | GHSA-7m7m-fjx7-gvq4 | https://github.com/advisories/GHSA-7m7m-fjx7-gvq4 | 2026-12-08 | verified |
 | npm | @ambience-healthcare/common | * | GHSA-r43x-vg8r-2g8x | https://github.com/advisories/GHSA-r43x-vg8r-2g8x | 2026-12-08 | verified |
 | npm | @ambience_healthcare/common | * | GHSA-r5vg-p8pq-hpwq | https://github.com/advisories/GHSA-r5vg-p8pq-hpwq | 2026-12-08 | verified |
+| npm | crypt-validater | 1.1.2 | MAL-2026-21616 | https://osv.dev/vulnerability/MAL-2026-21616 | 2026-12-09 | verified |
+| npm | @alannxds/baileys | 6.2.10, 6.2.12, 6.2.13, 6.2.14, 6.2.15 | MAL-2026-18669 | https://osv.dev/vulnerability/MAL-2026-18669 | 2026-12-09 | verified |
+| npm | @udmodz0/baileys | 7.0.0, 7.0.1 | MAL-2026-21620 | https://osv.dev/vulnerability/MAL-2026-21620 | 2026-12-09 | verified |
+| npm | grammy-guards | 1.1.3 | MAL-2026-21618 | https://osv.dev/vulnerability/MAL-2026-21618 | 2026-12-09 | verified |
+| npm | crypter-validater | 1.1.2 | MAL-2026-21617 | https://osv.dev/vulnerability/MAL-2026-21617 | 2026-12-09 | verified |
+| npm | grammy-tools | 1.36.2, 1.36.3 | MAL-2026-21079 | https://osv.dev/vulnerability/MAL-2026-21079 | 2026-12-09 | verified |
+| npm | node-crypto-validater | 1.1.5, 1.1.7, 1.1.9 | MAL-2026-21619 | https://osv.dev/vulnerability/MAL-2026-21619 | 2026-12-09 | verified |
+| npm | connect-express-redis | 1.0.1 | MAL-2026-21623 | https://osv.dev/vulnerability/MAL-2026-21623 | 2026-12-09 | verified |
+| npm | @depaynika/baileys | 2.0.1, 2.0.2, 2.0.3, 2.0.5 | MAL-2026-21621 | https://osv.dev/vulnerability/MAL-2026-21621 | 2026-12-09 | verified |
+| npm | gadgethumans-mcp | 1.0.11, 1.0.15 | MAL-2026-21624 | https://osv.dev/vulnerability/MAL-2026-21624 | 2026-12-09 | verified |
+| npm | @gwnshop/baileys | 1.0.3, 1.0.7-rc.2 | MAL-2026-21622 | https://osv.dev/vulnerability/MAL-2026-21622 | 2026-12-09 | verified |
+| npm | @adaptivesecurity/common | * | MAL-2026-21627 | https://osv.dev/vulnerability/MAL-2026-21627 | 2026-12-09 | verified |
+| npm | @andurilindustries/common | * | MAL-2026-21634 | https://osv.dev/vulnerability/MAL-2026-21634 | 2026-12-09 | verified |
+| npm | @ambiencehealthcare/common | * | MAL-2026-21632 | https://osv.dev/vulnerability/MAL-2026-21632 | 2026-12-09 | verified |
+| npm | @aisecurity/common | * | MAL-2026-21629 | https://osv.dev/vulnerability/MAL-2026-21629 | 2026-12-09 | verified |
+| npm | @principal-developer-portal/api-portal-plugins | * | MAL-2026-21697 | https://osv.dev/vulnerability/MAL-2026-21697 | 2026-12-09 | verified |
+| npm | @adaptive-security/common | * | MAL-2026-21625 | https://osv.dev/vulnerability/MAL-2026-21625 | 2026-12-09 | verified |
+| npm | @adaptive_security/common | * | MAL-2026-21626 | https://osv.dev/vulnerability/MAL-2026-21626 | 2026-12-09 | verified |
+| npm | @alexiddev/baileys | 1.0.0, 1.0.1 | MAL-2026-20677 | https://osv.dev/vulnerability/MAL-2026-20677 | 2026-12-09 | verified |
+| npm | @angkasabaileys/baileys | 1.0.1 | MAL-2026-20678 | https://osv.dev/vulnerability/MAL-2026-20678 | 2026-12-09 | verified |
+| npm | @ai.com/common | * | MAL-2026-21628 | https://osv.dev/vulnerability/MAL-2026-21628 | 2026-12-09 | verified |
+| npm | @web2apkbail/baileys | 3.0.1 | MAL-2026-20681 | https://osv.dev/vulnerability/MAL-2026-20681 | 2026-12-09 | verified |
+| npm | regex-linter | 12.0.0 | MAL-2026-21732 | https://osv.dev/vulnerability/MAL-2026-21732 | 2026-12-09 | verified |
+| npm | dsh-completion-traffic-light | 1.0.5 | MAL-2026-21733 | https://osv.dev/vulnerability/MAL-2026-21733 | 2026-12-09 | verified |
+| npm | @scanx-sec/rules | 0.1.0 | MAL-2026-21734 | https://osv.dev/vulnerability/MAL-2026-21734 | 2026-12-09 | verified |
+| npm | @crewx/doc | 0.9.1-dev.9 | GHSA-vgm6-55gw-5g7r | https://github.com/advisories/GHSA-vgm6-55gw-5g7r | 2026-12-09 | verified |
+| npm | poi-plugin-onekey-assistant | 1.0.0-beta.10 | GHSA-ccc3-mq3g-62gf | https://github.com/advisories/GHSA-ccc3-mq3g-62gf | 2026-12-09 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
