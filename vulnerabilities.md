@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-10T22:06:23Z -->
+<!-- vigil:updated=2026-12-10T22:34:35Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -1053,6 +1053,10 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | godzzz | 1.0.0, 4.8.9 | MAL-2026-16463 | https://osv.dev/vulnerability/MAL-2026-16463 | 2026-12-10 | verified |
 | npm | tvhome-lite | 0.0.0-stage, 1.0.0, 1.0.1, 1.0.2, 1.0.3, 1.0.4, 1.0.5, 1.0.6, 1.0.7, 1.0.8, 1.0.9, 1.0.10, 1.0.11, 1.0.12, 1.0.13, 1.0.14, 1.0.15, 1.0.16, 1.0.17 | MAL-2026-21755 | https://osv.dev/vulnerability/MAL-2026-21755 | 2026-12-10 | verified |
 | npm | @rizzxdc/baileys | 8.0.10, 8.1.0 | MAL-2026-20810 | https://osv.dev/vulnerability/MAL-2026-20810 | 2026-12-10 | verified |
+| npm | @l4sagna/hal-assistant | 1.0.0, 1.0.1, 1.0.2 | - | https://github.com/ossf/malicious-packages/pull/1942 | 2026-12-10 | unverified |
+| npm | @gwnshop/zapo | 1.0.3 | - | https://github.com/ossf/malicious-packages/pull/1942 | 2026-12-10 | unverified |
+| npm | danzvip | 1.0.0 | - | https://github.com/ossf/malicious-packages/pull/1941 | 2026-12-10 | unverified |
+| npm | @rizzkezi/baileys | 3.3.10 | - | https://github.com/ossf/malicious-packages/pull/1941 | 2026-12-10 | unverified |
 
 ## Domains
 | indicator | type | source | added | status |
