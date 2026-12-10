@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-10T14:00:53Z -->
+<!-- vigil:updated=2026-12-10T22:06:23Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -1036,6 +1036,23 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | @qamarlynx/agent-skill-scanner | 0.1.0, 0.1.1 | MAL-2026-21738 | https://osv.dev/vulnerability/MAL-2026-21738 | 2026-12-10 | verified |
 | npm | b4n1-audit | 0.3.3 | MAL-2026-21748 | https://osv.dev/vulnerability/MAL-2026-21748 | 2026-12-10 | verified |
 | npm | @motionvanta/motionvanta-framezorix-motion | * | MAL-2026-21749 | https://osv.dev/vulnerability/MAL-2026-21749 | 2026-12-10 | verified |
+| npm | ai-persona-sdk | 1.0.0 | MAL-2026-21751 | https://osv.dev/vulnerability/MAL-2026-21751 | 2026-12-10 | verified |
+| npm | tvdeck-lite | 0.0.0-stage, 0.2.2, 0.2.3, 0.2.4, 0.2.5, 0.2.6, 0.2.7, 0.2.8, 0.2.9, 0.2.10 | MAL-2026-21754 | https://osv.dev/vulnerability/MAL-2026-21754 | 2026-12-10 | verified |
+| npm | polyfill-babel-plugin-corejs2 | 1.0.0 | MAL-2026-21752 | https://osv.dev/vulnerability/MAL-2026-21752 | 2026-12-10 | verified |
+| npm | @highflame/overwatch-linux-x64 | 2.4.0 | MAL-2026-21753 | https://osv.dev/vulnerability/MAL-2026-21753 | 2026-12-10 | verified |
+| npm | databse-json | 2.1.2 | MAL-2026-21756 | https://osv.dev/vulnerability/MAL-2026-21756 | 2026-12-10 | verified |
+| npm | @rootenterprise/rootrework | 1.0.1 | MAL-2026-21758 | https://osv.dev/vulnerability/MAL-2026-21758 | 2026-12-10 | verified |
+| npm | create-zero101 | 0.9.0 | MAL-2026-21764 | https://osv.dev/vulnerability/MAL-2026-21764 | 2026-12-10 | verified |
+| npm | calculatorscool346 | 1.0.1 | MAL-2026-21759 | https://osv.dev/vulnerability/MAL-2026-21759 | 2026-12-10 | verified |
+| npm | rootrename | 1.0.3, 1.0.5, 1.0.7 | MAL-2026-21763 | https://osv.dev/vulnerability/MAL-2026-21763 | 2026-12-10 | verified |
+| npm | @rootenterprise/rootrename | 1.0.4, 1.0.9 | MAL-2026-21757 | https://osv.dev/vulnerability/MAL-2026-21757 | 2026-12-10 | verified |
+| npm | research-service-setup | 1.0.1 | MAL-2026-21762 | https://osv.dev/vulnerability/MAL-2026-21762 | 2026-12-10 | verified |
+| npm | nullsub | 1.11.15 | MAL-2026-21760 | https://osv.dev/vulnerability/MAL-2026-21760 | 2026-12-10 | verified |
+| npm | zero101 | 0.9.0 | MAL-2026-21765 | https://osv.dev/vulnerability/MAL-2026-21765 | 2026-12-10 | verified |
+| npm | passport-platform | 0.1.0 | MAL-2026-21761 | https://osv.dev/vulnerability/MAL-2026-21761 | 2026-12-10 | verified |
+| npm | godzzz | 1.0.0, 4.8.9 | MAL-2026-16463 | https://osv.dev/vulnerability/MAL-2026-16463 | 2026-12-10 | verified |
+| npm | tvhome-lite | 0.0.0-stage, 1.0.0, 1.0.1, 1.0.2, 1.0.3, 1.0.4, 1.0.5, 1.0.6, 1.0.7, 1.0.8, 1.0.9, 1.0.10, 1.0.11, 1.0.12, 1.0.13, 1.0.14, 1.0.15, 1.0.16, 1.0.17 | MAL-2026-21755 | https://osv.dev/vulnerability/MAL-2026-21755 | 2026-12-10 | verified |
+| npm | @rizzxdc/baileys | 8.0.10, 8.1.0 | MAL-2026-20810 | https://osv.dev/vulnerability/MAL-2026-20810 | 2026-12-10 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
