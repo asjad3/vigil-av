@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-09T14:00:07Z -->
+<!-- vigil:updated=2026-12-10T08:09:52Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -1015,6 +1015,17 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | @scanx-sec/rules | 0.1.0 | MAL-2026-21734 | https://osv.dev/vulnerability/MAL-2026-21734 | 2026-12-09 | verified |
 | npm | @crewx/doc | 0.9.1-dev.9 | GHSA-vgm6-55gw-5g7r | https://github.com/advisories/GHSA-vgm6-55gw-5g7r | 2026-12-09 | verified |
 | npm | poi-plugin-onekey-assistant | 1.0.0-beta.10 | GHSA-ccc3-mq3g-62gf | https://github.com/advisories/GHSA-ccc3-mq3g-62gf | 2026-12-09 | verified |
+| npm | @qamarlynx/agent-skill-scanner | 0.1.0 | MAL-2026-21738 | https://osv.dev/vulnerability/MAL-2026-21738 | 2026-12-10 | verified |
+| npm | quiet-lantern-741e | 1.0.0 | MAL-2026-21744 | https://osv.dev/vulnerability/MAL-2026-21744 | 2026-12-10 | verified |
+| npm | quiet-lantern-b4f6 | 1.0.0 | MAL-2026-21745 | https://osv.dev/vulnerability/MAL-2026-21745 | 2026-12-10 | verified |
+| npm | lane-m-snackager-clean | 1.0.0 | MAL-2026-21739 | https://osv.dev/vulnerability/MAL-2026-21739 | 2026-12-10 | verified |
+| npm | lane-m2-snackager-probe | 1.0.0 | MAL-2026-21743 | https://osv.dev/vulnerability/MAL-2026-21743 | 2026-12-10 | verified |
+| npm | lane-m-snackager-clean2 | 1.0.0 | MAL-2026-21740 | https://osv.dev/vulnerability/MAL-2026-21740 | 2026-12-10 | verified |
+| npm | quiet-lantern-e9db | 1.0.0 | MAL-2026-21746 | https://osv.dev/vulnerability/MAL-2026-21746 | 2026-12-10 | verified |
+| npm | lane-m2-probe-late | 1.0.0 | MAL-2026-21742 | https://osv.dev/vulnerability/MAL-2026-21742 | 2026-12-10 | verified |
+| npm | lane-m-snackager-probe | 1.0.0, 1.0.1 | MAL-2026-21741 | https://osv.dev/vulnerability/MAL-2026-21741 | 2026-12-10 | verified |
+| npm | @marwan58/oly-cli | 0.1.0 | MAL-2026-21747 | https://osv.dev/vulnerability/MAL-2026-21747 | 2026-12-10 | verified |
+| npm | @qamarlynx/agent-skill-scanner | 0.1.0, 0.1.1 | GHSA-5vr5-g5c4-fjhx | https://github.com/advisories/GHSA-5vr5-g5c4-fjhx | 2026-12-10 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
