@@ -1015,48 +1015,49 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | @scanx-sec/rules | 0.1.0 | MAL-2026-21734 | https://osv.dev/vulnerability/MAL-2026-21734 | 2026-12-09 | verified |
 | npm | @crewx/doc | 0.9.1-dev.9 | GHSA-vgm6-55gw-5g7r | https://github.com/advisories/GHSA-vgm6-55gw-5g7r | 2026-12-09 | verified |
 | npm | poi-plugin-onekey-assistant | 1.0.0-beta.10 | GHSA-ccc3-mq3g-62gf | https://github.com/advisories/GHSA-ccc3-mq3g-62gf | 2026-12-09 | verified |
-| npm | log-input | 1.0.0, 1.0.1, 1.0.2, 1.0.3, 1.0.4, 1.0.5, 1.0.6, 1.0.7 | - | https://github.com/ossf/malicious-packages/pull/1934 | 2026-12-09 | unverified |
-| npm | @asukaaaa/baileys | 1.0.0, 1.0.1 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | unverified |
-| npm | @lendkxa/baileys | 0.1.0 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | unverified |
-| npm | @lexzytechasia/baileys | 1.4.7, 1.4.8 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | unverified |
-| npm | felicia-baileys-beta | 1.0.5 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | unverified |
-| npm | @whatsva/baileys-interactive-message | 4.2.12, 4.2.13, 4.2.14, 4.2.15, 4.2.16 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | unverified |
-| npm | aemeat-baileys | 1.5.9 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | unverified |
-| npm | cantarelass | 1.2.1 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | unverified |
-| npm | @udmodz0/baileys | 7.0.2, 7.0.3 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | verified |
-| npm | quiet-lantern-741e | 1.0.0 | MAL-2026-21744 | https://osv.dev/vulnerability/MAL-2026-21744 | 2026-12-10 | verified |
-| npm | quiet-lantern-b4f6 | 1.0.0 | MAL-2026-21745 | https://osv.dev/vulnerability/MAL-2026-21745 | 2026-12-10 | verified |
-| npm | lane-m-snackager-clean | 1.0.0 | MAL-2026-21739 | https://osv.dev/vulnerability/MAL-2026-21739 | 2026-12-10 | verified |
-| npm | lane-m2-snackager-probe | 1.0.0 | MAL-2026-21743 | https://osv.dev/vulnerability/MAL-2026-21743 | 2026-12-10 | verified |
-| npm | lane-m-snackager-clean2 | 1.0.0 | MAL-2026-21740 | https://osv.dev/vulnerability/MAL-2026-21740 | 2026-12-10 | verified |
-| npm | quiet-lantern-e9db | 1.0.0 | MAL-2026-21746 | https://osv.dev/vulnerability/MAL-2026-21746 | 2026-12-10 | verified |
-| npm | lane-m2-probe-late | 1.0.0 | MAL-2026-21742 | https://osv.dev/vulnerability/MAL-2026-21742 | 2026-12-10 | verified |
-| npm | lane-m-snackager-probe | 1.0.0, 1.0.1 | MAL-2026-21741 | https://osv.dev/vulnerability/MAL-2026-21741 | 2026-12-10 | verified |
-| npm | @marwan58/oly-cli | 0.1.0 | MAL-2026-21747 | https://osv.dev/vulnerability/MAL-2026-21747 | 2026-12-10 | verified |
-| npm | @qamarlynx/agent-skill-scanner | 0.1.0, 0.1.1 | MAL-2026-21738 | https://osv.dev/vulnerability/MAL-2026-21738 | 2026-12-10 | verified |
-| npm | b4n1-audit | 0.3.3 | MAL-2026-21748 | https://osv.dev/vulnerability/MAL-2026-21748 | 2026-12-10 | verified |
-| npm | @motionvanta/motionvanta-framezorix-motion | * | MAL-2026-21749 | https://osv.dev/vulnerability/MAL-2026-21749 | 2026-12-10 | verified |
-| npm | ai-persona-sdk | 1.0.0 | MAL-2026-21751 | https://osv.dev/vulnerability/MAL-2026-21751 | 2026-12-10 | verified |
-| npm | tvdeck-lite | 0.0.0-stage, 0.2.2, 0.2.3, 0.2.4, 0.2.5, 0.2.6, 0.2.7, 0.2.8, 0.2.9, 0.2.10 | MAL-2026-21754 | https://osv.dev/vulnerability/MAL-2026-21754 | 2026-12-10 | verified |
-| npm | polyfill-babel-plugin-corejs2 | 1.0.0 | MAL-2026-21752 | https://osv.dev/vulnerability/MAL-2026-21752 | 2026-12-10 | verified |
-| npm | @highflame/overwatch-linux-x64 | 2.4.0 | MAL-2026-21753 | https://osv.dev/vulnerability/MAL-2026-21753 | 2026-12-10 | verified |
-| npm | databse-json | 2.1.2 | MAL-2026-21756 | https://osv.dev/vulnerability/MAL-2026-21756 | 2026-12-10 | verified |
-| npm | @rootenterprise/rootrework | 1.0.1 | MAL-2026-21758 | https://osv.dev/vulnerability/MAL-2026-21758 | 2026-12-10 | verified |
-| npm | create-zero101 | 0.9.0 | MAL-2026-21764 | https://osv.dev/vulnerability/MAL-2026-21764 | 2026-12-10 | verified |
-| npm | calculatorscool346 | 1.0.1 | MAL-2026-21759 | https://osv.dev/vulnerability/MAL-2026-21759 | 2026-12-10 | verified |
-| npm | rootrename | 1.0.3, 1.0.5, 1.0.7 | MAL-2026-21763 | https://osv.dev/vulnerability/MAL-2026-21763 | 2026-12-10 | verified |
-| npm | @rootenterprise/rootrename | 1.0.4, 1.0.9 | MAL-2026-21757 | https://osv.dev/vulnerability/MAL-2026-21757 | 2026-12-10 | verified |
-| npm | research-service-setup | 1.0.1 | MAL-2026-21762 | https://osv.dev/vulnerability/MAL-2026-21762 | 2026-12-10 | verified |
-| npm | nullsub | 1.11.15 | MAL-2026-21760 | https://osv.dev/vulnerability/MAL-2026-21760 | 2026-12-10 | verified |
-| npm | zero101 | 0.9.0 | MAL-2026-21765 | https://osv.dev/vulnerability/MAL-2026-21765 | 2026-12-10 | verified |
-| npm | passport-platform | 0.1.0 | MAL-2026-21761 | https://osv.dev/vulnerability/MAL-2026-21761 | 2026-12-10 | verified |
-| npm | godzzz | 1.0.0, 4.8.9 | MAL-2026-16463 | https://osv.dev/vulnerability/MAL-2026-16463 | 2026-12-10 | verified |
-| npm | tvhome-lite | 0.0.0-stage, 1.0.0, 1.0.1, 1.0.2, 1.0.3, 1.0.4, 1.0.5, 1.0.6, 1.0.7, 1.0.8, 1.0.9, 1.0.10, 1.0.11, 1.0.12, 1.0.13, 1.0.14, 1.0.15, 1.0.16, 1.0.17 | MAL-2026-21755 | https://osv.dev/vulnerability/MAL-2026-21755 | 2026-12-10 | verified |
-| npm | @rizzxdc/baileys | 8.0.10, 8.1.0 | MAL-2026-20810 | https://osv.dev/vulnerability/MAL-2026-20810 | 2026-12-10 | verified |
-| npm | @l4sagna/hal-assistant | 1.0.0, 1.0.1, 1.0.2 | - | https://github.com/ossf/malicious-packages/pull/1942 | 2026-12-10 | unverified |
-| npm | @gwnshop/zapo | 1.0.3 | - | https://github.com/ossf/malicious-packages/pull/1942 | 2026-12-10 | unverified |
-| npm | danzvip | 1.0.0 | - | https://github.com/ossf/malicious-packages/pull/1941 | 2026-12-10 | unverified |
-| npm | @rizzkezi/baileys | 3.3.10 | - | https://github.com/ossf/malicious-packages/pull/1941 | 2026-12-10 | unverified |
+|| npm | log-input | 1.0.0, 1.0.1, 1.0.2, 1.0.3, 1.0.4, 1.0.5, 1.0.6, 1.0.7 | - | https://github.com/ossf/malicious-packages/pull/1934 | 2026-12-09 | unverified |
+|| npm | @asukaaaa/baileys | 1.0.0, 1.0.1 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | unverified |
+|| npm | @lendkxa/baileys | 0.1.0 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | unverified |
+|| npm | @lexzytechasia/baileys | 1.4.7, 1.4.8 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | unverified |
+|| npm | felicia-baileys-beta | 1.0.5 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | unverified |
+|| npm | @whatsva/baileys-interactive-message | 4.2.12, 4.2.13, 4.2.14, 4.2.15, 4.2.16 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | unverified |
+|| npm | aemeat-baileys | 1.5.9 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | unverified |
+|| npm | cantarelass | 1.2.1 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | unverified |
+|| npm | @udmodz0/baileys | 7.0.2, 7.0.3 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | verified |
+|| npm | quiet-lantern-741e | 1.0.0 | MAL-2026-21744 | https://osv.dev/vulnerability/MAL-2026-21744 | 2026-12-10 | verified |
+|| npm | quiet-lantern-b4f6 | 1.0.0 | MAL-2026-21745 | https://osv.dev/vulnerability/MAL-2026-21745 | 2026-12-10 | verified |
+|| npm | lane-m-snackager-clean | 1.0.0 | MAL-2026-21739 | https://osv.dev/vulnerability/MAL-2026-21739 | 2026-12-10 | verified |
+|| npm | lane-m2-snackager-probe | 1.0.0 | MAL-2026-21743 | https://osv.dev/vulnerability/MAL-2026-21743 | 2026-12-10 | verified |
+|| npm | lane-m-snackager-clean2 | 1.0.0 | MAL-2026-21740 | https://osv.dev/vulnerability/MAL-2026-21740 | 2026-12-10 | verified |
+|| npm | quiet-lantern-e9db | 1.0.0 | MAL-2026-21746 | https://osv.dev/vulnerability/MAL-2026-21746 | 2026-12-10 | verified |
+|| npm | lane-m2-probe-late | 1.0.0 | MAL-2026-21742 | https://osv.dev/vulnerability/MAL-2026-21742 | 2026-12-10 | verified |
+|| npm | lane-m-snackager-probe | 1.0.0, 1.0.1 | MAL-2026-21741 | https://osv.dev/vulnerability/MAL-2026-21741 | 2026-12-10 | verified |
+|| npm | @marwan58/oly-cli | 0.1.0 | MAL-2026-21747 | https://osv.dev/vulnerability/MAL-2026-21747 | 2026-12-10 | verified |
+|| npm | @qamarlynx/agent-skill-scanner | 0.1.0 | MAL-2026-21738 | https://osv.dev/vulnerability/MAL-2026-21738 | 2026-12-10 | verified |
+|| npm | @qamarlynx/agent-skill-scanner | 0.1.0, 0.1.1 | GHSA-5vr5-g5c4-fjhx | https://github.com/advisories/GHSA-5vr5-g5c4-fjhx | 2026-12-10 | verified |
+|| npm | b4n1-audit | 0.3.3 | MAL-2026-21748 | https://osv.dev/vulnerability/MAL-2026-21748 | 2026-12-10 | verified |
+|| npm | @motionvanta/motionvanta-framezorix-motion | * | MAL-2026-21749 | https://osv.dev/vulnerability/MAL-2026-21749 | 2026-12-10 | verified |
+|| npm | ai-persona-sdk | 1.0.0 | MAL-2026-21751 | https://osv.dev/vulnerability/MAL-2026-21751 | 2026-12-10 | verified |
+|| npm | tvdeck-lite | 0.0.0-stage, 0.2.2, 0.2.3, 0.2.4, 0.2.5, 0.2.6, 0.2.7, 0.2.8, 0.2.9, 0.2.10 | MAL-2026-21754 | https://osv.dev/vulnerability/MAL-2026-21754 | 2026-12-10 | verified |
+|| npm | polyfill-babel-plugin-corejs2 | 1.0.0 | MAL-2026-21752 | https://osv.dev/vulnerability/MAL-2026-21752 | 2026-12-10 | verified |
+|| npm | @highflame/overwatch-linux-x64 | 2.4.0 | MAL-2026-21753 | https://osv.dev/vulnerability/MAL-2026-21753 | 2026-12-10 | verified |
+|| npm | databse-json | 2.1.2 | MAL-2026-21756 | https://osv.dev/vulnerability/MAL-2026-21756 | 2026-12-10 | verified |
+|| npm | @rootenterprise/rootrework | 1.0.1 | MAL-2026-21758 | https://osv.dev/vulnerability/MAL-2026-21758 | 2026-12-10 | verified |
+|| npm | create-zero101 | 0.9.0 | MAL-2026-21764 | https://osv.dev/vulnerability/MAL-2026-21764 | 2026-12-10 | verified |
+|| npm | calculatorscool346 | 1.0.1 | MAL-2026-21759 | https://osv.dev/vulnerability/MAL-2026-21759 | 2026-12-10 | verified |
+|| npm | rootrename | 1.0.3, 1.0.5, 1.0.7 | MAL-2026-21763 | https://osv.dev/vulnerability/MAL-2026-21763 | 2026-12-10 | verified |
+|| npm | @rootenterprise/rootrename | 1.0.4, 1.0.9 | MAL-2026-21757 | https://osv.dev/vulnerability/MAL-2026-21757 | 2026-12-10 | verified |
+|| npm | research-service-setup | 1.0.1 | MAL-2026-21762 | https://osv.dev/vulnerability/MAL-2026-21762 | 2026-12-10 | verified |
+|| npm | nullsub | 1.11.15 | MAL-2026-21760 | https://osv.dev/vulnerability/MAL-2026-21760 | 2026-12-10 | verified |
+|| npm | zero101 | 0.9.0 | MAL-2026-21765 | https://osv.dev/vulnerability/MAL-2026-21765 | 2026-12-10 | verified |
+|| npm | passport-platform | 0.1.0 | MAL-2026-21761 | https://osv.dev/vulnerability/MAL-2026-21761 | 2026-12-10 | verified |
+|| npm | godzzz | 1.0.0, 4.8.9 | MAL-2026-16463 | https://osv.dev/vulnerability/MAL-2026-16463 | 2026-12-10 | verified |
+|| npm | tvhome-lite | 0.0.0-stage, 1.0.0, 1.0.1, 1.0.2, 1.0.3, 1.0.4, 1.0.5, 1.0.6, 1.0.7, 1.0.8, 1.0.9, 1.0.10, 1.0.11, 1.0.12, 1.0.13, 1.0.14, 1.0.15, 1.0.16, 1.0.17 | MAL-2026-21755 | https://osv.dev/vulnerability/MAL-2026-21755 | 2026-12-10 | verified |
+|| npm | @rizzxdc/baileys | 8.0.10, 8.1.0 | MAL-2026-20810 | https://osv.dev/vulnerability/MAL-2026-20810 | 2026-12-10 | verified |
+|| npm | @l4sagna/hal-assistant | 1.0.0, 1.0.1, 1.0.2 | - | https://github.com/ossf/malicious-packages/pull/1942 | 2026-12-10 | unverified |
+|| npm | @gwnshop/zapo | 1.0.3 | - | https://github.com/ossf/malicious-packages/pull/1942 | 2026-12-10 | unverified |
+|| npm | danzvip | 1.0.0 | - | https://github.com/ossf/malicious-packages/pull/1941 | 2026-12-10 | unverified |
+|| npm | @rizzkezi/baileys | 3.3.10 | - | https://github.com/ossf/malicious-packages/pull/1941 | 2026-12-10 | unverified |
 
 ## Domains
 | indicator | type | source | added | status |
