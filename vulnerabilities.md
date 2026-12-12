@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-12T14:35:48Z -->
+<!-- vigil:updated=2026-12-12T22:13:59Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -1016,13 +1016,13 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | @crewx/doc | 0.9.1-dev.9 | GHSA-vgm6-55gw-5g7r | https://github.com/advisories/GHSA-vgm6-55gw-5g7r | 2026-12-09 | verified |
 | npm | poi-plugin-onekey-assistant | 1.0.0-beta.10 | GHSA-ccc3-mq3g-62gf | https://github.com/advisories/GHSA-ccc3-mq3g-62gf | 2026-12-09 | verified |
 | npm | log-input | 1.0.0, 1.0.1, 1.0.2, 1.0.3, 1.0.4, 1.0.5, 1.0.6, 1.0.7 | - | https://github.com/ossf/malicious-packages/pull/1934 | 2026-12-09 | unverified |
-| npm | @asukaaaa/baileys | 1.0.0, 1.0.1 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | unverified |
-| npm | @lendkxa/baileys | 0.1.0 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | unverified |
-| npm | @lexzytechasia/baileys | 1.4.7, 1.4.8 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | unverified |
-| npm | felicia-baileys-beta | 1.0.5 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | unverified |
-| npm | @whatsva/baileys-interactive-message | 4.2.12, 4.2.13, 4.2.14, 4.2.15, 4.2.16 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | unverified |
-| npm | aemeat-baileys | 1.5.9 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | unverified |
-| npm | cantarelass | 1.2.1 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | unverified |
+| npm | @asukaaaa/baileys | 1.0.0, 1.0.1 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | verified |
+| npm | @lendkxa/baileys | 0.1.0 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | verified |
+| npm | @lexzytechasia/baileys | 1.4.7, 1.4.8 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | verified |
+| npm | felicia-baileys-beta | 1.0.5 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | verified |
+| npm | @whatsva/baileys-interactive-message | 4.2.12, 4.2.13, 4.2.14, 4.2.15, 4.2.16 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | verified |
+| npm | aemeat-baileys | 1.5.9 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | verified |
+| npm | cantarelass | 1.2.1 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | verified |
 | npm | @udmodz0/baileys | 7.0.2, 7.0.3 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | verified |
 | npm | quiet-lantern-741e | 1.0.0 | MAL-2026-21744 | https://osv.dev/vulnerability/MAL-2026-21744 | 2026-12-10 | verified |
 | npm | quiet-lantern-b4f6 | 1.0.0 | MAL-2026-21745 | https://osv.dev/vulnerability/MAL-2026-21745 | 2026-12-10 | verified |
@@ -1061,6 +1061,36 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | @yassinsan/fca | 1.3.5 | - | https://github.com/ossf/malicious-packages/pull/1947 | 2026-12-12 | unverified |
 | npm | fca-mmtat | 1.0.0 | - | https://github.com/ossf/malicious-packages/pull/1947 | 2026-12-12 | unverified |
 | npm | @dongdev/fca-unofficial | 3.0.27, 3.0.28, 3.0.29, 3.0.30, 3.0.31, 4.0.0, 4.0.1, 4.0.2, 4.0.3 | - | https://github.com/ossf/malicious-packages/pull/1945 | 2026-12-12 | unverified |
+| npm | skillguard-scan | 0.1.0, 0.1.1 | MAL-2026-21772 | https://osv.dev/vulnerability/MAL-2026-21772 | 2026-12-12 | verified |
+| npm | panrouter-admin | 5.0.0 | MAL-2026-6134 | https://osv.dev/vulnerability/MAL-2026-6134 | 2026-12-12 | verified |
+| npm | leticiacosta | 1.0.0 | MAL-2025-171494 | https://osv.dev/vulnerability/MAL-2025-171494 | 2026-12-12 | verified |
+| npm | libc-ubg-atag | 1.1.4 | MAL-2025-183318 | https://osv.dev/vulnerability/MAL-2025-183318 | 2026-12-12 | verified |
+| npm | liamwilson | 1.0.0 | MAL-2025-171504 | https://osv.dev/vulnerability/MAL-2025-171504 | 2026-12-12 | verified |
+| npm | liamthomas | 1.0.0 | MAL-2025-171503 | https://osv.dev/vulnerability/MAL-2025-171503 | 2026-12-12 | verified |
+| npm | libc-ubg-atafuificafaffaig | 1.1.4 | MAL-2025-183316 | https://osv.dev/vulnerability/MAL-2025-183316 | 2026-12-12 | verified |
+| npm | liobc-ug-agfiag | 1.1.4 | MAL-2025-183352 | https://osv.dev/vulnerability/MAL-2025-183352 | 2026-12-12 | verified |
+| npm | liobc-ug-afayafuyig | 1.1.4 | MAL-2025-183346 | https://osv.dev/vulnerability/MAL-2025-183346 | 2026-12-12 | verified |
+| npm | liamharris | 1.0.0 | MAL-2025-171499 | https://osv.dev/vulnerability/MAL-2025-171499 | 2026-12-12 | verified |
+| npm | native-hello-plugin | 1.0.0, 1.1.0, 1.2.0 | MAL-2026-13350 | https://osv.dev/vulnerability/MAL-2026-13350 | 2026-12-12 | verified |
+| npm | lexiokan | 1.0.0 | MAL-2025-171495 | https://osv.dev/vulnerability/MAL-2025-171495 | 2026-12-12 | verified |
+| npm | libc-ubg-atafuaig | 1.1.4 | MAL-2025-183310 | https://osv.dev/vulnerability/MAL-2025-183310 | 2026-12-12 | verified |
+| npm | @dyyxyzz/libsignal-dyysilence | * | MAL-2026-21780 | https://osv.dev/vulnerability/MAL-2026-21780 | 2026-12-12 | verified |
+| npm | ecto-probe-x7q | 0.0.0-stage, 1.0.0 | MAL-2026-21781 | https://osv.dev/vulnerability/MAL-2026-21781 | 2026-12-12 | verified |
+| npm | itm-dashboard | 0.0.0-stage, 0.0.1 | MAL-2026-21782 | https://osv.dev/vulnerability/MAL-2026-21782 | 2026-12-12 | verified |
+| npm | @dyyxyzz/baileys | 1.0.6, 1.0.7, 1.0.8, 1.1.9, 1.1.10, 1.1.11 | MAL-2026-20804 | https://osv.dev/vulnerability/MAL-2026-20804 | 2026-12-12 | verified |
+| npm | @dyyxyzz/baileys-mod | 6.0.24, 6.0.26, 6.0.27, 6.0.28, 6.0.32, 6.0.33, 6.0.34, 6.0.36, 6.0.37, 6.0.40, 6.0.41, 6.0.42, 6.0.43, 6.0.44, 6.0.45, 6.0.46, 6.0.48, 6.0.49, 6.0.50, 6.0.51, 6.0.52, 6.0.53, 6.0.54, 7.0.5, 7.0.6, 7.0.7, 7.0.8 | MAL-2026-20805 | https://osv.dev/vulnerability/MAL-2026-20805 | 2026-12-12 | verified |
+| npm | @rizzxdc/libsignal | * | MAL-2026-21783 | https://osv.dev/vulnerability/MAL-2026-21783 | 2026-12-12 | verified |
+| npm | reycode-baileys | 0.0.0-stage, 2.0.1, 2.0.2, 2.0.3 | MAL-2026-20815 | https://osv.dev/vulnerability/MAL-2026-20815 | 2026-12-12 | verified |
+| npm | @whatsappbot/baileys | 1.0.0, 1.0.1, 1.0.2, 1.0.3, 1.0.4, 2.0.0, 5.0.0, 5.0.1, 6.0.0, 6.0.1 | MAL-2026-20812 | https://osv.dev/vulnerability/MAL-2026-20812 | 2026-12-12 | verified |
+| npm | @robihostingid/baileys | 8.0.8, 8.0.9, 9.0.0 | MAL-2026-20811 | https://osv.dev/vulnerability/MAL-2026-20811 | 2026-12-12 | verified |
+| npm | ing-feat-itsme-oidc-authentication | 0.0.0-stage, 99.9.1, 99.99.99 | MAL-2026-5780 | https://osv.dev/vulnerability/MAL-2026-5780 | 2026-12-12 | verified |
+| npm | thinuzbaileys | 0.0.0-stage, 1.0.0, 1.0.1 | MAL-2026-20816 | https://osv.dev/vulnerability/MAL-2026-20816 | 2026-12-12 | verified |
+| npm | @zebbern/hacktricks-mcp | 0.3.2, 0.3.6 | MAL-2026-21794 | https://osv.dev/vulnerability/MAL-2026-21794 | 2026-12-12 | verified |
+| npm | @yoonseoklee/lac | 1.4.2 | MAL-2026-21796 | https://osv.dev/vulnerability/MAL-2026-21796 | 2026-12-12 | verified |
+| npm | @rizzxdc/baileys | * | GHSA-xr53-m4f4-3446 | https://github.com/advisories/GHSA-xr53-m4f4-3446 | 2026-12-12 | verified |
+| npm | @dyyxyzz/baileys-mod | * | GHSA-8hj4-pp6g-jrj2 | https://github.com/advisories/GHSA-8hj4-pp6g-jrj2 | 2026-12-12 | verified |
+| npm | @dyyxyzz/baileys | * | GHSA-w885-95cv-5gh4 | https://github.com/advisories/GHSA-w885-95cv-5gh4 | 2026-12-12 | verified |
+| npm | @udmodz0/baileys | 7.0.0, 7.0.1, 7.0.2, 7.0.3 | GHSA-qhc6-39xh-7mg5 | https://github.com/advisories/GHSA-qhc6-39xh-7mg5 | 2026-12-12 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
