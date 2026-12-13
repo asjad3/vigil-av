@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-12T22:13:59Z -->
+<!-- vigil:updated=2026-12-13T02:40:42Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -1091,6 +1091,7 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | @dyyxyzz/baileys-mod | * | GHSA-8hj4-pp6g-jrj2 | https://github.com/advisories/GHSA-8hj4-pp6g-jrj2 | 2026-12-12 | verified |
 | npm | @dyyxyzz/baileys | * | GHSA-w885-95cv-5gh4 | https://github.com/advisories/GHSA-w885-95cv-5gh4 | 2026-12-12 | verified |
 | npm | @udmodz0/baileys | 7.0.0, 7.0.1, 7.0.2, 7.0.3 | GHSA-qhc6-39xh-7mg5 | https://github.com/advisories/GHSA-qhc6-39xh-7mg5 | 2026-12-12 | verified |
+| npm | @piezas/mock-win32-x64 | 0.1.0 | MAL-2026-21799 | https://osv.dev/vulnerability/MAL-2026-21799 | 2026-12-13 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
