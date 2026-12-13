@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-13T02:40:42Z -->
+<!-- vigil:updated=2026-12-13T17:14:41Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -1092,6 +1092,17 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | @dyyxyzz/baileys | * | GHSA-w885-95cv-5gh4 | https://github.com/advisories/GHSA-w885-95cv-5gh4 | 2026-12-12 | verified |
 | npm | @udmodz0/baileys | 7.0.0, 7.0.1, 7.0.2, 7.0.3 | GHSA-qhc6-39xh-7mg5 | https://github.com/advisories/GHSA-qhc6-39xh-7mg5 | 2026-12-12 | verified |
 | npm | @piezas/mock-win32-x64 | 0.1.0 | MAL-2026-21799 | https://osv.dev/vulnerability/MAL-2026-21799 | 2026-12-13 | verified |
+| npm | dsh-blender-hud | 0.1.0, 0.1.1 | MAL-2026-21800 | https://osv.dev/vulnerability/MAL-2026-21800 | 2026-12-13 | verified |
+| npm | @undefineds.co/xpod-darwin-arm64 | 0.4.38 | MAL-2026-21802 | https://osv.dev/vulnerability/MAL-2026-21802 | 2026-12-13 | verified |
+| npm | @ttsc/graph-darwin-arm64 | 0.39.8 | MAL-2026-21803 | https://osv.dev/vulnerability/MAL-2026-21803 | 2026-12-13 | verified |
+| npm | @avi2dg/subquo-darwin-arm64 | 0.2.1 | MAL-2026-21804 | https://osv.dev/vulnerability/MAL-2026-21804 | 2026-12-13 | verified |
+| npm | @disjukr/execute | 0.1.11 | MAL-2026-21805 | https://osv.dev/vulnerability/MAL-2026-21805 | 2026-12-13 | verified |
+| npm | plasmite | 2.0.3 | MAL-2026-21807 | https://osv.dev/vulnerability/MAL-2026-21807 | 2026-12-13 | verified |
+| npm | dsh-pcwork | 0.3.0 | MAL-2026-21806 | https://osv.dev/vulnerability/MAL-2026-21806 | 2026-12-13 | verified |
+| npm | pairtty-darwin-arm64 | 0.2.1 | GHSA-9cc8-9758-9h2g | https://github.com/advisories/GHSA-9cc8-9758-9h2g | 2026-12-13 | verified |
+| npm | @threadedstack/wmd-darwin-arm64 | 0.1.135 | GHSA-fr4c-g78m-cgf2 | https://github.com/advisories/GHSA-fr4c-g78m-cgf2 | 2026-12-13 | verified |
+| npm | hsight | 0.1.1 | GHSA-jp6r-x9hv-7fv3 | https://github.com/advisories/GHSA-jp6r-x9hv-7fv3 | 2026-12-13 | verified |
+| npm | @zebbern/hacktricks-mcp | 0.3.2, 0.3.6, 0.3.8, 0.3.9 | GHSA-pwmf-wpm2-3jgm | https://github.com/advisories/GHSA-pwmf-wpm2-3jgm | 2026-12-13 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
