@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-13T17:14:41Z -->
+<!-- vigil:updated=2026-12-14T08:34:12Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -1015,7 +1015,7 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | @scanx-sec/rules | 0.1.0 | MAL-2026-21734 | https://osv.dev/vulnerability/MAL-2026-21734 | 2026-12-09 | verified |
 | npm | @crewx/doc | 0.9.1-dev.9 | GHSA-vgm6-55gw-5g7r | https://github.com/advisories/GHSA-vgm6-55gw-5g7r | 2026-12-09 | verified |
 | npm | poi-plugin-onekey-assistant | 1.0.0-beta.10 | GHSA-ccc3-mq3g-62gf | https://github.com/advisories/GHSA-ccc3-mq3g-62gf | 2026-12-09 | verified |
-| npm | log-input | 1.0.0, 1.0.1, 1.0.2, 1.0.3, 1.0.4, 1.0.5, 1.0.6, 1.0.7 | - | https://github.com/ossf/malicious-packages/pull/1934 | 2026-12-09 | unverified |
+| npm | log-input | 1.0.0, 1.0.1, 1.0.2, 1.0.3, 1.0.4, 1.0.5, 1.0.6, 1.0.7 | - | https://github.com/ossf/malicious-packages/pull/1934 | 2026-12-09 | verified |
 | npm | @asukaaaa/baileys | 1.0.0, 1.0.1 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | verified |
 | npm | @lendkxa/baileys | 0.1.0 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | verified |
 | npm | @lexzytechasia/baileys | 1.4.7, 1.4.8 | - | https://github.com/ossf/malicious-packages/pull/1931 | 2026-12-09 | verified |
@@ -1054,10 +1054,10 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | godzzz | 1.0.0, 4.8.9 | MAL-2026-16463 | https://osv.dev/vulnerability/MAL-2026-16463 | 2026-12-10 | verified |
 | npm | tvhome-lite | 0.0.0-stage, 1.0.0, 1.0.1, 1.0.2, 1.0.3, 1.0.4, 1.0.5, 1.0.6, 1.0.7, 1.0.8, 1.0.9, 1.0.10, 1.0.11, 1.0.12, 1.0.13, 1.0.14, 1.0.15, 1.0.16, 1.0.17 | MAL-2026-21755 | https://osv.dev/vulnerability/MAL-2026-21755 | 2026-12-10 | verified |
 | npm | @rizzxdc/baileys | 8.0.10, 8.1.0 | MAL-2026-20810 | https://osv.dev/vulnerability/MAL-2026-20810 | 2026-12-10 | verified |
-| npm | @l4sagna/hal-assistant | 1.0.0, 1.0.1, 1.0.2 | - | https://github.com/ossf/malicious-packages/pull/1942 | 2026-12-10 | unverified |
-| npm | @gwnshop/zapo | 1.0.3 | - | https://github.com/ossf/malicious-packages/pull/1942 | 2026-12-10 | unverified |
-| npm | danzvip | 1.0.0 | - | https://github.com/ossf/malicious-packages/pull/1941 | 2026-12-10 | unverified |
-| npm | @rizzkezi/baileys | 3.3.10 | - | https://github.com/ossf/malicious-packages/pull/1941 | 2026-12-10 | unverified |
+| npm | @l4sagna/hal-assistant | 1.0.0, 1.0.1, 1.0.2 | - | https://github.com/ossf/malicious-packages/pull/1942 | 2026-12-10 | verified |
+| npm | @gwnshop/zapo | 1.0.3 | - | https://github.com/ossf/malicious-packages/pull/1942 | 2026-12-10 | verified |
+| npm | danzvip | 1.0.0 | - | https://github.com/ossf/malicious-packages/pull/1941 | 2026-12-10 | verified |
+| npm | @rizzkezi/baileys | 3.3.10 | - | https://github.com/ossf/malicious-packages/pull/1941 | 2026-12-10 | verified |
 | npm | @yassinsan/fca | 1.3.5 | - | https://github.com/ossf/malicious-packages/pull/1947 | 2026-12-12 | unverified |
 | npm | fca-mmtat | 1.0.0 | - | https://github.com/ossf/malicious-packages/pull/1947 | 2026-12-12 | unverified |
 | npm | @dongdev/fca-unofficial | 3.0.27, 3.0.28, 3.0.29, 3.0.30, 3.0.31, 4.0.0, 4.0.1, 4.0.2, 4.0.3 | - | https://github.com/ossf/malicious-packages/pull/1945 | 2026-12-12 | unverified |
@@ -1103,6 +1103,22 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | @threadedstack/wmd-darwin-arm64 | 0.1.135 | GHSA-fr4c-g78m-cgf2 | https://github.com/advisories/GHSA-fr4c-g78m-cgf2 | 2026-12-13 | verified |
 | npm | hsight | 0.1.1 | GHSA-jp6r-x9hv-7fv3 | https://github.com/advisories/GHSA-jp6r-x9hv-7fv3 | 2026-12-13 | verified |
 | npm | @zebbern/hacktricks-mcp | 0.3.2, 0.3.6, 0.3.8, 0.3.9 | GHSA-pwmf-wpm2-3jgm | https://github.com/advisories/GHSA-pwmf-wpm2-3jgm | 2026-12-13 | verified |
+| npm | @acidify/yogurt-darwin-arm64 | 0.1.0-dev.277 | MAL-2026-21811 | https://osv.dev/vulnerability/MAL-2026-21811 | 2026-12-14 | verified |
+| npm | @appthreat/parsa-darwin-x64 | 2.0.3 | MAL-2026-21812 | https://osv.dev/vulnerability/MAL-2026-21812 | 2026-12-14 | verified |
+| npm | @deveco-test/deveco-code-darwin-arm64 | 0.0.0-daily-20261214 | MAL-2026-21813 | https://osv.dev/vulnerability/MAL-2026-21813 | 2026-12-14 | verified |
+| npm | @mightybot/chief-darwin-arm64 | 0.3.9-rc.2 | MAL-2026-21814 | https://osv.dev/vulnerability/MAL-2026-21814 | 2026-12-14 | verified |
+| npm | ravi.bot | 3.261213.12 | MAL-2026-21818 | https://osv.dev/vulnerability/MAL-2026-21818 | 2026-12-14 | verified |
+| npm | @dcl-regenesislabs/bevy-headless-server-darwin-x64 | 0.1.0-49136094955.commit-93b7eef, 0.1.0-49156024318.commit-b9e6273 | MAL-2026-21817 | https://osv.dev/vulnerability/MAL-2026-21817 | 2026-12-14 | verified |
+| npm | @threadedstack/wmd-darwin-arm64 | 0.1.113, 0.1.117, 0.1.133, 0.1.134, 0.1.135 | MAL-2026-21808 | https://osv.dev/vulnerability/MAL-2026-21808 | 2026-12-14 | verified |
+| npm | @imferno/darwin-x64 | 4.0.0-beta.b1fea0f8 | MAL-2026-21819 | https://osv.dev/vulnerability/MAL-2026-21819 | 2026-12-14 | verified |
+| npm | @danielparker04051997/glow-tele | 0.1.0, 0.1.1 | MAL-2026-21822 | https://osv.dev/vulnerability/MAL-2026-21822 | 2026-12-14 | verified |
+| npm | glow-vaults-sdk | 0.1.0 | MAL-2026-21823 | https://osv.dev/vulnerability/MAL-2026-21823 | 2026-12-14 | verified |
+| npm | @habibicox10/zapo-id | 1.10.0, 1.10.1 | MAL-2026-21824 | https://osv.dev/vulnerability/MAL-2026-21824 | 2026-12-14 | verified |
+| npm | arslanmd-baileys | 1.0.1, 1.0.2, 1.0.3, 1.0.4, 1.0.5, 1.0.6, 1.0.7, 1.0.8 | MAL-2026-21826 | https://osv.dev/vulnerability/MAL-2026-21826 | 2026-12-14 | verified |
+| npm | @dead.internet.company/hal-assistant | 1.0.0 | MAL-2026-21828 | https://osv.dev/vulnerability/MAL-2026-21828 | 2026-12-14 | verified |
+| npm | @l4sagna/hal-assistant | 1.0.0, 1.0.1, 1.0.2, 1.0.3 | MAL-2026-21830 | https://osv.dev/vulnerability/MAL-2026-21830 | 2026-12-14 | verified |
+| npm | @uniclipboard/cli-linux-x64 | 2.4.0-build.2 | GHSA-28cj-36g5-9g4m | https://github.com/advisories/GHSA-28cj-36g5-9g4m | 2026-12-14 | verified |
+| npm | @yoonseoklee/lac | 1.4.1, 1.4.2, 1.4.8 | GHSA-xvpp-4q24-p64r | https://github.com/advisories/GHSA-xvpp-4q24-p64r | 2026-12-14 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
