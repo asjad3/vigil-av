@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-14T08:34:12Z -->
+<!-- vigil:updated=2026-12-15T08:25:29Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -1058,9 +1058,9 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | @gwnshop/zapo | 1.0.3 | - | https://github.com/ossf/malicious-packages/pull/1942 | 2026-12-10 | verified |
 | npm | danzvip | 1.0.0 | - | https://github.com/ossf/malicious-packages/pull/1941 | 2026-12-10 | verified |
 | npm | @rizzkezi/baileys | 3.3.10 | - | https://github.com/ossf/malicious-packages/pull/1941 | 2026-12-10 | verified |
-| npm | @yassinsan/fca | 1.3.5 | - | https://github.com/ossf/malicious-packages/pull/1947 | 2026-12-12 | unverified |
-| npm | fca-mmtat | 1.0.0 | - | https://github.com/ossf/malicious-packages/pull/1947 | 2026-12-12 | unverified |
-| npm | @dongdev/fca-unofficial | 3.0.27, 3.0.28, 3.0.29, 3.0.30, 3.0.31, 4.0.0, 4.0.1, 4.0.2, 4.0.3 | - | https://github.com/ossf/malicious-packages/pull/1945 | 2026-12-12 | unverified |
+| npm | @yassinsan/fca | 1.3.5 | - | https://github.com/ossf/malicious-packages/pull/1947 | 2026-12-12 | verified |
+| npm | fca-mmtat | 1.0.0 | - | https://github.com/ossf/malicious-packages/pull/1947 | 2026-12-12 | verified |
+| npm | @dongdev/fca-unofficial | 3.0.27, 3.0.28, 3.0.29, 3.0.30, 3.0.31, 4.0.0, 4.0.1, 4.0.2, 4.0.3 | - | https://github.com/ossf/malicious-packages/pull/1945 | 2026-12-12 | verified |
 | npm | skillguard-scan | 0.1.0, 0.1.1 | MAL-2026-21772 | https://osv.dev/vulnerability/MAL-2026-21772 | 2026-12-12 | verified |
 | npm | panrouter-admin | 5.0.0 | MAL-2026-6134 | https://osv.dev/vulnerability/MAL-2026-6134 | 2026-12-12 | verified |
 | npm | leticiacosta | 1.0.0 | MAL-2025-171494 | https://osv.dev/vulnerability/MAL-2025-171494 | 2026-12-12 | verified |
@@ -1119,6 +1119,110 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | @l4sagna/hal-assistant | 1.0.0, 1.0.1, 1.0.2, 1.0.3 | MAL-2026-21830 | https://osv.dev/vulnerability/MAL-2026-21830 | 2026-12-14 | verified |
 | npm | @uniclipboard/cli-linux-x64 | 2.4.0-build.2 | GHSA-28cj-36g5-9g4m | https://github.com/advisories/GHSA-28cj-36g5-9g4m | 2026-12-14 | verified |
 | npm | @yoonseoklee/lac | 1.4.1, 1.4.2, 1.4.8 | GHSA-xvpp-4q24-p64r | https://github.com/advisories/GHSA-xvpp-4q24-p64r | 2026-12-14 | verified |
+| npm | dsh-qx-purge | 2.2.1, 3.0.0 | MAL-2026-21832 | https://osv.dev/vulnerability/MAL-2026-21832 | 2026-12-15 | verified |
+| npm | @compmd/lsp-darwin-arm64 | 0.20.0 | MAL-2026-21833 | https://osv.dev/vulnerability/MAL-2026-21833 | 2026-12-15 | verified |
+| npm | @zzqxv1796902590/zzqxv-all_pa-1796905108 | * | MAL-2026-21836 | https://osv.dev/vulnerability/MAL-2026-21836 | 2026-12-15 | verified |
+| npm | @danielparker04051997/zzqxv-new-pkg-1796884949 | * | MAL-2026-21834 | https://osv.dev/vulnerability/MAL-2026-21834 | 2026-12-15 | verified |
+| npm | @zzqxv1796902590/zzqxv-m1796905010 | * | MAL-2026-21837 | https://osv.dev/vulnerability/MAL-2026-21837 | 2026-12-15 | verified |
+| npm | @zzqxv1796902590/zzqxv-probe-1796902591 | * | MAL-2026-21838 | https://osv.dev/vulnerability/MAL-2026-21838 | 2026-12-15 | verified |
+| npm | @zzqxv1796902590/zzqxv-after_-1796905108 | * | MAL-2026-21835 | https://osv.dev/vulnerability/MAL-2026-21835 | 2026-12-15 | verified |
+| npm | myxl-core | 1.0.0, 1.0.1, 1.0.2, 1.0.3, 1.0.4, 1.0.5, 1.0.6, 1.0.7 | MAL-2026-21842 | https://osv.dev/vulnerability/MAL-2026-21842 | 2026-12-15 | verified |
+| npm | zca-mt | * | MAL-2026-21843 | https://osv.dev/vulnerability/MAL-2026-21843 | 2026-12-15 | verified |
+| npm | @fcamt/fca | * | MAL-2026-21839 | https://osv.dev/vulnerability/MAL-2026-21839 | 2026-12-15 | verified |
+| npm | fca-mt | * | MAL-2026-21841 | https://osv.dev/vulnerability/MAL-2026-21841 | 2026-12-15 | verified |
+| npm | @artzen/uibox | * | MAL-2026-21844 | https://osv.dev/vulnerability/MAL-2026-21844 | 2026-12-15 | verified |
+| npm | @nakanoxd/baileys-test | * | MAL-2026-21846 | https://osv.dev/vulnerability/MAL-2026-21846 | 2026-12-15 | verified |
+| npm | netvein-mcp | * | MAL-2026-21848 | https://osv.dev/vulnerability/MAL-2026-21848 | 2026-12-15 | verified |
+| npm | @supercov/cli-darwin-arm64 | 5.1.0 | MAL-2026-21851 | https://osv.dev/vulnerability/MAL-2026-21851 | 2026-12-15 | verified |
+| npm | @gruntas/cli-darwin-x64 | 2026.12.15 | MAL-2026-21850 | https://osv.dev/vulnerability/MAL-2026-21850 | 2026-12-15 | verified |
+| npm | movie_khuda_gawah_dvdrip_torrent_8a | * | MAL-2026-21862 | https://osv.dev/vulnerability/MAL-2026-21862 | 2026-12-15 | verified |
+| npm | solucionariotransferenciadecalorjpholman8vaedicion_link__olc7x | * | MAL-2026-21869 | https://osv.dev/vulnerability/MAL-2026-21869 | 2026-12-15 | verified |
+| npm | malwarebytes_4_0_crack_key_full_bb | * | MAL-2026-21859 | https://osv.dev/vulnerability/MAL-2026-21859 | 2026-12-15 | verified |
+| npm | native_instruments_strummed_acoustic_crack_cekg4 | * | MAL-2026-21865 | https://osv.dev/vulnerability/MAL-2026-21865 | 2026-12-15 | verified |
+| npm | motorola_gm360_programming_software_link_2fyu1 | * | MAL-2026-21860 | https://osv.dev/vulnerability/MAL-2026-21860 | 2026-12-15 | verified |
+| npm | 0zmucx_mtb | * | MAL-2026-21852 | https://osv.dev/vulnerability/MAL-2026-21852 | 2026-12-15 | verified |
+| npm | tweakbit_driver_updater_4_1_0_146_crack_pc_qgdf | * | MAL-2026-21870 | https://osv.dev/vulnerability/MAL-2026-21870 | 2026-12-15 | verified |
+| npm | enfuce-mca-sdk | * | MAL-2026-21858 | https://osv.dev/vulnerability/MAL-2026-21858 | 2026-12-15 | verified |
+| npm | @betterleaks/sdk-darwin-arm64 | 2.0.0-rc.20, 2.0.0-rc.21 | MAL-2026-21849 | https://osv.dev/vulnerability/MAL-2026-21849 | 2026-12-15 | verified |
+| npm | @imferno/darwin-arm64 | 4.0.0-beta.96f12be5, 4.0.0-feat-scm-signer-asset-map-folder.4c8997c | MAL-2026-21855 | https://osv.dev/vulnerability/MAL-2026-21855 | 2026-12-15 | verified |
+| npm | @system-inc/cohere-darwin-arm64 | 0.2.989 | MAL-2026-21857 | https://osv.dev/vulnerability/MAL-2026-21857 | 2026-12-15 | verified |
+| npm | @qinghuangniao/heron-ai | 0.0.63-darwin-x64 | MAL-2026-21856 | https://osv.dev/vulnerability/MAL-2026-21856 | 2026-12-15 | verified |
+| npm | @helder.build/darwin-x64 | 0.1.0-nightly.20261211.605930e | MAL-2026-21854 | https://osv.dev/vulnerability/MAL-2026-21854 | 2026-12-15 | verified |
+| npm | rand-util-sdk | * | MAL-2026-21868 | https://osv.dev/vulnerability/MAL-2026-21868 | 2026-12-15 | verified |
+| npm | mycore-core | * | MAL-2026-21864 | https://osv.dev/vulnerability/MAL-2026-21864 | 2026-12-15 | verified |
+| npm | dakumangalsingh | 1.0.0, 1.0.1, 1.1.0, 1.2.0, 2.0.1 | MAL-2026-13879 | https://osv.dev/vulnerability/MAL-2026-13879 | 2026-12-15 | verified |
+| npm | mycore-common | * | MAL-2026-21863 | https://osv.dev/vulnerability/MAL-2026-21863 | 2026-12-15 | verified |
+| npm | r0h8_cdkzw | * | MAL-2026-21866 | https://osv.dev/vulnerability/MAL-2026-21866 | 2026-12-15 | verified |
+| npm | motorola_gm360_programming_software_link_3h | * | MAL-2026-21861 | https://osv.dev/vulnerability/MAL-2026-21861 | 2026-12-15 | verified |
+| npm | ra-icons-ide | * | MAL-2026-21867 | https://osv.dev/vulnerability/MAL-2026-21867 | 2026-12-15 | verified |
+| npm | @brrrty/darwin-x64 | 0.2.78 | MAL-2026-21873 | https://osv.dev/vulnerability/MAL-2026-21873 | 2026-12-15 | verified |
+| npm | ludus-cli-darwin-x64 | 0.13.1 | MAL-2026-21880 | https://osv.dev/vulnerability/MAL-2026-21880 | 2026-12-15 | verified |
+| npm | nine-by-nine | * | MAL-2026-21881 | https://osv.dev/vulnerability/MAL-2026-21881 | 2026-12-15 | verified |
+| npm | @xuansi/darwin-arm64 | 0.8.0 | MAL-2026-21878 | https://osv.dev/vulnerability/MAL-2026-21878 | 2026-12-15 | verified |
+| npm | @betterleaks/cli-darwin-x64 | 2.0.0-rc.21 | MAL-2026-21872 | https://osv.dev/vulnerability/MAL-2026-21872 | 2026-12-15 | verified |
+| npm | @exla/rudder | 5.1.49, 5.1.57 | MAL-2026-21875 | https://osv.dev/vulnerability/MAL-2026-21875 | 2026-12-15 | verified |
+| npm | @sedge-hq/sedge-darwin-arm64 | 0.26.2 | MAL-2026-21877 | https://osv.dev/vulnerability/MAL-2026-21877 | 2026-12-15 | verified |
+| npm | @keb-org/consol-darwin-x64 | 0.4.0 | MAL-2026-21876 | https://osv.dev/vulnerability/MAL-2026-21876 | 2026-12-15 | verified |
+| npm | @fullstacked/darwin-x64 | 1.0.2-1944, 1.0.2-1946 | MAL-2026-21853 | https://osv.dev/vulnerability/MAL-2026-21853 | 2026-12-15 | verified |
+| npm | @camera.ui/camera-ui-nvr-darwin-amd64 | 1.8.5 | MAL-2026-21874 | https://osv.dev/vulnerability/MAL-2026-21874 | 2026-12-15 | verified |
+| npm | @0xff-ai/ael-darwin-arm64 | 0.2.0 | MAL-2026-21871 | https://osv.dev/vulnerability/MAL-2026-21871 | 2026-12-15 | verified |
+| npm | cargo-hub-ui-internal-api | * | MAL-2026-21879 | https://osv.dev/vulnerability/MAL-2026-21879 | 2026-12-15 | verified |
+| npm | dgedgyuyb | * | MAL-2026-21887 | https://osv.dev/vulnerability/MAL-2026-21887 | 2026-12-15 | verified |
+| npm | davex-bot | * | MAL-2026-21886 | https://osv.dev/vulnerability/MAL-2026-21886 | 2026-12-15 | verified |
+| npm | claude-code-privacy-guard | 1.0.4 | MAL-2026-21885 | https://osv.dev/vulnerability/MAL-2026-21885 | 2026-12-15 | verified |
+| npm | @rennstore/baileys | * | MAL-2026-21883 | https://osv.dev/vulnerability/MAL-2026-21883 | 2026-12-15 | verified |
+| npm | @shirokocode/shiroko-baileys | * | MAL-2026-21884 | https://osv.dev/vulnerability/MAL-2026-21884 | 2026-12-15 | verified |
+| npm | jsdecryptor | * | MAL-2026-21888 | https://osv.dev/vulnerability/MAL-2026-21888 | 2026-12-15 | verified |
+| npm | davebaileys | 2.5.8 | MAL-2026-18960 | https://osv.dev/vulnerability/MAL-2026-18960 | 2026-12-15 | verified |
+| npm | vimalitedd | * | MAL-2026-21894 | https://osv.dev/vulnerability/MAL-2026-21894 | 2026-12-15 | verified |
+| npm | shirokocode | * | MAL-2026-21890 | https://osv.dev/vulnerability/MAL-2026-21890 | 2026-12-15 | verified |
+| npm | vimalitecc | * | MAL-2026-21893 | https://osv.dev/vulnerability/MAL-2026-21893 | 2026-12-15 | verified |
+| npm | vimalite2 | * | MAL-2026-21892 | https://osv.dev/vulnerability/MAL-2026-21892 | 2026-12-15 | verified |
+| npm | xyooly | * | MAL-2026-21896 | https://osv.dev/vulnerability/MAL-2026-21896 | 2026-12-15 | verified |
+| npm | raza-baileys | * | MAL-2026-21889 | https://osv.dev/vulnerability/MAL-2026-21889 | 2026-12-15 | verified |
+| npm | vimukthilib | * | MAL-2026-21895 | https://osv.dev/vulnerability/MAL-2026-21895 | 2026-12-15 | verified |
+| npm | vimalite | * | MAL-2026-21891 | https://osv.dev/vulnerability/MAL-2026-21891 | 2026-12-15 | verified |
+| npm | @ferzey/baileys | * | MAL-2026-21882 | https://osv.dev/vulnerability/MAL-2026-21882 | 2026-12-15 | verified |
+| npm | @exchangedevlab/ui | * | MAL-2026-21901 | https://osv.dev/vulnerability/MAL-2026-21901 | 2026-12-15 | verified |
+| npm | @exchangedevlab/ws | * | MAL-2026-21902 | https://osv.dev/vulnerability/MAL-2026-21902 | 2026-12-15 | verified |
+| npm | @vitest-core/vitest | * | MAL-2026-21903 | https://osv.dev/vulnerability/MAL-2026-21903 | 2026-12-15 | verified |
+| npm | @exchangedevlab/check | * | MAL-2026-21897 | https://osv.dev/vulnerability/MAL-2026-21897 | 2026-12-15 | verified |
+| npm | @exchangedevlab/types | * | MAL-2026-21900 | https://osv.dev/vulnerability/MAL-2026-21900 | 2026-12-15 | verified |
+| npm | @exchangedevlab/devserver | * | MAL-2026-21899 | https://osv.dev/vulnerability/MAL-2026-21899 | 2026-12-15 | verified |
+| npm | @exchangedevlab/core | * | MAL-2026-21898 | https://osv.dev/vulnerability/MAL-2026-21898 | 2026-12-15 | verified |
+| npm | stillwatch | 0.1.0-alpha.3 | MAL-2026-21904 | https://osv.dev/vulnerability/MAL-2026-21904 | 2026-12-15 | verified |
+| npm | socketon | 0.30.6, 0.30.7, 0.31.0, 1.6.4, 1.6.5, 1.7.0, 1.7.1, 1.7.3, 1.7.4, 1.7.5, 1.7.6, 1.7.7, 1.7.8, 1.7.9, 1.8.0, 1.8.1, 1.8.2, 1.8.3, 1.8.4, 1.8.5, 1.8.6, 1.8.7, 1.8.9, 1.8.10, 1.8.11, 1.8.12, 1.8.13, 1.8.14, 1.8.15, 1.8.16, 1.8.17, 1.8.20, 1.8.22, 1.8.23, 1.8.24, 1.8.25, 1.8.26, 1.8.27, 1.8.28, 1.8.29, 1.8.32, 1.31.2-rc | MAL-2026-21905 | https://osv.dev/vulnerability/MAL-2026-21905 | 2026-12-15 | verified |
+| npm | hridoy-ultimate | 8.0.0, 8.0.5, 9.0.0, 9.0.1, 9.0.2, 9.0.3, 9.0.4 | MAL-2026-17803 | https://osv.dev/vulnerability/MAL-2026-17803 | 2026-12-15 | verified |
+| npm | @dekzypedia/baileys | 7.0.0-dekzy.6, 7.2.1-dekzy.1 | MAL-2026-21906 | https://osv.dev/vulnerability/MAL-2026-21906 | 2026-12-15 | verified |
+| npm | @skyzdev/baileys | 2.0.6, 2.0.7 | MAL-2026-21907 | https://osv.dev/vulnerability/MAL-2026-21907 | 2026-12-15 | verified |
+| npm | @skyzhee-baileys/baileys | 2.0.5, 2.0.6 | MAL-2026-21908 | https://osv.dev/vulnerability/MAL-2026-21908 | 2026-12-15 | verified |
+| npm | email-template-generator | 1.1.0, 1.1.1, 1.1.2, 1.1.3, 1.1.4 | MAL-2026-21909 | https://osv.dev/vulnerability/MAL-2026-21909 | 2026-12-15 | verified |
+| npm | @realtimex/signals-pp-cli-darwin-arm64 | 0.2.39 | MAL-2026-21910 | https://osv.dev/vulnerability/MAL-2026-21910 | 2026-12-15 | verified |
+| npm | @udmodz0/baileys | * | GHSA-7j4h-j9qw-f46f | https://github.com/advisories/GHSA-7j4h-j9qw-f46f | 2026-12-15 | verified |
+| npm | @asukaaaa/baileys | * | GHSA-4hr4-vfrh-rrfx | https://github.com/advisories/GHSA-4hr4-vfrh-rrfx | 2026-12-15 | verified |
+| npm | davexbaileys | * | GHSA-5r3f-vjch-vv2j | https://github.com/advisories/GHSA-5r3f-vjch-vv2j | 2026-12-15 | verified |
+| npm | davebaileys | * | GHSA-6f2v-f6gq-8rm9 | https://github.com/advisories/GHSA-6f2v-f6gq-8rm9 | 2026-12-15 | verified |
+| npm | @dcloude/baileys | * | GHSA-97ff-p4fw-9xpj | https://github.com/advisories/GHSA-97ff-p4fw-9xpj | 2026-12-15 | verified |
+| npm | demo-pkg-e2e | * | GHSA-55j5-j2wc-53w3 | https://github.com/advisories/GHSA-55j5-j2wc-53w3 | 2026-12-15 | verified |
+| npm | neun-by-neun | * | GHSA-34c6-hjrr-p3cw | https://github.com/advisories/GHSA-34c6-hjrr-p3cw | 2026-12-15 | verified |
+| npm | kaspacore-lib | * | GHSA-cv8m-9hj3-7qxc | https://github.com/advisories/GHSA-cv8m-9hj3-7qxc | 2026-12-15 | verified |
+| npm | gate-local-mcp | * | GHSA-6pcj-3qhj-gqqh | https://github.com/advisories/GHSA-6pcj-3qhj-gqqh | 2026-12-15 | verified |
+| npm | mycore-processor-sdk | * | GHSA-x6v4-xgh7-xv9p | https://github.com/advisories/GHSA-x6v4-xgh7-xv9p | 2026-12-15 | verified |
+| npm | mycore-ledger-sdk | * | GHSA-7px5-hjh2-pwhh | https://github.com/advisories/GHSA-7px5-hjh2-pwhh | 2026-12-15 | verified |
+| npm | mycore-sdk | * | GHSA-r6qq-pvgw-r6q2 | https://github.com/advisories/GHSA-r6qq-pvgw-r6q2 | 2026-12-15 | verified |
+| npm | aetheria-baileys | * | GHSA-v4x5-chgw-vmfr | https://github.com/advisories/GHSA-v4x5-chgw-vmfr | 2026-12-15 | verified |
+| npm | grammy-tools | * | GHSA-hf9v-8gp6-q29j | https://github.com/advisories/GHSA-hf9v-8gp6-q29j | 2026-12-15 | verified |
+| npm | node-crypto-validater | * | GHSA-627f-w35h-g27p | https://github.com/advisories/GHSA-627f-w35h-g27p | 2026-12-15 | verified |
+| npm | crypter-validater | * | GHSA-8cc3-grv8-gq4f | https://github.com/advisories/GHSA-8cc3-grv8-gq4f | 2026-12-15 | verified |
+| npm | crypt-validater | * | GHSA-5pvj-qmjg-9287 | https://github.com/advisories/GHSA-5pvj-qmjg-9287 | 2026-12-15 | verified |
+| npm | grammy-guards | * | GHSA-7qgw-h5wq-qxhv | https://github.com/advisories/GHSA-7qgw-h5wq-qxhv | 2026-12-15 | verified |
+| npm | nakano-baileys | * | GHSA-f6r2-243v-v9qv | https://github.com/advisories/GHSA-f6r2-243v-v9qv | 2026-12-15 | verified |
+| npm | @dongdev/fca-unofficial | * | GHSA-9x74-jqxc-vx35 | https://github.com/advisories/GHSA-9x74-jqxc-vx35 | 2026-12-15 | verified |
+| npm | jexkcode-baileys | * | GHSA-jwg2-86fv-xwx9 | https://github.com/advisories/GHSA-jwg2-86fv-xwx9 | 2026-12-15 | verified |
+| npm | @krispedia/baileys | * | GHSA-pxwj-c7w6-4r3c | https://github.com/advisories/GHSA-pxwj-c7w6-4r3c | 2026-12-15 | verified |
+| npm | @yassinsan/fca | * | GHSA-p4wx-9hmq-59xp | https://github.com/advisories/GHSA-p4wx-9hmq-59xp | 2026-12-15 | verified |
+| npm | fca-mmtat | * | GHSA-j4qj-4mmp-j69q | https://github.com/advisories/GHSA-j4qj-4mmp-j69q | 2026-12-15 | verified |
+| npm | @danielparker04051997/glow-tele | * | GHSA-hxp5-g87g-gww9 | https://github.com/advisories/GHSA-hxp5-g87g-gww9 | 2026-12-15 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
