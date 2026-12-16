@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-16T04:59:50Z -->
+<!-- vigil:updated=2026-12-16T20:13:10Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -1245,6 +1245,14 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | combined-baileys | 1.0.0, 1.0.1, 1.1.4 | MAL-2026-20814 | https://osv.dev/vulnerability/MAL-2026-20814 | 2026-12-16 | verified |
 | npm | @betterleaks/cli-darwin-arm64 | 2.0.0-rc.21 | GHSA-4pvw-42h6-6f74 | https://github.com/advisories/GHSA-4pvw-42h6-6f74 | 2026-12-16 | verified |
 | npm | @dead.internet.company/hal-assistant | * | GHSA-3qrx-gggc-6rv4 | https://github.com/advisories/GHSA-3qrx-gggc-6rv4 | 2026-12-16 | verified |
+| npm | banner-debounce-utils | 1.0.0 | MAL-2026-21926 | https://osv.dev/vulnerability/MAL-2026-21926 | 2026-12-16 | verified |
+| npm | env-flag-fetch-helper | 1.0.0 | MAL-2026-21927 | https://osv.dev/vulnerability/MAL-2026-21927 | 2026-12-16 | verified |
+| npm | tiny-pixel-beacon-helper | 1.0.0 | MAL-2026-21928 | https://osv.dev/vulnerability/MAL-2026-21928 | 2026-12-16 | verified |
+| npm | @landstrip/landstrip-win32-x64 | 0.24.7, 0.24.8 | GHSA-2423-44gf-6p4r | https://github.com/advisories/GHSA-2423-44gf-6p4r | 2026-12-16 | verified |
+| npm | @highflame/overwatch-linux-arm64 | 2.4.0, 2.4.1, 2.4.2 | GHSA-6rfh-vvgx-vgm9 | https://github.com/advisories/GHSA-6rfh-vvgx-vgm9 | 2026-12-16 | verified |
+| npm | keyframes-namespace-kit | * | GHSA-7hf4-j55r-44p2 | https://github.com/advisories/GHSA-7hf4-j55r-44p2 | 2026-12-16 | verified |
+| npm | @neope/keyframe-sync | * | GHSA-x9hc-pc7w-4h7v | https://github.com/advisories/GHSA-x9hc-pc7w-4h7v | 2026-12-16 | verified |
+| npm | gs-uitk-function-utils | 1.999.999, 2.999.999, 3.999.999, 4.999.999, 5.999.999, 6.999.999, 7.999.999, 8.999.999, 9.999.999, 10.999.999, 11.999.999, 12.999.999, 13.999.999, 14.999.999, 16.999.999, 17.999.999, 18.999.999, 19.999.999, 999.0.1, 999.0.2 | GHSA-5g7v-wmcp-7cx9 | https://github.com/advisories/GHSA-5g7v-wmcp-7cx9 | 2026-12-16 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
