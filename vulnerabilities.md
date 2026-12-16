@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-15T08:25:29Z -->
+<!-- vigil:updated=2026-12-16T04:59:50Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -1223,6 +1223,28 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | @yassinsan/fca | * | GHSA-p4wx-9hmq-59xp | https://github.com/advisories/GHSA-p4wx-9hmq-59xp | 2026-12-15 | verified |
 | npm | fca-mmtat | * | GHSA-j4qj-4mmp-j69q | https://github.com/advisories/GHSA-j4qj-4mmp-j69q | 2026-12-15 | verified |
 | npm | @danielparker04051997/glow-tele | * | GHSA-hxp5-g87g-gww9 | https://github.com/advisories/GHSA-hxp5-g87g-gww9 | 2026-12-15 | verified |
+| npm | dsh-volcengine-provider | 0.2.3, 0.2.5, 0.2.7, 0.2.8, 0.2.11 | MAL-2026-18374 | https://osv.dev/vulnerability/MAL-2026-18374 | 2026-12-16 | verified |
+| npm | @onecrew/lite-win32-x64 | 0.9.23 | MAL-2026-21913 | https://osv.dev/vulnerability/MAL-2026-21913 | 2026-12-16 | verified |
+| npm | @dead.internet.company/llm-redteam-fuzzer | * | MAL-2026-21914 | https://osv.dev/vulnerability/MAL-2026-21914 | 2026-12-16 | verified |
+| npm | @umage.ai/decks-viewer-win32-x64 | 6.11.0 | MAL-2026-21915 | https://osv.dev/vulnerability/MAL-2026-21915 | 2026-12-16 | verified |
+| npm | fca-eryxenx | 1.0.0, 1.0.1, 1.0.4, 3.0.0, 3.0.1, 3.0.2, 4.0.0, 4.0.3, 4.0.4, 6.0.0, 7.0.0, 8.0.0, 9.0.0, 9.0.3, 10.0.0, 11.0.0, 14.0.0, 16.0.0, 20.0.0, 21.0.0, 22.0.0, 23.0.0, 24.0.0, 25.0.0, 25.0.1, 26.0.0, 27.0.0, 28.0.0, 29.0.0, 30.0.0, 31.0.0, 32.0.0, 33.0.0, 34.0.0, 35.0.0, 36.0.0, 37.0.0, 38.0.0, 39.0.0, 39.1.0, 39.1.1, 39.1.2, 39.1.3, 39.1.4, 39.1.5, 39.1.6, 39.1.7, 39.1.8, 39.1.9, 39.2.0, 39.2.1, 39.2.2, 39.2.3, 39.2.4, 39.2.5, 39.2.6, 39.2.7, 39.2.8, 39.3.0, 39.4.0, 39.5.0, 39.6.0, 39.7.0, 39.8.0, 39.9.0 | MAL-2026-4559 | https://osv.dev/vulnerability/MAL-2026-4559 | 2026-12-16 | verified |
+| npm | softswiss | 9.9.9, 9.9.10 | MAL-2026-21918 | https://osv.dev/vulnerability/MAL-2026-21918 | 2026-12-16 | verified |
+| npm | betspace-core-ui | 9.9.9 | MAL-2026-21917 | https://osv.dev/vulnerability/MAL-2026-21917 | 2026-12-16 | verified |
+| npm | 7bitsoft | 9.9.9 | MAL-2026-21916 | https://osv.dev/vulnerability/MAL-2026-21916 | 2026-12-16 | verified |
+| npm | softswiss-core-ui | 9.9.9 | MAL-2026-21919 | https://osv.dev/vulnerability/MAL-2026-21919 | 2026-12-16 | verified |
+| npm | @senpi/runtime | 3.0.510, 3.0.516, 3.0.520, 3.0.521, 3.0.523, 3.0.525, 3.0.526, 3.0.527, 3.0.528, 3.0.530, 3.0.532, 3.0.536, 3.0.537, 3.0.538, 3.0.539, 3.0.540 | MAL-2026-21921 | https://osv.dev/vulnerability/MAL-2026-21921 | 2026-12-16 | verified |
+| npm | gs-uitk-string-utils | 1.999.999, 2.999.999, 3.999.999, 4.999.999, 5.999.999, 6.999.999, 7.999.999, 8.999.999, 9.999.999, 10.999.999, 11.999.999, 12.999.999, 13.999.999, 14.999.999, 15.999.999, 16.999.999, 17.999.999, 18.999.999, 19.999.999, 20.999.999, 999.0.1, 999.0.2 | MAL-2026-21924 | https://osv.dev/vulnerability/MAL-2026-21924 | 2026-12-16 | verified |
+| npm | gs-uitk-array-utils | 1.999.999, 2.999.999, 3.999.999, 5.999.999, 6.999.999, 7.999.999, 8.999.999, 9.999.999, 10.999.999, 11.999.999, 12.999.999, 13.999.999, 14.999.999, 15.999.999, 16.999.999, 17.999.999, 20.999.999, 999.0.1, 999.0.2 | MAL-2026-21922 | https://osv.dev/vulnerability/MAL-2026-21922 | 2026-12-16 | verified |
+| npm | alwaysrizz | 2.0.0 | MAL-2026-20818 | https://osv.dev/vulnerability/MAL-2026-20818 | 2026-12-16 | verified |
+| npm | tiny-metrics-helper | 1.0.0 | MAL-2026-21925 | https://osv.dev/vulnerability/MAL-2026-21925 | 2026-12-16 | verified |
+| npm | @rizzzdcc/alwaysrizz | 2.0.0 | MAL-2026-20817 | https://osv.dev/vulnerability/MAL-2026-20817 | 2026-12-16 | verified |
+| npm | @expofp/floorplan | 3.73.0, 3.73.1, 3.73.2, 3.74.0 | MAL-2026-21920 | https://osv.dev/vulnerability/MAL-2026-21920 | 2026-12-16 | verified |
+| npm | cantarelas | 1.2.1 | MAL-2026-20819 | https://osv.dev/vulnerability/MAL-2026-20819 | 2026-12-16 | verified |
+| npm | gs-uitk-function-utils | 999.0.1 | MAL-2026-21923 | https://osv.dev/vulnerability/MAL-2026-21923 | 2026-12-16 | verified |
+| npm | @hanzofc/baileys | 7.0.0, 7.0.1, 7.2.4 | MAL-2026-17354 | https://osv.dev/vulnerability/MAL-2026-17354 | 2026-12-16 | verified |
+| npm | combined-baileys | 1.0.0, 1.0.1, 1.1.4 | MAL-2026-20814 | https://osv.dev/vulnerability/MAL-2026-20814 | 2026-12-16 | verified |
+| npm | @betterleaks/cli-darwin-arm64 | 2.0.0-rc.21 | GHSA-4pvw-42h6-6f74 | https://github.com/advisories/GHSA-4pvw-42h6-6f74 | 2026-12-16 | verified |
+| npm | @dead.internet.company/hal-assistant | * | GHSA-3qrx-gggc-6rv4 | https://github.com/advisories/GHSA-3qrx-gggc-6rv4 | 2026-12-16 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
