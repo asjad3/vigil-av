@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-16T20:13:10Z -->
+<!-- vigil:updated=2026-12-17T09:27:47Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -1253,6 +1253,57 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | keyframes-namespace-kit | * | GHSA-7hf4-j55r-44p2 | https://github.com/advisories/GHSA-7hf4-j55r-44p2 | 2026-12-16 | verified |
 | npm | @neope/keyframe-sync | * | GHSA-x9hc-pc7w-4h7v | https://github.com/advisories/GHSA-x9hc-pc7w-4h7v | 2026-12-16 | verified |
 | npm | gs-uitk-function-utils | 1.999.999, 2.999.999, 3.999.999, 4.999.999, 5.999.999, 6.999.999, 7.999.999, 8.999.999, 9.999.999, 10.999.999, 11.999.999, 12.999.999, 13.999.999, 14.999.999, 16.999.999, 17.999.999, 18.999.999, 19.999.999, 999.0.1, 999.0.2 | GHSA-5g7v-wmcp-7cx9 | https://github.com/advisories/GHSA-5g7v-wmcp-7cx9 | 2026-12-16 | verified |
+| npm | velvet-iris-web | 1.0.0, 1.0.1 | MAL-2026-21940 | https://osv.dev/vulnerability/MAL-2026-21940 | 2026-12-17 | verified |
+| npm | cedar-lumen-web | 1.0.0, 1.0.1 | MAL-2026-21936 | https://osv.dev/vulnerability/MAL-2026-21936 | 2026-12-17 | verified |
+| npm | zephyr-kit-hs62 | 2.19.8, 2.19.9, 2.19.10, 2.19.11, 2.19.12, 2.19.13, 2.19.14, 2.19.15, 2.19.16, 2.19.19, 2.19.20 | MAL-2026-21942 | https://osv.dev/vulnerability/MAL-2026-21942 | 2026-12-17 | verified |
+| npm | amber-drift-web | 1.0.0 | MAL-2026-21935 | https://osv.dev/vulnerability/MAL-2026-21935 | 2026-12-17 | verified |
+| npm | cobalt-loop-ueuse2 | 1.12.5, 1.12.6, 1.12.7, 1.12.8, 1.12.9, 1.12.10, 1.12.11, 1.12.12, 1.12.13 | MAL-2026-21937 | https://osv.dev/vulnerability/MAL-2026-21937 | 2026-12-17 | verified |
+| npm | kindle-path-e9b8 | 5.17.29, 5.17.30, 5.17.31, 5.17.32, 5.17.33, 5.17.34, 5.17.35, 5.17.36, 5.17.37, 5.17.40, 5.17.41 | MAL-2026-21939 | https://osv.dev/vulnerability/MAL-2026-21939 | 2026-12-17 | verified |
+| npm | willow-fern-web | 1.0.0, 1.0.1 | MAL-2026-21941 | https://osv.dev/vulnerability/MAL-2026-21941 | 2026-12-17 | verified |
+| npm | harbor-mist-web | 1.0.0, 1.0.1, 1.0.2, 1.0.3, 1.0.4 | MAL-2026-21938 | https://osv.dev/vulnerability/MAL-2026-21938 | 2026-12-17 | verified |
+| npm | @reachdog/mcp | 0.1.1 | MAL-2026-21947 | https://osv.dev/vulnerability/MAL-2026-21947 | 2026-12-17 | verified |
+| npm | codegoblin-darwin-arm64 | 0.4.1, 0.4.2 | MAL-2026-21948 | https://osv.dev/vulnerability/MAL-2026-21948 | 2026-12-17 | verified |
+| npm | moontasks-lite | 0.1.6 | MAL-2026-21950 | https://osv.dev/vulnerability/MAL-2026-21950 | 2026-12-17 | verified |
+| npm | dynamoveto | 1.0.0, 1.0.1 | MAL-2026-21957 | https://osv.dev/vulnerability/MAL-2026-21957 | 2026-12-17 | verified |
+| npm | @dead.internet/hal-ai | 1.0.0 | MAL-2026-21958 | https://osv.dev/vulnerability/MAL-2026-21958 | 2026-12-17 | verified |
+| npm | eslint-plugin-intelligent-network | 1.0.0 | MAL-2026-21931 | https://osv.dev/vulnerability/MAL-2026-21931 | 2026-12-17 | verified |
+| npm | bootstrapper-takata | 2.55.55 | MAL-2026-21930 | https://osv.dev/vulnerability/MAL-2026-21930 | 2026-12-17 | verified |
+| npm | cedarwyn-stone | 1.0.0 | MAL-2026-21969 | https://osv.dev/vulnerability/MAL-2026-21969 | 2026-12-17 | verified |
+| npm | lumeravi | 1.0.0 | MAL-2026-21980 | https://osv.dev/vulnerability/MAL-2026-21980 | 2026-12-17 | verified |
+| npm | marshvale-lichen | 1.0.0 | MAL-2026-21982 | https://osv.dev/vulnerability/MAL-2026-21982 | 2026-12-17 | verified |
+| npm | alderfen-opal | 1.0.0, 1.0.1 | MAL-2026-21960 | https://osv.dev/vulnerability/MAL-2026-21960 | 2026-12-17 | verified |
+| npm | birchmere-dune | 1.0.0 | MAL-2026-21965 | https://osv.dev/vulnerability/MAL-2026-21965 | 2026-12-17 | verified |
+| npm | avelmori | 1.0.0 | MAL-2026-21963 | https://osv.dev/vulnerability/MAL-2026-21963 | 2026-12-17 | verified |
+| npm | ivydale-citrine | 1.0.0 | MAL-2026-21978 | https://osv.dev/vulnerability/MAL-2026-21978 | 2026-12-17 | verified |
+| npm | ashvale-garnet | 1.0.0 | MAL-2026-21962 | https://osv.dev/vulnerability/MAL-2026-21962 | 2026-12-17 | verified |
+| npm | alderquay-mist | 1.0.0 | MAL-2026-21961 | https://osv.dev/vulnerability/MAL-2026-21961 | 2026-12-17 | verified |
+| npm | birchmere-agate | 1.0.0 | MAL-2026-21964 | https://osv.dev/vulnerability/MAL-2026-21964 | 2026-12-17 | verified |
+| npm | brackenford-opal | 1.0.0 | MAL-2026-21966 | https://osv.dev/vulnerability/MAL-2026-21966 | 2026-12-17 | verified |
+| npm | heathford-zircon | 1.0.0 | MAL-2026-21977 | https://osv.dev/vulnerability/MAL-2026-21977 | 2026-12-17 | verified |
+| npm | fernwick-opal | 1.0.0 | MAL-2026-21973 | https://osv.dev/vulnerability/MAL-2026-21973 | 2026-12-17 | verified |
+| npm | foxmere-alabaster | 1.0.0 | MAL-2026-21974 | https://osv.dev/vulnerability/MAL-2026-21974 | 2026-12-17 | verified |
+| npm | elmstead-beryl | 1.0.0 | MAL-2026-21971 | https://osv.dev/vulnerability/MAL-2026-21971 | 2026-12-17 | verified |
+| npm | copperwick-jade | 1.0.0 | MAL-2026-21970 | https://osv.dev/vulnerability/MAL-2026-21970 | 2026-12-17 | verified |
+| npm | fernmere-quartz | 1.0.0 | MAL-2026-21972 | https://osv.dev/vulnerability/MAL-2026-21972 | 2026-12-17 | verified |
+| npm | briarford-calcite | 1.0.0 | MAL-2026-21967 | https://osv.dev/vulnerability/MAL-2026-21967 | 2026-12-17 | verified |
+| npm | hazelreach-slate | 1.0.0 | MAL-2026-21976 | https://osv.dev/vulnerability/MAL-2026-21976 | 2026-12-17 | verified |
+| npm | cedarbrook-jasper | 1.0.0 | MAL-2026-21968 | https://osv.dev/vulnerability/MAL-2026-21968 | 2026-12-17 | verified |
+| npm | meravilo | 1.0.0 | MAL-2026-21984 | https://osv.dev/vulnerability/MAL-2026-21984 | 2026-12-17 | verified |
+| npm | hawthornbank-beryl | 1.0.0 | MAL-2026-21975 | https://osv.dev/vulnerability/MAL-2026-21975 | 2026-12-17 | verified |
+| npm | stonebrook-amber | 1.0.0 | MAL-2026-21992 | https://osv.dev/vulnerability/MAL-2026-21992 | 2026-12-17 | verified |
+| npm | norvella-cove | 1.0.0 | MAL-2026-21987 | https://osv.dev/vulnerability/MAL-2026-21987 | 2026-12-17 | verified |
+| npm | taviren | 1.0.0 | MAL-2026-21993 | https://osv.dev/vulnerability/MAL-2026-21993 | 2026-12-17 | verified |
+| npm | meadowquay-flint | 1.0.0 | MAL-2026-21983 | https://osv.dev/vulnerability/MAL-2026-21983 | 2026-12-17 | verified |
+| npm | larchwick-jasper | 1.0.0 | MAL-2026-21979 | https://osv.dev/vulnerability/MAL-2026-21979 | 2026-12-17 | verified |
+| npm | mapleford-onyx | 1.0.0 | MAL-2026-21981 | https://osv.dev/vulnerability/MAL-2026-21981 | 2026-12-17 | verified |
+| npm | neravelo | 1.0.0 | MAL-2026-21985 | https://osv.dev/vulnerability/MAL-2026-21985 | 2026-12-17 | verified |
+| npm | noraveli | 1.0.0 | MAL-2026-21986 | https://osv.dev/vulnerability/MAL-2026-21986 | 2026-12-17 | verified |
+| npm | rowanvale-mica | 1.0.0 | MAL-2026-21988 | https://osv.dev/vulnerability/MAL-2026-21988 | 2026-12-17 | verified |
+| npm | selvoro | 1.0.0 | MAL-2026-21989 | https://osv.dev/vulnerability/MAL-2026-21989 | 2026-12-17 | verified |
+| npm | solaveni | 1.0.0 | MAL-2026-21990 | https://osv.dev/vulnerability/MAL-2026-21990 | 2026-12-17 | verified |
+| npm | sorrelbank-quartz | 1.0.0 | MAL-2026-21991 | https://osv.dev/vulnerability/MAL-2026-21991 | 2026-12-17 | verified |
+| npm | willowmere-flint | 1.0.0 | MAL-2026-21995 | https://osv.dev/vulnerability/MAL-2026-21995 | 2026-12-17 | verified |
+| npm | velnori | 1.0.0 | MAL-2026-21994 | https://osv.dev/vulnerability/MAL-2026-21994 | 2026-12-17 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
