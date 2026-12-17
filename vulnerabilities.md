@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-17T17:09:38Z -->
+<!-- vigil:updated=2026-12-17T22:43:02Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -1318,6 +1318,10 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | boevtracker-backend | * | GHSA-rwvx-m6pq-9hhq | https://github.com/advisories/GHSA-rwvx-m6pq-9hhq | 2026-12-17 | verified |
 | npm | store-topstraching-by | * | GHSA-83pf-r3jc-hp3m | https://github.com/advisories/GHSA-83pf-r3jc-hp3m | 2026-12-17 | verified |
 | npm | wyverent | * | GHSA-76xx-88x9-9qp8 | https://github.com/advisories/GHSA-76xx-88x9-9qp8 | 2026-12-17 | verified |
+| npm | @tsjunk/chalk | * | MAL-2026-22002 | https://osv.dev/vulnerability/MAL-2026-22002 | 2026-12-17 | verified |
+| npm | @slackgram/logger | * | MAL-2026-22001 | https://osv.dev/vulnerability/MAL-2026-22001 | 2026-12-17 | verified |
+| npm | @bnjs/bs58 | * | MAL-2026-22000 | https://osv.dev/vulnerability/MAL-2026-22000 | 2026-12-17 | verified |
+| npm | @winstonts/winston2 | * | MAL-2026-22003 | https://osv.dev/vulnerability/MAL-2026-22003 | 2026-12-17 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
