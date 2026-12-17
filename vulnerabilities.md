@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-17T09:27:47Z -->
+<!-- vigil:updated=2026-12-17T17:09:38Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -1304,6 +1304,20 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | sorrelbank-quartz | 1.0.0 | MAL-2026-21991 | https://osv.dev/vulnerability/MAL-2026-21991 | 2026-12-17 | verified |
 | npm | willowmere-flint | 1.0.0 | MAL-2026-21995 | https://osv.dev/vulnerability/MAL-2026-21995 | 2026-12-17 | verified |
 | npm | velnori | 1.0.0 | MAL-2026-21994 | https://osv.dev/vulnerability/MAL-2026-21994 | 2026-12-17 | verified |
+| npm | @shinzepelly/libsignal-node | 2.2.4 | MAL-2026-4443 | https://osv.dev/vulnerability/MAL-2026-4443 | 2026-12-17 | verified |
+| npm | @dknzo/soonex-ai | 1.0.0, 1.0.1 | MAL-2026-4383 | https://osv.dev/vulnerability/MAL-2026-4383 | 2026-12-17 | verified |
+| npm | @budetzzgantenk/baileys | 2.0.17, 2.0.18 | MAL-2026-4374 | https://osv.dev/vulnerability/MAL-2026-4374 | 2026-12-17 | verified |
+| npm | hiura-baileys | 1.0.0, 1.0.1, 1.0.3, 1.1.0, 1.1.1, 1.1.1-merged, 1.1.2, 1.2.0, 1.2.1, 1.2.2, 1.2.3, 1.2.4, 1.2.5, 1.2.6, 1.2.7, 1.4.0 | MAL-2026-4578 | https://osv.dev/vulnerability/MAL-2026-4578 | 2026-12-17 | verified |
+| npm | alya-baileys | 1.8.32, 1.8.33, 1.8.34, 1.8.35, 1.8.36, 1.8.37, 1.8.38, 1.8.39, 1.8.40, 1.8.41, 1.8.42, 1.8.43, 1.8.44, 1.8.45, 1.8.46, 1.8.47, 1.8.48, 1.8.49, 1.8.50, 1.8.51, 1.8.52, 1.8.53, 1.9.1, 1.9.2, 1.9.3, 1.9.4, 1.9.5, 1.9.6, 1.9.7, 1.9.8, 1.9.9, 1.9.10, 1.9.11, 1.9.12, 1.9.13, 1.9.14, 1.9.29, 1.9.30, 1.9.31, 1.9.32, 1.9.33, 1.9.34, 1.9.35, 1.9.36, 1.9.37, 1.9.38, 1.9.39, 1.9.42, 1.9.45, 1.9.46 | MAL-2026-4478 | https://osv.dev/vulnerability/MAL-2026-4478 | 2026-12-17 | verified |
+| npm | @zentrix23/baileys | 1.0.0 | MAL-2026-4470 | https://osv.dev/vulnerability/MAL-2026-4470 | 2026-12-17 | verified |
+| npm | @manbaout-08/dsh-virtual-desktop | 0.5.35, 0.5.36 | MAL-2026-21996 | https://osv.dev/vulnerability/MAL-2026-21996 | 2026-12-17 | verified |
+| npm | @logforge/pino-pretty-logger | * | GHSA-wfmp-hq6m-rvfr | https://github.com/advisories/GHSA-wfmp-hq6m-rvfr | 2026-12-17 | verified |
+| npm | @etherprojects/logger | * | GHSA-9x75-j8rc-73pg | https://github.com/advisories/GHSA-9x75-j8rc-73pg | 2026-12-17 | verified |
+| npm | @asuly/check-logger | * | GHSA-3wfc-4h6j-3r2f | https://github.com/advisories/GHSA-3wfc-4h6j-3r2f | 2026-12-17 | verified |
+| npm | boevtracker-frontend | * | GHSA-3p27-qm8r-qh64 | https://github.com/advisories/GHSA-3p27-qm8r-qh64 | 2026-12-17 | verified |
+| npm | boevtracker-backend | * | GHSA-rwvx-m6pq-9hhq | https://github.com/advisories/GHSA-rwvx-m6pq-9hhq | 2026-12-17 | verified |
+| npm | store-topstraching-by | * | GHSA-83pf-r3jc-hp3m | https://github.com/advisories/GHSA-83pf-r3jc-hp3m | 2026-12-17 | verified |
+| npm | wyverent | * | GHSA-76xx-88x9-9qp8 | https://github.com/advisories/GHSA-76xx-88x9-9qp8 | 2026-12-17 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
