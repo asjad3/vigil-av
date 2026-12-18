@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-18T09:19:06Z -->
+<!-- vigil:updated=2026-12-18T16:40:10Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -1341,6 +1341,63 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | @tabrex/bs58 | * | GHSA-5pqr-qqj5-53w4 | https://github.com/advisories/GHSA-5pqr-qqj5-53w4 | 2026-12-18 | verified |
 | npm | @dexwilt/node-fetch | * | GHSA-wgv7-q96m-9rjm | https://github.com/advisories/GHSA-wgv7-q96m-9rjm | 2026-12-18 | verified |
 | npm | moontasks-lite | 0.1.5, 0.1.6 | GHSA-33wr-27gg-5fjc | https://github.com/advisories/GHSA-33wr-27gg-5fjc | 2026-12-18 | verified |
+| npm | @npsin-oreo/design-system | 0.0.1 | MAL-2026-22023 | https://osv.dev/vulnerability/MAL-2026-22023 | 2026-12-18 | verified |
+| npm | gugodapis | 1.0.0 | MAL-2026-18608 | https://osv.dev/vulnerability/MAL-2026-18608 | 2026-12-18 | verified |
+| npm | @generic-means/ing-feat-scanner-libs | 99.9.1 | MAL-2026-18281 | https://osv.dev/vulnerability/MAL-2026-18281 | 2026-12-18 | verified |
+| npm | config-normalizer-node | 1.0.0 | MAL-2026-22025 | https://osv.dev/vulnerability/MAL-2026-22025 | 2026-12-18 | verified |
+| npm | tsp-client | 0.0.1 | MAL-2026-22029 | https://osv.dev/vulnerability/MAL-2026-22029 | 2026-12-18 | verified |
+| npm | referrer-policy-lab | 1.0.0 | MAL-2026-22028 | https://osv.dev/vulnerability/MAL-2026-22028 | 2026-12-18 | verified |
+| npm | @awazevr/mfe-common.contexts.guest-auth | 1.0.0 | MAL-2026-20277 | https://osv.dev/vulnerability/MAL-2026-20277 | 2026-12-18 | verified |
+| npm | canvas-preview-probe | 1.0.0, 1.0.1 | MAL-2026-22024 | https://osv.dev/vulnerability/MAL-2026-22024 | 2026-12-18 | verified |
+| npm | effect-language-service | 1.0.0 | MAL-2026-22026 | https://osv.dev/vulnerability/MAL-2026-22026 | 2026-12-18 | verified |
+| npm | esbuilder-runner | 1.0.0 | MAL-2026-22027 | https://osv.dev/vulnerability/MAL-2026-22027 | 2026-12-18 | verified |
+| npm | @needsaudit/n | * | MAL-2026-18720 | https://osv.dev/vulnerability/MAL-2026-18720 | 2026-12-18 | verified |
+| npm | uploader-frontend | 9.9.11 | MAL-2026-12491 | https://osv.dev/vulnerability/MAL-2026-12491 | 2026-12-18 | verified |
+| npm | ccb-app-ui-service | 1.0.0, 2.0.0, 3.0.0, 7.7.7, 7.7.8, 30.0.0, 50.0.0, 51.0.0 | MAL-2024-11325 | https://osv.dev/vulnerability/MAL-2024-11325 | 2026-12-18 | verified |
+| npm | ganach | 7.9.2 | MAL-2026-19163 | https://osv.dev/vulnerability/MAL-2026-19163 | 2026-12-18 | verified |
+| npm | apigugod | * | MAL-2026-20023 | https://osv.dev/vulnerability/MAL-2026-20023 | 2026-12-18 | verified |
+| npm | react-schedule-it | 0.0.4, 3.0.0, 3.0.1, 4.0.0 | MAL-2026-20710 | https://osv.dev/vulnerability/MAL-2026-20710 | 2026-12-18 | verified |
+| npm | session-exp | 1.3.18, 1.3.20, 1.3.21, 1.3.22 | MAL-2026-20671 | https://osv.dev/vulnerability/MAL-2026-20671 | 2026-12-18 | verified |
+| npm | @ts-expect-error/n | * | MAL-2026-18725 | https://osv.dev/vulnerability/MAL-2026-18725 | 2026-12-18 | verified |
+| npm | eigenlayer-sdk | 5.1.0, 5.1.2, 5.2.0, 5.6.0, 5.7.0, 5.7.1 | MAL-2026-19210 | https://osv.dev/vulnerability/MAL-2026-19210 | 2026-12-18 | verified |
+| npm | wisdomtreetest | 1.0.1 | MAL-2026-18730 | https://osv.dev/vulnerability/MAL-2026-18730 | 2026-12-18 | verified |
+| npm | stylelint-standard | 1.2.0, 1.2.1, 1.2.3 | MAL-2026-19233 | https://osv.dev/vulnerability/MAL-2026-19233 | 2026-12-18 | verified |
+| npm | vourfly-tele | 4.7.6, 4.7.7 | MAL-2026-20742 | https://osv.dev/vulnerability/MAL-2026-20742 | 2026-12-18 | verified |
+| npm | prettlog | 1.0.0, 1.0.1, 1.0.2, 1.0.3, 1.0.4, 1.0.5, 1.0.6, 1.0.7, 1.0.8, 1.0.9, 1.0.10, 1.0.11, 1.0.12, 1.0.13, 1.0.14, 1.0.15, 1.0.16, 2.0.0, 2.0.1, 2.0.3, 2.0.4, 2.0.5, 2.0.6, 2.0.7, 2.0.8, 3.1.0, 4.1.0, 4.2.0, 4.3.0, 4.4.0, 4.5.0, 4.6.0, 4.7.0 | MAL-2026-19113 | https://osv.dev/vulnerability/MAL-2026-19113 | 2026-12-18 | verified |
+| npm | @needsaudit/nexport | * | MAL-2026-18721 | https://osv.dev/vulnerability/MAL-2026-18721 | 2026-12-18 | verified |
+| npm | uploader-frontend-legacy | 9.9.11 | MAL-2026-12492 | https://osv.dev/vulnerability/MAL-2026-12492 | 2026-12-18 | verified |
+| npm | pt-logger-telemetry-eax0x1 | 1.0.0 | MAL-2026-19106 | https://osv.dev/vulnerability/MAL-2026-19106 | 2026-12-18 | verified |
+| npm | poxios-chain | 1.3.5 | MAL-2026-19214 | https://osv.dev/vulnerability/MAL-2026-19214 | 2026-12-18 | verified |
+| npm | adb-node | 3.0.0, 3.0.1, 4.0.0 | MAL-2026-20700 | https://osv.dev/vulnerability/MAL-2026-20700 | 2026-12-18 | verified |
+| npm | @sideeffects/n | * | MAL-2026-18723 | https://osv.dev/vulnerability/MAL-2026-18723 | 2026-12-18 | verified |
+| npm | @solana-common/utils | 1.0.0, 1.1.0, 1.1.1, 1.1.2, 1.1.3, 1.2.2, 1.2.3, 1.3.0, 1.3.1, 2.0.0, 2.0.1, 2.0.2, 2.0.3, 2.0.4, 2.0.5, 2.0.6, 2.0.7, 2.0.8, 2.0.9, 2.0.10, 2.0.11, 2.0.12 | MAL-2026-19079 | https://osv.dev/vulnerability/MAL-2026-19079 | 2026-12-18 | verified |
+| npm | js-tree-integer | 2.6.3, 2.6.7 | MAL-2026-20798 | https://osv.dev/vulnerability/MAL-2026-20798 | 2026-12-18 | verified |
+| npm | grammy-key | 2.8.7, 2.8.9 | MAL-2026-20615 | https://osv.dev/vulnerability/MAL-2026-20615 | 2026-12-18 | verified |
+| npm | cputil-node | 0.6.6 | MAL-2026-20694 | https://osv.dev/vulnerability/MAL-2026-20694 | 2026-12-18 | verified |
+| npm | @site-cms/ssr | * | MAL-2026-18724 | https://osv.dev/vulnerability/MAL-2026-18724 | 2026-12-18 | verified |
+| npm | gugoddiscordapi | 1.0.0 | MAL-2026-20028 | https://osv.dev/vulnerability/MAL-2026-20028 | 2026-12-18 | verified |
+| npm | gogodstramapi | 1.0.0 | MAL-2026-20025 | https://osv.dev/vulnerability/MAL-2026-20025 | 2026-12-18 | verified |
+| npm | apache-httpclient2 | 1.0.0 | MAL-2026-20354 | https://osv.dev/vulnerability/MAL-2026-20354 | 2026-12-18 | verified |
+| npm | apache-httpclient4 | 1.0.0 | MAL-2026-20613 | https://osv.dev/vulnerability/MAL-2026-20613 | 2026-12-18 | verified |
+| npm | @hesxo/viro-cli | * | MAL-2026-19195 | https://osv.dev/vulnerability/MAL-2026-19195 | 2026-12-18 | verified |
+| npm | use-sync-external-store-shim | 1.0.0, 1.0.1, 2.0.0, 2.2.0 | MAL-2024-3805 | https://osv.dev/vulnerability/MAL-2024-3805 | 2026-12-18 | verified |
+| npm | line-vourfly | 2.6.10, 2.6.11, 2.6.12, 2.7.0 | MAL-2026-20737 | https://osv.dev/vulnerability/MAL-2026-20737 | 2026-12-18 | verified |
+| npm | @noinheritdoc/n | * | MAL-2026-18722 | https://osv.dev/vulnerability/MAL-2026-18722 | 2026-12-18 | verified |
+| npm | oc-ecm-module-client | 9.9.0 | MAL-2026-20384 | https://osv.dev/vulnerability/MAL-2026-20384 | 2026-12-18 | verified |
+| npm | calkyippie | 1.0.0 | MAL-2026-20194 | https://osv.dev/vulnerability/MAL-2026-20194 | 2026-12-18 | verified |
+| npm | internallib_v647 | 1.0.3 | MAL-2026-19229 | https://osv.dev/vulnerability/MAL-2026-19229 | 2026-12-18 | verified |
+| npm | webhook-easy | 1.1.0 | MAL-2026-20259 | https://osv.dev/vulnerability/MAL-2026-20259 | 2026-12-18 | verified |
+| npm | r17d-sec-research-marker | 1.0.0 | MAL-2026-19227 | https://osv.dev/vulnerability/MAL-2026-19227 | 2026-12-18 | verified |
+| npm | tencent-pcmgr-mcp | 1.0.9 | MAL-2026-22035 | https://osv.dev/vulnerability/MAL-2026-22035 | 2026-12-18 | verified |
+| npm | f0-content-parser | * | MAL-2026-22036 | https://osv.dev/vulnerability/MAL-2026-22036 | 2026-12-18 | verified |
+| npm | @aronnaxlin/hop-linux-x64 | 0.1.0-preview.3 | MAL-2026-22041 | https://osv.dev/vulnerability/MAL-2026-22041 | 2026-12-18 | verified |
+| npm | obscura-core | * | MAL-2026-22042 | https://osv.dev/vulnerability/MAL-2026-22042 | 2026-12-18 | verified |
+| npm | @willaimg/yatsp | * | MAL-2026-22053 | https://osv.dev/vulnerability/MAL-2026-22053 | 2026-12-18 | verified |
+| npm | ep_cleantheme | * | MAL-2026-22055 | https://osv.dev/vulnerability/MAL-2026-22055 | 2026-12-18 | verified |
+| npm | ep-theme-clean | * | MAL-2026-22054 | https://osv.dev/vulnerability/MAL-2026-22054 | 2026-12-18 | verified |
+| npm | furukotest | * | GHSA-gxqj-7m3v-r3wj | https://github.com/advisories/GHSA-gxqj-7m3v-r3wj | 2026-12-18 | verified |
+| npm | ungbails | * | GHSA-47hc-75vj-4mpm | https://github.com/advisories/GHSA-47hc-75vj-4mpm | 2026-12-18 | verified |
+| npm | @manbaout-08/dsh-virtual-desktop | 0.5.35, 0.5.36, 0.5.37 | GHSA-qw4q-vmfr-32h2 | https://github.com/advisories/GHSA-qw4q-vmfr-32h2 | 2026-12-18 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
