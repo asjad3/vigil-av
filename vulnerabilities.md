@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-18T16:40:10Z -->
+<!-- vigil:updated=2026-12-18T22:41:07Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -1398,6 +1398,7 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | furukotest | * | GHSA-gxqj-7m3v-r3wj | https://github.com/advisories/GHSA-gxqj-7m3v-r3wj | 2026-12-18 | verified |
 | npm | ungbails | * | GHSA-47hc-75vj-4mpm | https://github.com/advisories/GHSA-47hc-75vj-4mpm | 2026-12-18 | verified |
 | npm | @manbaout-08/dsh-virtual-desktop | 0.5.35, 0.5.36, 0.5.37 | GHSA-qw4q-vmfr-32h2 | https://github.com/advisories/GHSA-qw4q-vmfr-32h2 | 2026-12-18 | verified |
+| npm | udclient | 7.0.5, 7.0.6 | MAL-2026-22056 | https://osv.dev/vulnerability/MAL-2026-22056 | 2026-12-18 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
