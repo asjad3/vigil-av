@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-17T22:43:02Z -->
+<!-- vigil:updated=2026-12-18T09:19:06Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -1322,6 +1322,25 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | @slackgram/logger | * | MAL-2026-22001 | https://osv.dev/vulnerability/MAL-2026-22001 | 2026-12-17 | verified |
 | npm | @bnjs/bs58 | * | MAL-2026-22000 | https://osv.dev/vulnerability/MAL-2026-22000 | 2026-12-17 | verified |
 | npm | @winstonts/winston2 | * | MAL-2026-22003 | https://osv.dev/vulnerability/MAL-2026-22003 | 2026-12-17 | verified |
+| npm | @tabrex/bs58 | 6.0.3 | MAL-2026-10523 | https://osv.dev/vulnerability/MAL-2026-10523 | 2026-12-18 | verified |
+| npm | @tabrex/helius-sdk | * | MAL-2026-22008 | https://osv.dev/vulnerability/MAL-2026-22008 | 2026-12-18 | verified |
+| npm | @dexwilt/mf-node | * | MAL-2026-22007 | https://osv.dev/vulnerability/MAL-2026-22007 | 2026-12-18 | verified |
+| npm | @dexwilt/node-fetch | 2.7.3 | MAL-2026-11203 | https://osv.dev/vulnerability/MAL-2026-11203 | 2026-12-18 | verified |
+| npm | ungbails | 0.0.1 | MAL-2026-22009 | https://osv.dev/vulnerability/MAL-2026-22009 | 2026-12-18 | verified |
+| npm | @itsliam/cielle | 1.0.1 | MAL-2026-22012 | https://osv.dev/vulnerability/MAL-2026-22012 | 2026-12-18 | verified |
+| npm | tailwind-animated-css-plugin | * | MAL-2026-22015 | https://osv.dev/vulnerability/MAL-2026-22015 | 2026-12-18 | verified |
+| npm | postcss-animated-css-plugin | * | MAL-2026-22014 | https://osv.dev/vulnerability/MAL-2026-22014 | 2026-12-18 | verified |
+| npm | flexi-r9x | * | MAL-2026-22016 | https://osv.dev/vulnerability/MAL-2026-22016 | 2026-12-18 | verified |
+| npm | @aronnaxlin/hop-darwin-arm64 | 0.1.0-preview.3 | MAL-2026-22017 | https://osv.dev/vulnerability/MAL-2026-22017 | 2026-12-18 | verified |
+| npm | @aronnaxlin/hop-darwin-x64 | 0.1.0-preview.3 | MAL-2026-22018 | https://osv.dev/vulnerability/MAL-2026-22018 | 2026-12-18 | verified |
+| npm | @ferzx/xbails | 0.0.1 | MAL-2026-22020 | https://osv.dev/vulnerability/MAL-2026-22020 | 2026-12-18 | verified |
+| npm | @feliciaa/baileys | 1.0.6 | MAL-2026-22019 | https://osv.dev/vulnerability/MAL-2026-22019 | 2026-12-18 | verified |
+| npm | leonardo-baileys | 2.1.0, 2.1.1, 2.2.0, 2.3.0, 2.6.0 | MAL-2026-22021 | https://osv.dev/vulnerability/MAL-2026-22021 | 2026-12-18 | verified |
+| npm | @jetavie404/baileys | 2.0.12 | MAL-2026-22013 | https://osv.dev/vulnerability/MAL-2026-22013 | 2026-12-18 | verified |
+| npm | create-shopnex-app | 3.56.5 | MAL-2026-22022 | https://osv.dev/vulnerability/MAL-2026-22022 | 2026-12-18 | verified |
+| npm | @tabrex/bs58 | * | GHSA-5pqr-qqj5-53w4 | https://github.com/advisories/GHSA-5pqr-qqj5-53w4 | 2026-12-18 | verified |
+| npm | @dexwilt/node-fetch | * | GHSA-wgv7-q96m-9rjm | https://github.com/advisories/GHSA-wgv7-q96m-9rjm | 2026-12-18 | verified |
+| npm | moontasks-lite | 0.1.5, 0.1.6 | GHSA-33wr-27gg-5fjc | https://github.com/advisories/GHSA-33wr-27gg-5fjc | 2026-12-18 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
