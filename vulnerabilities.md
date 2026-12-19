@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-19T15:45:21Z -->
+<!-- vigil:updated=2026-12-19T21:57:29Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -1406,6 +1406,10 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | @keirabail/why | 1.0.1 | MAL-2026-22075 | https://osv.dev/vulnerability/MAL-2026-22075 | 2026-12-19 | verified |
 | npm | supunfernando-vip-baileys | 0.0.8, 0.0.9, 0.0.10 | MAL-2026-22076 | https://osv.dev/vulnerability/MAL-2026-22076 | 2026-12-19 | verified |
 | npm | tencent-pcmgr-mcp | 1.0.6, 1.0.9, 1.0.11 | GHSA-7x2r-9frc-mwc6 | https://github.com/advisories/GHSA-7x2r-9frc-mwc6 | 2026-12-19 | verified |
+| npm | @clanxdev2027/baileys | 2.0.5, 2.0.6 | MAL-2026-22103 | https://osv.dev/vulnerability/MAL-2026-22103 | 2026-12-19 | verified |
+| npm | @kazehayadev1/raidenx-baileys | 1.0.0, 1.1.0 | MAL-2026-20947 | https://osv.dev/vulnerability/MAL-2026-20947 | 2026-12-19 | verified |
+| npm | terafactory | 0.1.0-alpha.5, 0.1.0-alpha.6, 0.1.0-alpha.7 | MAL-2026-22104 | https://osv.dev/vulnerability/MAL-2026-22104 | 2026-12-19 | verified |
+| npm | supunfernando-vip-baileys | 0.0.8, 0.0.9, 0.0.10, 0.0.11, 0.0.12 | GHSA-c455-86ph-j4gx | https://github.com/advisories/GHSA-c455-86ph-j4gx | 2026-12-19 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
