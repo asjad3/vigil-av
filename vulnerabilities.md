@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-18T22:41:07Z -->
+<!-- vigil:updated=2026-12-19T08:59:32Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -1399,6 +1399,12 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | ungbails | * | GHSA-47hc-75vj-4mpm | https://github.com/advisories/GHSA-47hc-75vj-4mpm | 2026-12-18 | verified |
 | npm | @manbaout-08/dsh-virtual-desktop | 0.5.35, 0.5.36, 0.5.37 | GHSA-qw4q-vmfr-32h2 | https://github.com/advisories/GHSA-qw4q-vmfr-32h2 | 2026-12-18 | verified |
 | npm | udclient | 7.0.5, 7.0.6 | MAL-2026-22056 | https://osv.dev/vulnerability/MAL-2026-22056 | 2026-12-18 | verified |
+| npm | raster-decode | * | MAL-2026-22071 | https://osv.dev/vulnerability/MAL-2026-22071 | 2026-12-19 | verified |
+| npm | raster-svg | * | MAL-2026-22073 | https://osv.dev/vulnerability/MAL-2026-22073 | 2026-12-19 | verified |
+| npm | raster-run | * | MAL-2026-22072 | https://osv.dev/vulnerability/MAL-2026-22072 | 2026-12-19 | verified |
+| npm | @jetavie404/why | 0.0.2 | MAL-2026-22074 | https://osv.dev/vulnerability/MAL-2026-22074 | 2026-12-19 | verified |
+| npm | @keirabail/why | 1.0.1 | MAL-2026-22075 | https://osv.dev/vulnerability/MAL-2026-22075 | 2026-12-19 | verified |
+| npm | supunfernando-vip-baileys | 0.0.8, 0.0.9, 0.0.10 | MAL-2026-22076 | https://osv.dev/vulnerability/MAL-2026-22076 | 2026-12-19 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
