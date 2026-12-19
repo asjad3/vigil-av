@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-19T08:59:32Z -->
+<!-- vigil:updated=2026-12-19T15:45:21Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -1405,6 +1405,7 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | @jetavie404/why | 0.0.2 | MAL-2026-22074 | https://osv.dev/vulnerability/MAL-2026-22074 | 2026-12-19 | verified |
 | npm | @keirabail/why | 1.0.1 | MAL-2026-22075 | https://osv.dev/vulnerability/MAL-2026-22075 | 2026-12-19 | verified |
 | npm | supunfernando-vip-baileys | 0.0.8, 0.0.9, 0.0.10 | MAL-2026-22076 | https://osv.dev/vulnerability/MAL-2026-22076 | 2026-12-19 | verified |
+| npm | tencent-pcmgr-mcp | 1.0.6, 1.0.9, 1.0.11 | GHSA-7x2r-9frc-mwc6 | https://github.com/advisories/GHSA-7x2r-9frc-mwc6 | 2026-12-19 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
