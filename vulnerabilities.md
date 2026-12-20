@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-20T09:09:37Z -->
+<!-- vigil:updated=2026-12-20T16:00:57Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -1421,6 +1421,8 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | kage-baileys | 26.12.81, 26.12.83, 26.12.84 | MAL-2026-22118 | https://osv.dev/vulnerability/MAL-2026-22118 | 2026-12-20 | verified |
 | npm | @itsliam/ciellevip01 | 1.0.3 | MAL-2026-22119 | https://osv.dev/vulnerability/MAL-2026-22119 | 2026-12-20 | verified |
 | npm | @jetavie404/why | 0.0.2, 0.0.3 | GHSA-v669-wf9w-hvqc | https://github.com/advisories/GHSA-v669-wf9w-hvqc | 2026-12-20 | verified |
+| npm | magpie-privacy-cn | 0.2.2 | MAL-2026-22122 | https://osv.dev/vulnerability/MAL-2026-22122 | 2026-12-20 | verified |
+| npm | memphia | 1.1.0-rc.6 | MAL-2026-22123 | https://osv.dev/vulnerability/MAL-2026-22123 | 2026-12-20 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
