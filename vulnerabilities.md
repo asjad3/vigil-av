@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-19T21:57:29Z -->
+<!-- vigil:updated=2026-12-20T09:09:37Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -1410,6 +1410,17 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | @kazehayadev1/raidenx-baileys | 1.0.0, 1.1.0 | MAL-2026-20947 | https://osv.dev/vulnerability/MAL-2026-20947 | 2026-12-19 | verified |
 | npm | terafactory | 0.1.0-alpha.5, 0.1.0-alpha.6, 0.1.0-alpha.7 | MAL-2026-22104 | https://osv.dev/vulnerability/MAL-2026-22104 | 2026-12-19 | verified |
 | npm | supunfernando-vip-baileys | 0.0.8, 0.0.9, 0.0.10, 0.0.11, 0.0.12 | GHSA-c455-86ph-j4gx | https://github.com/advisories/GHSA-c455-86ph-j4gx | 2026-12-19 | verified |
+| npm | @corca-org/ceal-win32-x64 | 1.1.3 | MAL-2026-22110 | https://osv.dev/vulnerability/MAL-2026-22110 | 2026-12-20 | verified |
+| npm | @glady/glady-rn-uikit-lib | 999.0.0 | MAL-2026-22111 | https://osv.dev/vulnerability/MAL-2026-22111 | 2026-12-20 | verified |
+| npm | @mellychan/baileys | 8.0.0 | MAL-2026-22112 | https://osv.dev/vulnerability/MAL-2026-22112 | 2026-12-20 | verified |
+| npm | @zervonexx/baileys | 6.0.2 | MAL-2026-22114 | https://osv.dev/vulnerability/MAL-2026-22114 | 2026-12-20 | verified |
+| npm | @randev350/baileys | 1.0.0 | MAL-2026-22113 | https://osv.dev/vulnerability/MAL-2026-22113 | 2026-12-20 | verified |
+| npm | @alexa-ai/cli | 99.0.0, 99.0.1 | MAL-2026-22115 | https://osv.dev/vulnerability/MAL-2026-22115 | 2026-12-20 | verified |
+| npm | @awangxcode/qiro-baileys | 1.1.1, 1.1.2 | MAL-2026-22116 | https://osv.dev/vulnerability/MAL-2026-22116 | 2026-12-20 | verified |
+| npm | @zeusync/baileys | 0.0.4 | MAL-2026-22117 | https://osv.dev/vulnerability/MAL-2026-22117 | 2026-12-20 | verified |
+| npm | kage-baileys | 26.12.81, 26.12.83, 26.12.84 | MAL-2026-22118 | https://osv.dev/vulnerability/MAL-2026-22118 | 2026-12-20 | verified |
+| npm | @itsliam/ciellevip01 | 1.0.3 | MAL-2026-22119 | https://osv.dev/vulnerability/MAL-2026-22119 | 2026-12-20 | verified |
+| npm | @jetavie404/why | 0.0.2, 0.0.3 | GHSA-v669-wf9w-hvqc | https://github.com/advisories/GHSA-v669-wf9w-hvqc | 2026-12-20 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
