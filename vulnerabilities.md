@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-20T16:00:57Z -->
+<!-- vigil:updated=2026-12-20T22:12:43Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -1423,6 +1423,31 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | @jetavie404/why | 0.0.2, 0.0.3 | GHSA-v669-wf9w-hvqc | https://github.com/advisories/GHSA-v669-wf9w-hvqc | 2026-12-20 | verified |
 | npm | magpie-privacy-cn | 0.2.2 | MAL-2026-22122 | https://osv.dev/vulnerability/MAL-2026-22122 | 2026-12-20 | verified |
 | npm | memphia | 1.1.0-rc.6 | MAL-2026-22123 | https://osv.dev/vulnerability/MAL-2026-22123 | 2026-12-20 | verified |
+| npm | digx-design-tokens | 1.0.0 | MAL-2026-22132 | https://osv.dev/vulnerability/MAL-2026-22132 | 2026-12-20 | verified |
+| npm | digits-telemetry | 1.0.0 | MAL-2026-22131 | https://osv.dev/vulnerability/MAL-2026-22131 | 2026-12-20 | verified |
+| npm | tmous-design-system | 1.0.0 | MAL-2026-22146 | https://osv.dev/vulnerability/MAL-2026-22146 | 2026-12-20 | verified |
+| npm | tlife-react-components | 1.0.0 | MAL-2026-22139 | https://osv.dev/vulnerability/MAL-2026-22139 | 2026-12-20 | verified |
+| npm | digits-logging | 1.0.0 | MAL-2026-22129 | https://osv.dev/vulnerability/MAL-2026-22129 | 2026-12-20 | verified |
+| npm | electron-mac-core-location | 1.0.0 | MAL-2026-22133 | https://osv.dev/vulnerability/MAL-2026-22133 | 2026-12-20 | verified |
+| npm | phoenix-commerce | 1.0.0 | MAL-2026-22136 | https://osv.dev/vulnerability/MAL-2026-22136 | 2026-12-20 | verified |
+| npm | digits-electron-common | 1.0.0 | MAL-2026-22128 | https://osv.dev/vulnerability/MAL-2026-22128 | 2026-12-20 | verified |
+| npm | digits-common-lib | 1.0.0 | MAL-2026-22126 | https://osv.dev/vulnerability/MAL-2026-22126 | 2026-12-20 | verified |
+| npm | digits-shared | 1.0.0 | MAL-2026-22130 | https://osv.dev/vulnerability/MAL-2026-22130 | 2026-12-20 | verified |
+| npm | ngp-api-client | 1.0.0 | MAL-2026-22135 | https://osv.dev/vulnerability/MAL-2026-22135 | 2026-12-20 | verified |
+| npm | digits-desktop | 1.0.0 | MAL-2026-22127 | https://osv.dev/vulnerability/MAL-2026-22127 | 2026-12-20 | verified |
+| npm | tmobile-employee-ui | 1.0.0 | MAL-2026-22142 | https://osv.dev/vulnerability/MAL-2026-22142 | 2026-12-20 | verified |
+| npm | tlife-ui-components | 1.0.0 | MAL-2026-22140 | https://osv.dev/vulnerability/MAL-2026-22140 | 2026-12-20 | verified |
+| npm | phoenix-webpack-aemsync | 1.0.0 | MAL-2026-22137 | https://osv.dev/vulnerability/MAL-2026-22137 | 2026-12-20 | verified |
+| npm | f9d6-probe-depurl3 | 1.0.0 | MAL-2026-22134 | https://osv.dev/vulnerability/MAL-2026-22134 | 2026-12-20 | verified |
+| npm | cdigits | 1.0.0 | MAL-2026-22124 | https://osv.dev/vulnerability/MAL-2026-22124 | 2026-12-20 | verified |
+| npm | daas-common | 1.0.0 | MAL-2026-22125 | https://osv.dev/vulnerability/MAL-2026-22125 | 2026-12-20 | verified |
+| npm | tmobile-design-tokens | 1.0.0 | MAL-2026-22141 | https://osv.dev/vulnerability/MAL-2026-22141 | 2026-12-20 | verified |
+| npm | tmobile-js-utils | 1.0.0 | MAL-2026-22143 | https://osv.dev/vulnerability/MAL-2026-22143 | 2026-12-20 | verified |
+| npm | tmobile-mfe | 1.0.0 | MAL-2026-22144 | https://osv.dev/vulnerability/MAL-2026-22144 | 2026-12-20 | verified |
+| npm | tdds-tmobile-base | 1.0.0 | MAL-2026-22138 | https://osv.dev/vulnerability/MAL-2026-22138 | 2026-12-20 | verified |
+| npm | tmobile-web-components | 1.0.0 | MAL-2026-22145 | https://osv.dev/vulnerability/MAL-2026-22145 | 2026-12-20 | verified |
+| npm | f9d6-probe-depurl | 1.0.0 | MAL-2026-22156 | https://osv.dev/vulnerability/MAL-2026-22156 | 2026-12-20 | verified |
+| npm | f9d6-probe-depurl2 | 1.0.0 | MAL-2026-22157 | https://osv.dev/vulnerability/MAL-2026-22157 | 2026-12-20 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
