@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-21T10:17:01Z -->
+<!-- vigil:updated=2026-12-21T20:08:38Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -1465,6 +1465,55 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | @dprint/darwin-x64 | 0.67.1 | MAL-2026-22173 | https://osv.dev/vulnerability/MAL-2026-22173 | 2026-12-21 | verified |
 | npm | @silonxx/velo-dep-test | 1.0.0, 1.0.1, 1.0.2, 1.0.3, 1.0.4, 1.0.5, 1.0.9, 1.0.10, 1.0.11, 1.0.12, 1.0.13, 1.0.15, 1.0.16 | MAL-2026-22172 | https://osv.dev/vulnerability/MAL-2026-22172 | 2026-12-21 | verified |
 | npm | @zervonexx/baileys | 6.0.2, 6.0.3 | GHSA-wmcf-jr6j-m26v | https://github.com/advisories/GHSA-wmcf-jr6j-m26v | 2026-12-21 | verified |
+| npm | @hivey/cli | 0.9.208 | MAL-2026-22175 | https://osv.dev/vulnerability/MAL-2026-22175 | 2026-12-21 | verified |
+| npm | @nakano-cjs/baileys | * | MAL-2026-22177 | https://osv.dev/vulnerability/MAL-2026-22177 | 2026-12-21 | verified |
+| npm | @nakano-itsuki/baileys | * | MAL-2026-22178 | https://osv.dev/vulnerability/MAL-2026-22178 | 2026-12-21 | verified |
+| npm | @ditthtzyriness/kantor-ai-workspace | * | MAL-2026-22176 | https://osv.dev/vulnerability/MAL-2026-22176 | 2026-12-21 | verified |
+| npm | baileys-2026 | * | MAL-2026-22179 | https://osv.dev/vulnerability/MAL-2026-22179 | 2026-12-21 | verified |
+| npm | license-update-checker | * | MAL-2026-22180 | https://osv.dev/vulnerability/MAL-2026-22180 | 2026-12-21 | verified |
+| npm | @v12-engine/editor | 0.5.0 | MAL-2026-22186 | https://osv.dev/vulnerability/MAL-2026-22186 | 2026-12-21 | verified |
+| npm | felicia-downloader | * | MAL-2026-22189 | https://osv.dev/vulnerability/MAL-2026-22189 | 2026-12-21 | verified |
+| npm | dsh-mobile-frpc-win32-arm64 | 0.72.0 | MAL-2026-22187 | https://osv.dev/vulnerability/MAL-2026-22187 | 2026-12-21 | verified |
+| npm | @depaynika/libsignal | * | MAL-2026-22185 | https://osv.dev/vulnerability/MAL-2026-22185 | 2026-12-21 | verified |
+| npm | felicia-baileys | * | MAL-2026-22188 | https://osv.dev/vulnerability/MAL-2026-22188 | 2026-12-21 | verified |
+| npm | kurosaki-baileys | * | MAL-2026-22190 | https://osv.dev/vulnerability/MAL-2026-22190 | 2026-12-21 | verified |
+| npm | void-lang | 1.0.0, 1.0.1, 1.0.2, 1.0.3, 1.0.4, 1.0.5, 1.0.6, 1.0.8 | MAL-2026-22191 | https://osv.dev/vulnerability/MAL-2026-22191 | 2026-12-21 | verified |
+| npm | catafra-petal | * | MAL-2026-22192 | https://osv.dev/vulnerability/MAL-2026-22192 | 2026-12-21 | verified |
+| npm | public-js-catafra | * | MAL-2026-22194 | https://osv.dev/vulnerability/MAL-2026-22194 | 2026-12-21 | verified |
+| npm | public-js-1c | * | MAL-2026-22193 | https://osv.dev/vulnerability/MAL-2026-22193 | 2026-12-21 | verified |
+| npm | mayx-blog | 0.0.0-g0938411, 0.0.0-gc020e39, 1.0.0 | MAL-2026-20296 | https://osv.dev/vulnerability/MAL-2026-20296 | 2026-12-21 | verified |
+| npm | public-js-podia-pet | * | MAL-2026-22196 | https://osv.dev/vulnerability/MAL-2026-22196 | 2026-12-21 | verified |
+| npm | public-js-podia-cat | * | MAL-2026-22195 | https://osv.dev/vulnerability/MAL-2026-22195 | 2026-12-21 | verified |
+| npm | ionic-insta-api-wrapper | 1.1.2, 1.1.3, 1.2.1, 1.2.2, 1.3.0, 1.3.1, 1.3.2, 1.3.3, 1.3.4, 1.4.1, 1.4.2, 1.4.3, 1.4.4, 1.4.5, 1.4.6, 1.4.7, 1.4.8, 1.4.9, 1.4.10, 1.4.11, 1.4.12, 1.4.13, 1.4.14, 1.4.15, 1.4.16, 1.4.17, 1.4.18, 1.4.19, 1.4.20, 1.4.22, 1.4.23 | MAL-2026-4588 | https://osv.dev/vulnerability/MAL-2026-4588 | 2026-12-21 | verified |
+| npm | voip-plogme | * | MAL-2026-22204 | https://osv.dev/vulnerability/MAL-2026-22204 | 2026-12-21 | verified |
+| npm | voip-tinyasr | * | MAL-2026-22205 | https://osv.dev/vulnerability/MAL-2026-22205 | 2026-12-21 | verified |
+| npm | social-dl | * | MAL-2026-22201 | https://osv.dev/vulnerability/MAL-2026-22201 | 2026-12-21 | verified |
+| npm | cdloger | * | MAL-2026-22199 | https://osv.dev/vulnerability/MAL-2026-22199 | 2026-12-21 | verified |
+| npm | tgplus | * | MAL-2026-22202 | https://osv.dev/vulnerability/MAL-2026-22202 | 2026-12-21 | verified |
+| npm | @plogme/cdlog | * | MAL-2026-22198 | https://osv.dev/vulnerability/MAL-2026-22198 | 2026-12-21 | verified |
+| npm | voip-tts | * | MAL-2026-22206 | https://osv.dev/vulnerability/MAL-2026-22206 | 2026-12-21 | verified |
+| npm | voip-core | * | MAL-2026-22203 | https://osv.dev/vulnerability/MAL-2026-22203 | 2026-12-21 | verified |
+| npm | pro-tg | * | MAL-2026-22200 | https://osv.dev/vulnerability/MAL-2026-22200 | 2026-12-21 | verified |
+| npm | plogme | 1.0.0, 1.0.1, 1.0.2, 1.0.3 | MAL-2026-16199 | https://osv.dev/vulnerability/MAL-2026-16199 | 2026-12-21 | verified |
+| npm | plogme | * | GHSA-x74q-3hfh-q3hm | https://github.com/advisories/GHSA-x74q-3hfh-q3hm | 2026-12-21 | verified |
+| npm | @zervonexx/baileys | * | GHSA-3mg2-mjmh-74cj | https://github.com/advisories/GHSA-3mg2-mjmh-74cj | 2026-12-21 | verified |
+| npm | @skyzdev/baileys | 0.0.0-stage, 2.0.6, 2.0.7 | GHSA-28q7-j2w4-472m | https://github.com/advisories/GHSA-28q7-j2w4-472m | 2026-12-21 | verified |
+| npm | @depaynika/baileys | * | GHSA-5wcx-rrr9-wf5x | https://github.com/advisories/GHSA-5wcx-rrr9-wf5x | 2026-12-21 | verified |
+| npm | @dekzypedia/baileys | * | GHSA-pcff-wg2w-62gj | https://github.com/advisories/GHSA-pcff-wg2w-62gj | 2026-12-21 | verified |
+| npm | @kazehayadev1/raidenx-baileys | * | GHSA-vjrp-23g2-w58q | https://github.com/advisories/GHSA-vjrp-23g2-w58q | 2026-12-21 | verified |
+| npm | aemeat-baileys | * | GHSA-m4wm-gm7q-27f5 | https://github.com/advisories/GHSA-m4wm-gm7q-27f5 | 2026-12-21 | verified |
+| npm | @feliciaa/baileys | * | GHSA-cg47-g358-fmhf | https://github.com/advisories/GHSA-cg47-g358-fmhf | 2026-12-21 | verified |
+| npm | felicia-baileys-beta | * | GHSA-9hvj-rv9f-hrxv | https://github.com/advisories/GHSA-9hvj-rv9f-hrxv | 2026-12-21 | verified |
+| npm | leonardo-baileys | * | GHSA-pj63-3mv9-76fc | https://github.com/advisories/GHSA-pj63-3mv9-76fc | 2026-12-21 | verified |
+| npm | @ferzx/xbails | * | GHSA-29g2-74v5-657r | https://github.com/advisories/GHSA-29g2-74v5-657r | 2026-12-21 | verified |
+| npm | @clanxdev2027/baileys | * | GHSA-99w4-fc2m-hxh7 | https://github.com/advisories/GHSA-99w4-fc2m-hxh7 | 2026-12-21 | verified |
+| npm | @raletea/baileys | * | GHSA-x45p-cmph-x7xc | https://github.com/advisories/GHSA-x45p-cmph-x7xc | 2026-12-21 | verified |
+| npm | @rydaimut/baileys | * | GHSA-q3fv-vfv9-rpwx | https://github.com/advisories/GHSA-q3fv-vfv9-rpwx | 2026-12-21 | verified |
+| npm | @estheryu/baileys | * | GHSA-fr5m-7wch-h53m | https://github.com/advisories/GHSA-fr5m-7wch-h53m | 2026-12-21 | verified |
+| npm | @ntzckofficial/baileys | * | GHSA-f4cr-pv22-68fh | https://github.com/advisories/GHSA-f4cr-pv22-68fh | 2026-12-21 | verified |
+| npm | @jetavie404/baileys | * | GHSA-4r2w-h5qc-6rrc | https://github.com/advisories/GHSA-4r2w-h5qc-6rrc | 2026-12-21 | verified |
+| npm | @jetavie404/why | * | GHSA-fvqx-vpgx-r24r | https://github.com/advisories/GHSA-fvqx-vpgx-r24r | 2026-12-21 | verified |
+| npm | memphia | 1.1.0, 1.1.0-rc.6 | GHSA-xrw5-49f6-cpqq | https://github.com/advisories/GHSA-xrw5-49f6-cpqq | 2026-12-21 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
