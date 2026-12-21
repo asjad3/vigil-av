@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-20T22:12:43Z -->
+<!-- vigil:updated=2026-12-21T10:17:01Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -1448,6 +1448,23 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | tmobile-web-components | 1.0.0 | MAL-2026-22145 | https://osv.dev/vulnerability/MAL-2026-22145 | 2026-12-20 | verified |
 | npm | f9d6-probe-depurl | 1.0.0 | MAL-2026-22156 | https://osv.dev/vulnerability/MAL-2026-22156 | 2026-12-20 | verified |
 | npm | f9d6-probe-depurl2 | 1.0.0 | MAL-2026-22157 | https://osv.dev/vulnerability/MAL-2026-22157 | 2026-12-20 | verified |
+| npm | digits-ui | 1.0.0 | MAL-2026-22165 | https://osv.dev/vulnerability/MAL-2026-22165 | 2026-12-21 | verified |
+| npm | digits-types | 1.0.0 | MAL-2026-22164 | https://osv.dev/vulnerability/MAL-2026-22164 | 2026-12-21 | verified |
+| npm | phoenix-metro-upper-funnel | 1.0.0 | MAL-2026-22169 | https://osv.dev/vulnerability/MAL-2026-22169 | 2026-12-21 | verified |
+| npm | phoenix-commons | 1.0.0 | MAL-2026-22168 | https://osv.dev/vulnerability/MAL-2026-22168 | 2026-12-21 | verified |
+| npm | daaswebclient-common | 1.0.0 | MAL-2026-22159 | https://osv.dev/vulnerability/MAL-2026-22159 | 2026-12-21 | verified |
+| npm | cdigits-common | 1.0.0 | MAL-2026-22158 | https://osv.dev/vulnerability/MAL-2026-22158 | 2026-12-21 | verified |
+| npm | digits-api | 1.0.0 | MAL-2026-22160 | https://osv.dev/vulnerability/MAL-2026-22160 | 2026-12-21 | verified |
+| npm | digits-store | 1.0.0 | MAL-2026-22163 | https://osv.dev/vulnerability/MAL-2026-22163 | 2026-12-21 | verified |
+| npm | digits-auth | 1.0.0 | MAL-2026-22161 | https://osv.dev/vulnerability/MAL-2026-22161 | 2026-12-21 | verified |
+| npm | digits-ipc | 1.0.0 | MAL-2026-22162 | https://osv.dev/vulnerability/MAL-2026-22162 | 2026-12-21 | verified |
+| npm | tmobile-shared-ui | 1.0.0 | MAL-2026-22171 | https://osv.dev/vulnerability/MAL-2026-22171 | 2026-12-21 | verified |
+| npm | ngp-auth-client | 1.0.0 | MAL-2026-22166 | https://osv.dev/vulnerability/MAL-2026-22166 | 2026-12-21 | verified |
+| npm | ngp-ui-components | 1.0.0 | MAL-2026-22167 | https://osv.dev/vulnerability/MAL-2026-22167 | 2026-12-21 | verified |
+| npm | tmo-ui | 1.0.0 | MAL-2026-22170 | https://osv.dev/vulnerability/MAL-2026-22170 | 2026-12-21 | verified |
+| npm | @dprint/darwin-x64 | 0.67.1 | MAL-2026-22173 | https://osv.dev/vulnerability/MAL-2026-22173 | 2026-12-21 | verified |
+| npm | @silonxx/velo-dep-test | 1.0.0, 1.0.1, 1.0.2, 1.0.3, 1.0.4, 1.0.5, 1.0.9, 1.0.10, 1.0.11, 1.0.12, 1.0.13, 1.0.15, 1.0.16 | MAL-2026-22172 | https://osv.dev/vulnerability/MAL-2026-22172 | 2026-12-21 | verified |
+| npm | @zervonexx/baileys | 6.0.2, 6.0.3 | GHSA-wmcf-jr6j-m26v | https://github.com/advisories/GHSA-wmcf-jr6j-m26v | 2026-12-21 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
