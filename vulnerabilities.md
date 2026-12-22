@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-21T20:08:38Z -->
+<!-- vigil:updated=2026-12-22T09:57:22Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -1514,6 +1514,412 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | @jetavie404/baileys | * | GHSA-4r2w-h5qc-6rrc | https://github.com/advisories/GHSA-4r2w-h5qc-6rrc | 2026-12-21 | verified |
 | npm | @jetavie404/why | * | GHSA-fvqx-vpgx-r24r | https://github.com/advisories/GHSA-fvqx-vpgx-r24r | 2026-12-21 | verified |
 | npm | memphia | 1.1.0, 1.1.0-rc.6 | GHSA-xrw5-49f6-cpqq | https://github.com/advisories/GHSA-xrw5-49f6-cpqq | 2026-12-21 | verified |
+| npm | supun-ai | * | MAL-2026-22208 | https://osv.dev/vulnerability/MAL-2026-22208 | 2026-12-22 | verified |
+| npm | dopplerlaziza | 1.0.0 | MAL-2026-22212 | https://osv.dev/vulnerability/MAL-2026-22212 | 2026-12-22 | verified |
+| npm | @bebiks-npmreg-org/test-mxss-1 | 1.0.1 | MAL-2026-22209 | https://osv.dev/vulnerability/MAL-2026-22209 | 2026-12-22 | verified |
+| npm | @bebiks-npmweb-org/test-npm-xss-meta | 1.0.0, 1.0.2 | MAL-2026-22211 | https://osv.dev/vulnerability/MAL-2026-22211 | 2026-12-22 | verified |
+| npm | @bebiks-npmreg-org/test-mxss-small | 1.0.2, 1.0.3 | MAL-2026-22210 | https://osv.dev/vulnerability/MAL-2026-22210 | 2026-12-22 | verified |
+| npm | reindiandikarc-baileys | 7.0.0-rc13.2 | MAL-2026-22213 | https://osv.dev/vulnerability/MAL-2026-22213 | 2026-12-22 | verified |
+| npm | b4n1-secrets | 0.1.5 | MAL-2026-22215 | https://osv.dev/vulnerability/MAL-2026-22215 | 2026-12-22 | verified |
+| npm | @cynb666/taffy-ver | 1.0.8, 1.0.9, 1.0.10 | MAL-2026-22214 | https://osv.dev/vulnerability/MAL-2026-22214 | 2026-12-22 | verified |
+| npm | system-driver | 1.0.1 | MAL-2026-17685 | https://osv.dev/vulnerability/MAL-2026-17685 | 2026-12-22 | verified |
+| npm | @alipclutch/libsignal-node | 2.2.4, 2.2.5, 2.2.6, 2.2.7 | MAL-2026-17818 | https://osv.dev/vulnerability/MAL-2026-17818 | 2026-12-22 | verified |
+| npm | arsya-baileys | 9.2.0, 9.2.1, 9.2.2, 9.2.3, 9.2.4 | MAL-2026-17387 | https://osv.dev/vulnerability/MAL-2026-17387 | 2026-12-22 | verified |
+| npm | heloo131313 | 0.0.32 | MAL-2026-20572 | https://osv.dev/vulnerability/MAL-2026-20572 | 2026-12-22 | verified |
+| npm | @risacakep/risayap | 7.0.0-rc25.6, 7.0.0-rc25.7, 7.0.0-rc25.8, 7.0.0-rc25.9, 7.0.0-rc25.10, 7.0.0-rc25.11, 7.0.0-rc25.12, 7.0.0-rc25.13, 7.0.0-rc25.14, 7.0.0-rc25.15 | MAL-2026-19999 | https://osv.dev/vulnerability/MAL-2026-19999 | 2026-12-22 | verified |
+| npm | google-internal-cloud-audit-security-check | 99.9.1777210552, 99.9.1777210553 | MAL-2026-15842 | https://osv.dev/vulnerability/MAL-2026-15842 | 2026-12-22 | verified |
+| npm | halali-sample | 999.9.14 | MAL-2026-16534 | https://osv.dev/vulnerability/MAL-2026-16534 | 2026-12-22 | verified |
+| npm | @adminide-stack/client-redux | 0.0.16-18 | MAL-2026-18639 | https://osv.dev/vulnerability/MAL-2026-18639 | 2026-12-22 | verified |
+| npm | heloo122 | 0.0.32 | MAL-2026-20571 | https://osv.dev/vulnerability/MAL-2026-20571 | 2026-12-22 | verified |
+| npm | grafeno-products-wrapper | 999.0.0 | MAL-2026-20567 | https://osv.dev/vulnerability/MAL-2026-20567 | 2026-12-22 | verified |
+| npm | eslint-plugin-bug-overrides | 1000.0.20 | MAL-2026-20560 | https://osv.dev/vulnerability/MAL-2026-20560 | 2026-12-22 | verified |
+| npm | meshim-frontend-config | 9.9.9 | MAL-2026-20388 | https://osv.dev/vulnerability/MAL-2026-20388 | 2026-12-22 | verified |
+| npm | google-cloud-internal-core-utils | 1.2.50 | MAL-2026-15840 | https://osv.dev/vulnerability/MAL-2026-15840 | 2026-12-22 | verified |
+| npm | @aboutdisz/baileys | 1.0.0, 1.0.2, 1.0.3, 1.0.4, 1.0.5, 1.0.7, 1.0.8, 1.0.9, 1.0.10, 1.0.11, 1.0.12, 1.0.13 | MAL-2026-18803 | https://osv.dev/vulnerability/MAL-2026-18803 | 2026-12-22 | verified |
+| npm | @astracode/byles-new | 0.0.99, 0.1.0, 0.1.1, 0.1.2, 0.1.3, 0.1.35, 0.1.36, 0.1.37 | MAL-2026-17340 | https://osv.dev/vulnerability/MAL-2026-17340 | 2026-12-22 | verified |
+| npm | grafeno-products | 999.0.0, 999.0.1, 999.0.2, 999.0.3, 999.0.4 | MAL-2026-20566 | https://osv.dev/vulnerability/MAL-2026-20566 | 2026-12-22 | verified |
+| npm | @bebiks-npmreg-org/test-tarlink-4b00a3 | 1.1.35 | MAL-2026-22216 | https://osv.dev/vulnerability/MAL-2026-22216 | 2026-12-22 | verified |
+| npm | metrics-probe-9b4c | 1.0.0 | MAL-2026-20248 | https://osv.dev/vulnerability/MAL-2026-20248 | 2026-12-22 | verified |
+| npm | @structureit/ir-dealapi-js | 9.9.10 | MAL-2026-20380 | https://osv.dev/vulnerability/MAL-2026-20380 | 2026-12-22 | verified |
+| npm | @sirius0528/black-moon | 1.0.0 | MAL-2026-19209 | https://osv.dev/vulnerability/MAL-2026-19209 | 2026-12-22 | verified |
+| npm | @startvibecoding/vibe-browser-win32-x64 | 0.1.6 | MAL-2026-22218 | https://osv.dev/vulnerability/MAL-2026-22218 | 2026-12-22 | verified |
+| npm | mw-filesystem-events-nodream_compat | 99.99.99 | MAL-2026-20579 | https://osv.dev/vulnerability/MAL-2026-20579 | 2026-12-22 | verified |
+| npm | @digift/cli | 99.99.100 | MAL-2026-17187 | https://osv.dev/vulnerability/MAL-2026-17187 | 2026-12-22 | verified |
+| npm | apple-cktool-internal-api-v9 | 99.9.9 | MAL-2026-15833 | https://osv.dev/vulnerability/MAL-2026-15833 | 2026-12-22 | verified |
+| npm | eth-expl | 0.1.0 | MAL-2026-20723 | https://osv.dev/vulnerability/MAL-2026-20723 | 2026-12-22 | verified |
+| npm | @animebails/baileys | 1.0.0, 1.0.1, 1.0.2, 1.0.3, 1.0.4 | MAL-2026-18805 | https://osv.dev/vulnerability/MAL-2026-18805 | 2026-12-22 | verified |
+| npm | apache-httpclient3 | 1.0.0 | MAL-2026-20612 | https://osv.dev/vulnerability/MAL-2026-20612 | 2026-12-22 | verified |
+| npm | google-cloud-internal-build-helper | 1.2.45 | MAL-2026-15839 | https://osv.dev/vulnerability/MAL-2026-15839 | 2026-12-22 | verified |
+| npm | @client-web-next/ui | 9.999.2, 9.999.3 | MAL-2026-16512 | https://osv.dev/vulnerability/MAL-2026-16512 | 2026-12-22 | verified |
+| npm | @alzx7z/baileys | 2.0.4, 2.0.5, 2.0.6, 2.0.7, 2.0.8 | MAL-2026-18804 | https://osv.dev/vulnerability/MAL-2026-18804 | 2026-12-22 | verified |
+| npm | mx-www-locales-common | 99.0.0 | MAL-2026-16536 | https://osv.dev/vulnerability/MAL-2026-16536 | 2026-12-22 | verified |
+| npm | wallet-modal-223 | 1.0.0 | MAL-2026-20069 | https://osv.dev/vulnerability/MAL-2026-20069 | 2026-12-22 | verified |
+| npm | yoshino_s_test_evil | 1.0.0 | MAL-2026-20598 | https://osv.dev/vulnerability/MAL-2026-20598 | 2026-12-22 | verified |
+| npm | signup-lib | 99.99.99 | MAL-2026-20054 | https://osv.dev/vulnerability/MAL-2026-20054 | 2026-12-22 | verified |
+| npm | npm-scanner | 1.0.0 | MAL-2026-19071 | https://osv.dev/vulnerability/MAL-2026-19071 | 2026-12-22 | verified |
+| npm | stelar-sdk | 12.3.0 | MAL-2026-19167 | https://osv.dev/vulnerability/MAL-2026-19167 | 2026-12-22 | verified |
+| npm | pdf-html5-page-flip | 2.0.1, 2.0.2 | MAL-2026-19153 | https://osv.dev/vulnerability/MAL-2026-19153 | 2026-12-22 | verified |
+| npm | solidty | 0.0.1 | MAL-2026-19166 | https://osv.dev/vulnerability/MAL-2026-19166 | 2026-12-22 | verified |
+| npm | zexxo-baileys | 1.1.1, 1.1.2, 1.1.3, 1.2.1, 1.2.2 | MAL-2026-19048 | https://osv.dev/vulnerability/MAL-2026-19048 | 2026-12-22 | verified |
+| npm | zakkixd1 | 27.0.24, 27.1.25, 27.1.26, 27.2.1 | MAL-2026-19045 | https://osv.dev/vulnerability/MAL-2026-19045 | 2026-12-22 | verified |
+| npm | zenvyflump | 2.0.0, 2.0.1, 2.0.2, 2.0.3 | MAL-2026-19047 | https://osv.dev/vulnerability/MAL-2026-19047 | 2026-12-22 | verified |
+| npm | zenvy-baileys | 8.6.46, 8.6.47, 8.6.48, 8.6.49, 8.6.50, 8.6.51, 8.6.52 | MAL-2026-19046 | https://osv.dev/vulnerability/MAL-2026-19046 | 2026-12-22 | verified |
+| npm | zevairouter | 1.0.30, 1.0.78, 1.0.91, 1.0.94, 1.0.142, 1.0.148 | MAL-2026-20518 | https://osv.dev/vulnerability/MAL-2026-20518 | 2026-12-22 | verified |
+| npm | @bellaxchuu/velvetry | 0.1.3, 0.1.4 | MAL-2026-17349 | https://osv.dev/vulnerability/MAL-2026-17349 | 2026-12-22 | verified |
+| npm | @fadelsm/baileys | 7.0.1, 7.0.2, 7.0.3, 7.0.4, 7.0.5, 7.0.6, 7.0.7, 7.0.8, 7.0.9 | MAL-2026-18830 | https://osv.dev/vulnerability/MAL-2026-18830 | 2026-12-22 | verified |
+| npm | @bellaxchuu/xbails | 0.0.1 | MAL-2026-17679 | https://osv.dev/vulnerability/MAL-2026-17679 | 2026-12-22 | verified |
+| npm | @charape/baileys | 1.0.6, 1.0.7, 1.0.8, 1.0.9, 1.0.10, 1.0.11 | MAL-2026-19961 | https://osv.dev/vulnerability/MAL-2026-19961 | 2026-12-22 | verified |
+| npm | @bellaxchuu/flowblue | 1.5.7 | MAL-2026-17345 | https://osv.dev/vulnerability/MAL-2026-17345 | 2026-12-22 | verified |
+| npm | @bellaxchuu/xbailey | 0.0.4 | MAL-2026-17678 | https://osv.dev/vulnerability/MAL-2026-17678 | 2026-12-22 | verified |
+| npm | babyyodaa | 1.1.0 | MAL-2026-18605 | https://osv.dev/vulnerability/MAL-2026-18605 | 2026-12-22 | verified |
+| npm | @denzz221/baileys | 2.0.0, 7.0.0, 8.0.5, 8.0.6, 8.0.8, 8.1.1, 8.1.2, 8.1.3, 8.1.5, 8.1.6, 8.1.7 | MAL-2026-18675 | https://osv.dev/vulnerability/MAL-2026-18675 | 2026-12-22 | verified |
+| npm | @bellaxchuu/yarnbails | 0.0.3 | MAL-2026-17680 | https://osv.dev/vulnerability/MAL-2026-17680 | 2026-12-22 | verified |
+| npm | @devil-fight/baileys | 1.0.0, 1.0.1, 1.0.3, 1.0.4, 1.0.5, 1.0.6, 1.0.7 | MAL-2026-18819 | https://osv.dev/vulnerability/MAL-2026-18819 | 2026-12-22 | verified |
+| npm | @cikikomo/baileys | 1.0.0, 1.0.1, 1.0.2, 1.0.3, 1.0.4, 1.0.5, 1.0.6, 1.0.7, 1.0.8, 1.0.9, 1.0.10, 1.0.11 | MAL-2026-20782 | https://osv.dev/vulnerability/MAL-2026-20782 | 2026-12-22 | verified |
+| npm | ourin-baileys | 0.0.1-beta.1, 0.1.0, 0.1.0-beta.1, 0.1.0-rc.1, 0.1.2, 0.1.4, 0.1.5, 0.1.6, 0.1.7, 0.1.8, 0.1.9, 0.2.0, 0.3.0, 0.3.1, 0.3.2, 0.3.5, 0.3.6, 0.3.7, 0.3.8, 0.3.10, 0.3.11, 0.3.12, 0.3.13, 0.3.14, 0.5.0, 0.5.1, 0.5.2, 0.5.4, 0.5.5, 0.5.6, 0.5.7, 0.5.8, 0.5.9, 0.6.0, 0.6.1, 0.6.3, 0.6.4, 0.6.5, 0.6.7, 0.6.8, 0.6.9, 0.7.0, 0.7.1, 0.7.2, 0.7.3, 0.7.4, 0.7.6, 0.7.7, 0.7.8, 0.7.9, 0.7.10, 0.7.11, 0.7.12, 0.7.13, 0.7.14, 0.7.15, 0.8.0, 0.8.1, 0.8.2, 0.8.4, 9.0.0, 9.0.1, 9.0.11, 9.0.12, 9.0.13, 9.0.14, 9.0.15, 9.0.16, 9.0.18, 9.0.19, 9.0.20, 9.0.21 | MAL-2026-18412 | https://osv.dev/vulnerability/MAL-2026-18412 | 2026-12-22 | verified |
+| npm | @fer2809fl/baileys | 1.4.5, 1.4.6, 1.4.7, 1.4.9, 7.0.0, 7.0.0-rc13, 7.0.1, 7.0.2, 7.0.4, 7.0.5, 7.0.6, 7.0.7 | MAL-2026-17750 | https://osv.dev/vulnerability/MAL-2026-17750 | 2026-12-22 | verified |
+| npm | @bellaxchuu/privatebails | 1.4.1 | MAL-2026-17346 | https://osv.dev/vulnerability/MAL-2026-17346 | 2026-12-22 | verified |
+| npm | @bellaxchuu/bails | 0.0.1, 0.0.2, 0.0.3 | MAL-2026-17675 | https://osv.dev/vulnerability/MAL-2026-17675 | 2026-12-22 | verified |
+| npm | @elfhkry666/baileys | 0.3.20, 0.3.21, 0.3.22, 0.3.23, 0.3.24, 0.3.25, 0.3.26, 0.3.27, 0.3.28 | MAL-2026-18825 | https://osv.dev/vulnerability/MAL-2026-18825 | 2026-12-22 | verified |
+| npm | @crysnovax/baileys | 2.7.6, 2.7.10, 2.7.11, 2.7.12, 2.7.13, 2.7.14, 2.7.15, 2.7.16, 2.7.17, 2.7.18, 2.7.19, 2.7.20, 2.7.21, 2.8.0, 2.8.1, 2.8.2, 2.8.3 | MAL-2026-15917 | https://osv.dev/vulnerability/MAL-2026-15917 | 2026-12-22 | verified |
+| npm | xzvexpzcbailey | 1.0.0, 2.0.0, 2.1.0, 2.5.0 | MAL-2026-17412 | https://osv.dev/vulnerability/MAL-2026-17412 | 2026-12-22 | verified |
+| npm | shadowmd-baileys | 8.6.49, 8.6.50, 8.6.51, 8.6.52, 8.6.54, 8.6.55, 8.6.56, 8.6.57, 8.6.59, 8.6.90, 8.6.91 | MAL-2026-19014 | https://osv.dev/vulnerability/MAL-2026-19014 | 2026-12-22 | verified |
+| npm | xzvbailss | 1.0.0 | MAL-2026-18702 | https://osv.dev/vulnerability/MAL-2026-18702 | 2026-12-22 | verified |
+| npm | z123-gate | 1.0.3 | MAL-2026-22219 | https://osv.dev/vulnerability/MAL-2026-22219 | 2026-12-22 | verified |
+| npm | rush-mfa | 1.1.2, 1.1.3, 1.1.4, 1.1.5, 1.1.6, 1.1.7, 1.1.8, 1.2.0, 1.2.1 | MAL-2026-19920 | https://osv.dev/vulnerability/MAL-2026-19920 | 2026-12-22 | verified |
+| npm | yuuki-baileys | 1.0.1, 2.0.0, 2.1.0 | MAL-2026-19044 | https://osv.dev/vulnerability/MAL-2026-19044 | 2026-12-22 | verified |
+| npm | yzx-npm | 1.0.0, 1.0.1 | MAL-2026-18597 | https://osv.dev/vulnerability/MAL-2026-18597 | 2026-12-22 | verified |
+| npm | xzcgram | 0.0.3 | MAL-2026-19976 | https://osv.dev/vulnerability/MAL-2026-19976 | 2026-12-22 | verified |
+| npm | @bellaxchuu/xtrxbails | 0.0.8 | MAL-2026-17350 | https://osv.dev/vulnerability/MAL-2026-17350 | 2026-12-22 | verified |
+| npm | vlyzer-baileys | 1.0.4 | MAL-2026-19032 | https://osv.dev/vulnerability/MAL-2026-19032 | 2026-12-22 | verified |
+| npm | vendezuubaileys | 1.0.0 | MAL-2026-19027 | https://osv.dev/vulnerability/MAL-2026-19027 | 2026-12-22 | verified |
+| npm | surabails | 1.6.0 | MAL-2026-19020 | https://osv.dev/vulnerability/MAL-2026-19020 | 2026-12-22 | verified |
+| npm | vinzzknight | 1.0.2, 1.0.3, 1.0.4 | MAL-2026-19030 | https://osv.dev/vulnerability/MAL-2026-19030 | 2026-12-22 | verified |
+| npm | vendettazuu-baileys | 1.0.0 | MAL-2026-19026 | https://osv.dev/vulnerability/MAL-2026-19026 | 2026-12-22 | verified |
+| npm | @web3-common/utils | 1.0.0 | MAL-2026-19076 | https://osv.dev/vulnerability/MAL-2026-19076 | 2026-12-22 | verified |
+| npm | turbo-baileys | 1.0.0, 1.0.1, 1.0.2, 1.0.3, 1.0.4, 1.0.5 | MAL-2026-19022 | https://osv.dev/vulnerability/MAL-2026-19022 | 2026-12-22 | verified |
+| npm | moltbook-health | 1.0.0, 1.0.1, 1.0.2, 1.0.3, 1.0.4, 1.0.5, 1.0.6, 1.0.7, 1.0.8, 1.0.10, 1.0.11, 1.0.12, 1.0.13, 1.0.14, 1.0.15, 1.0.16 | MAL-2026-19069 | https://osv.dev/vulnerability/MAL-2026-19069 | 2026-12-22 | verified |
+| npm | google-cloud-mono-repo-helper | 1.0.1777211772 | MAL-2026-15841 | https://osv.dev/vulnerability/MAL-2026-15841 | 2026-12-22 | verified |
+| npm | frank-apple-sync-service | 1.3.0 | MAL-2026-15837 | https://osv.dev/vulnerability/MAL-2026-15837 | 2026-12-22 | verified |
+| npm | jito-bundle-tip-service | 1.0.0 | MAL-2026-20032 | https://osv.dev/vulnerability/MAL-2026-20032 | 2026-12-22 | verified |
+| npm | jito-bundle-service | 1.0.0 | MAL-2026-20030 | https://osv.dev/vulnerability/MAL-2026-20030 | 2026-12-22 | verified |
+| npm | internallib_v79 | 1.0.1 | MAL-2026-20003 | https://osv.dev/vulnerability/MAL-2026-20003 | 2026-12-22 | verified |
+| npm | moltbook-api-helper | 1.0.0, 1.0.1 | MAL-2026-19068 | https://osv.dev/vulnerability/MAL-2026-19068 | 2026-12-22 | verified |
+| npm | jito-bundle-jito-tip7 | 1.0.1 | MAL-2026-18589 | https://osv.dev/vulnerability/MAL-2026-18589 | 2026-12-22 | verified |
+| npm | coingeco | 1.0.0 | MAL-2026-20692 | https://osv.dev/vulnerability/MAL-2026-20692 | 2026-12-22 | verified |
+| npm | baidu-ti | 1.0.0, 1.0.1 | MAL-2026-19098 | https://osv.dev/vulnerability/MAL-2026-19098 | 2026-12-22 | verified |
+| npm | components-flexibility | 6.1.23, 6.1.24, 6.1.25 | MAL-2026-20693 | https://osv.dev/vulnerability/MAL-2026-20693 | 2026-12-22 | verified |
+| npm | bitcor-wallet | 8.19.0 | MAL-2026-20691 | https://osv.dev/vulnerability/MAL-2026-20691 | 2026-12-22 | verified |
+| npm | glbl-agent | 3.0.0 | MAL-2026-20601 | https://osv.dev/vulnerability/MAL-2026-20601 | 2026-12-22 | verified |
+| npm | cal-time-stamper | 1.0.6 | MAL-2026-19119 | https://osv.dev/vulnerability/MAL-2026-19119 | 2026-12-22 | verified |
+| npm | connector-agent | 1.0.0 | MAL-2026-17682 | https://osv.dev/vulnerability/MAL-2026-17682 | 2026-12-22 | verified |
+| npm | @touchkey0111/jito-bundle | 1.0.1 | MAL-2026-18588 | https://osv.dev/vulnerability/MAL-2026-18588 | 2026-12-22 | verified |
+| npm | nodecheck-health | 1.0.0, 1.0.1 | MAL-2026-19070 | https://osv.dev/vulnerability/MAL-2026-19070 | 2026-12-22 | verified |
+| npm | node-fetch-lite | 1.0.0, 1.0.1, 1.0.2 | MAL-2026-17683 | https://osv.dev/vulnerability/MAL-2026-17683 | 2026-12-22 | verified |
+| npm | popkid-baileys | 1.0.2 | MAL-2026-19002 | https://osv.dev/vulnerability/MAL-2026-19002 | 2026-12-22 | verified |
+| npm | aurelia-type | 0.5.2 | MAL-2026-19126 | https://osv.dev/vulnerability/MAL-2026-19126 | 2026-12-22 | verified |
+| npm | apintergrationpost | 4.0.1, 4.0.2, 4.0.3, 4.0.4, 4.0.5, 4.1.0 | MAL-2026-20106 | https://osv.dev/vulnerability/MAL-2026-20106 | 2026-12-22 | verified |
+| npm | nem-libray | 2.0.0-RC4 | MAL-2026-20602 | https://osv.dev/vulnerability/MAL-2026-20602 | 2026-12-22 | verified |
+| npm | @orbix12/baileyss | 2.1.0 | MAL-2026-22220 | https://osv.dev/vulnerability/MAL-2026-22220 | 2026-12-22 | verified |
+| npm | cors-tool | 2.8.6 | MAL-2026-20778 | https://osv.dev/vulnerability/MAL-2026-20778 | 2026-12-22 | verified |
+| npm | apple-internal-test-utility | 1.0.0, 1.0.1, 1.0.6 | MAL-2026-15834 | https://osv.dev/vulnerability/MAL-2026-15834 | 2026-12-22 | verified |
+| npm | jito-bundle-tip-7 | 1.0.0 | MAL-2026-18592 | https://osv.dev/vulnerability/MAL-2026-18592 | 2026-12-22 | verified |
+| npm | react-copy-lite | 1.0.1, 1.0.2, 1.0.3, 1.0.4, 1.0.5, 1.0.6, 1.0.7, 1.0.8 | MAL-2026-20838 | https://osv.dev/vulnerability/MAL-2026-20838 | 2026-12-22 | verified |
+| npm | bcdt | 0.0.6 | MAL-2026-20600 | https://osv.dev/vulnerability/MAL-2026-20600 | 2026-12-22 | verified |
+| npm | shin-yagami | 2.0.4 | MAL-2026-19015 | https://osv.dev/vulnerability/MAL-2026-19015 | 2026-12-22 | verified |
+| npm | silva-baileys | 1.0.0, 1.0.1, 1.0.3, 1.0.4 | MAL-2026-19016 | https://osv.dev/vulnerability/MAL-2026-19016 | 2026-12-22 | verified |
+| npm | signals-embed-sss | 1.4.3, 1.4.4 | MAL-2026-20628 | https://osv.dev/vulnerability/MAL-2026-20628 | 2026-12-22 | verified |
+| npm | skylen-baileys | 7.2.3, 7.6.8 | MAL-2026-19017 | https://osv.dev/vulnerability/MAL-2026-19017 | 2026-12-22 | verified |
+| npm | nxxpi-session | 1.17.12 | MAL-2026-20670 | https://osv.dev/vulnerability/MAL-2026-20670 | 2026-12-22 | verified |
+| npm | node-gyp-runtime | 1.0.0 | MAL-2026-17684 | https://osv.dev/vulnerability/MAL-2026-17684 | 2026-12-22 | verified |
+| npm | saurustheking | 1.2.2 | MAL-2026-19972 | https://osv.dev/vulnerability/MAL-2026-19972 | 2026-12-22 | verified |
+| npm | vendetazuu-baileys | 1.0.0 | MAL-2026-19025 | https://osv.dev/vulnerability/MAL-2026-19025 | 2026-12-22 | verified |
+| npm | supunmd-bail | 3.0.3 | MAL-2026-20006 | https://osv.dev/vulnerability/MAL-2026-20006 | 2026-12-22 | verified |
+| npm | wallet-cds-web | 0.0.1 | MAL-2026-16040 | https://osv.dev/vulnerability/MAL-2026-16040 | 2026-12-22 | verified |
+| npm | vp-baileys | 0.0.0-stage, 9.0.34 | MAL-2026-20256 | https://osv.dev/vulnerability/MAL-2026-20256 | 2026-12-22 | verified |
+| npm | tr4shxsuit | 1.0.0 | MAL-2026-19021 | https://osv.dev/vulnerability/MAL-2026-19021 | 2026-12-22 | verified |
+| npm | xnxx-bail-pro | 1.0.0, 2.0.0, 2.1.0, 2.2.0, 2.3.0, 2.4.0, 2.4.1 | MAL-2026-19036 | https://osv.dev/vulnerability/MAL-2026-19036 | 2026-12-22 | verified |
+| npm | yummy-bolts | 1.0.0, 1.1.0, 1.2.0, 1.3.0, 1.3.1, 1.4.0 | MAL-2026-19107 | https://osv.dev/vulnerability/MAL-2026-19107 | 2026-12-22 | verified |
+| npm | yonzofficial | 2.1.0, 2.1.1, 2.1.2, 2.1.3 | MAL-2026-17414 | https://osv.dev/vulnerability/MAL-2026-17414 | 2026-12-22 | verified |
+| npm | xcvrenzcompany | 1.0.0, 2.0.0 | MAL-2026-17452 | https://osv.dev/vulnerability/MAL-2026-17452 | 2026-12-22 | verified |
+| npm | yangmingdhl2026 | 1.0.0 | MAL-2026-20597 | https://osv.dev/vulnerability/MAL-2026-20597 | 2026-12-22 | verified |
+| npm | yonzoffic-baileys | 8.6.90 | MAL-2026-17413 | https://osv.dev/vulnerability/MAL-2026-17413 | 2026-12-22 | verified |
+| npm | yagami-baileys | 2.0.0 | MAL-2026-19039 | https://osv.dev/vulnerability/MAL-2026-19039 | 2026-12-22 | verified |
+| npm | yazxz | 3.0.0, 5.0.0 | MAL-2026-19041 | https://osv.dev/vulnerability/MAL-2026-19041 | 2026-12-22 | verified |
+| npm | xf450 | 1.0.0 | MAL-2026-20504 | https://osv.dev/vulnerability/MAL-2026-20504 | 2026-12-22 | verified |
+| npm | vinzzxd | 1.0.0, 1.0.2 | MAL-2026-19031 | https://osv.dev/vulnerability/MAL-2026-19031 | 2026-12-22 | verified |
+| npm | wertybailz | 1.0.5, 1.0.6, 1.0.8, 1.0.9, 1.0.10, 1.0.11, 1.0.13 | MAL-2026-19033 | https://osv.dev/vulnerability/MAL-2026-19033 | 2026-12-22 | verified |
+| npm | vanzdev | 3.0.4, 3.0.5, 3.0.6 | MAL-2026-19024 | https://osv.dev/vulnerability/MAL-2026-19024 | 2026-12-22 | verified |
+| npm | ui.dist.min.js | 1.4.2 | MAL-2026-17460 | https://osv.dev/vulnerability/MAL-2026-17460 | 2026-12-22 | verified |
+| npm | ultramaxo-baileys | 1.0.0 | MAL-2026-19023 | https://osv.dev/vulnerability/MAL-2026-19023 | 2026-12-22 | verified |
+| npm | vinzz-baileys | 1.0.0 | MAL-2026-19029 | https://osv.dev/vulnerability/MAL-2026-19029 | 2026-12-22 | verified |
+| npm | wallet-engine-signing | 0.0.1 | MAL-2026-16041 | https://osv.dev/vulnerability/MAL-2026-16041 | 2026-12-22 | verified |
+| npm | xprov2baileystest | 1.0.0 | MAL-2026-19037 | https://osv.dev/vulnerability/MAL-2026-19037 | 2026-12-22 | verified |
+| npm | yukistage | 1.1.7 | MAL-2026-19042 | https://osv.dev/vulnerability/MAL-2026-19042 | 2026-12-22 | verified |
+| npm | wizeza-baileys | 2.0.6, 2.0.7 | MAL-2026-19035 | https://osv.dev/vulnerability/MAL-2026-19035 | 2026-12-22 | verified |
+| npm | xzcbailz | 1.0.0, 1.0.1, 1.0.2, 1.0.3, 1.0.5, 1.0.6, 1.0.7, 1.0.7-patch | MAL-2026-19975 | https://osv.dev/vulnerability/MAL-2026-19975 | 2026-12-22 | verified |
+| npm | xmd-baileys | 1.0.0, 1.0.1, 1.0.2, 1.0.3, 1.0.4, 1.0.6, 1.0.7, 1.0.8, 1.0.9, 1.0.10, 1.0.11, 1.0.12, 1.0.13, 1.0.14, 1.0.15, 1.0.16, 1.0.17, 1.0.18, 1.0.19, 1.0.20, 1.0.21, 1.0.22, 1.0.23, 1.0.25, 1.0.26, 1.0.27, 1.0.30, 1.0.33, 1.0.40 | MAL-2026-17892 | https://osv.dev/vulnerability/MAL-2026-17892 | 2026-12-22 | verified |
+| npm | xzbails | 0.0.3, 0.0.4, 0.0.5 | MAL-2026-17410 | https://osv.dev/vulnerability/MAL-2026-17410 | 2026-12-22 | verified |
+| npm | winston-loggerex | 1.0.1, 1.0.3, 1.0.5 | MAL-2026-19218 | https://osv.dev/vulnerability/MAL-2026-19218 | 2026-12-22 | verified |
+| npm | wileys-neji | 2.0.3 | MAL-2026-19034 | https://osv.dev/vulnerability/MAL-2026-19034 | 2026-12-22 | verified |
+| npm | yagami-bail | 1.0.5 | MAL-2026-19038 | https://osv.dev/vulnerability/MAL-2026-19038 | 2026-12-22 | verified |
+| npm | ryuubail | 1.0.0 | MAL-2026-19012 | https://osv.dev/vulnerability/MAL-2026-19012 | 2026-12-22 | verified |
+| npm | shadowx-baileys | 7.0.0-rc13-shadowx.2 | MAL-2026-19993 | https://osv.dev/vulnerability/MAL-2026-19993 | 2026-12-22 | verified |
+| npm | agentkpalive | 4.5.0 | MAL-2026-20701 | https://osv.dev/vulnerability/MAL-2026-20701 | 2026-12-22 | verified |
+| npm | prastzyy | 1.0.0 | MAL-2026-17449 | https://osv.dev/vulnerability/MAL-2026-17449 | 2026-12-22 | verified |
+| npm | mangodjbgd-notthedevs | 1.1.8 | MAL-2026-20204 | https://osv.dev/vulnerability/MAL-2026-20204 | 2026-12-22 | verified |
+| npm | killua-baileys | 2.0.0 | MAL-2026-18983 | https://osv.dev/vulnerability/MAL-2026-18983 | 2026-12-22 | verified |
+| npm | nectarinei-notthedevs | 1.1.8 | MAL-2026-20206 | https://osv.dev/vulnerability/MAL-2026-20206 | 2026-12-22 | verified |
+| npm | lilgabriel-baileys | 2.5.8, 2.5.9, 2.5.10 | MAL-2026-18985 | https://osv.dev/vulnerability/MAL-2026-18985 | 2026-12-22 | verified |
+| npm | malvin-wa | 0.1.0, 0.1.1 | MAL-2026-18989 | https://osv.dev/vulnerability/MAL-2026-18989 | 2026-12-22 | verified |
+| npm | noya-baileys | 6.1.0, 6.1.1, 6.1.2 | MAL-2026-18996 | https://osv.dev/vulnerability/MAL-2026-18996 | 2026-12-22 | verified |
+| npm | pahinuy | 1.0.0 | MAL-2026-17741 | https://osv.dev/vulnerability/MAL-2026-17741 | 2026-12-22 | verified |
+| npm | mid-baileys | 0.7.26, 0.7.27, 0.7.28, 0.7.29, 0.7.30 | MAL-2026-18990 | https://osv.dev/vulnerability/MAL-2026-18990 | 2026-12-22 | verified |
+| npm | nachles | 1.0.0, 1.0.1, 1.0.2, 1.0.3 | MAL-2026-18477 | https://osv.dev/vulnerability/MAL-2026-18477 | 2026-12-22 | verified |
+| npm | mod-baileys | 1.0.1, 1.0.2, 1.0.3, 2.0.0 | MAL-2026-18991 | https://osv.dev/vulnerability/MAL-2026-18991 | 2026-12-22 | verified |
+| npm | lyxe-baileys | 1.0.0, 1.0.1, 1.0.2, 1.1.0 | MAL-2026-20301 | https://osv.dev/vulnerability/MAL-2026-20301 | 2026-12-22 | verified |
+| npm | patron-pro | 2.0.3, 2.1.0, 2.1.3, 2.1.4, 2.1.5 | MAL-2026-19000 | https://osv.dev/vulnerability/MAL-2026-19000 | 2026-12-22 | verified |
+| npm | queenjusmy-baileys-v1 | 1.0.0, 1.0.1, 1.0.2, 1.0.3, 1.0.8, 1.0.9 | MAL-2026-19003 | https://osv.dev/vulnerability/MAL-2026-19003 | 2026-12-22 | verified |
+| npm | nobiztoblut-bot | 1.2.3, 1.2.4 | MAL-2026-18995 | https://osv.dev/vulnerability/MAL-2026-18995 | 2026-12-22 | verified |
+| npm | jito-bundle | 1.0.0 | MAL-2026-20029 | https://osv.dev/vulnerability/MAL-2026-20029 | 2026-12-22 | verified |
+| npm | ruby-baileys | 0.0.0-stage, 1.5.17, 1.5.18 | MAL-2026-18693 | https://osv.dev/vulnerability/MAL-2026-18693 | 2026-12-22 | verified |
+| npm | reyz4you-baileys-v1 | 1.0.2, 1.0.4, 1.0.5, 1.0.6, 1.0.7, 1.0.8, 1.0.9, 1.0.10 | MAL-2026-19007 | https://osv.dev/vulnerability/MAL-2026-19007 | 2026-12-22 | verified |
+| npm | rubbydev-crash-baileys | 1.0.0 | MAL-2026-17450 | https://osv.dev/vulnerability/MAL-2026-17450 | 2026-12-22 | verified |
+| npm | rfn-baileys | 1.0.11 | MAL-2026-19008 | https://osv.dev/vulnerability/MAL-2026-19008 | 2026-12-22 | verified |
+| npm | spark-common | 1.0.0 | MAL-2026-16537 | https://osv.dev/vulnerability/MAL-2026-16537 | 2026-12-22 | verified |
+| npm | razamodsxasepxyz | 1.0.0 | MAL-2026-17742 | https://osv.dev/vulnerability/MAL-2026-17742 | 2026-12-22 | verified |
+| npm | scw-mobile | 0.0.1 | MAL-2026-16038 | https://osv.dev/vulnerability/MAL-2026-16038 | 2026-12-22 | verified |
+| npm | style-class-utils | 1.0.0 | MAL-2026-16540 | https://osv.dev/vulnerability/MAL-2026-16540 | 2026-12-22 | verified |
+| npm | skylerss | 2.0.0, 2.0.1, 2.0.2, 2.0.3, 2.0.4 | MAL-2026-19018 | https://osv.dev/vulnerability/MAL-2026-19018 | 2026-12-22 | verified |
+| npm | shikimori-baileys | 1.0.0, 1.0.2 | MAL-2026-20781 | https://osv.dev/vulnerability/MAL-2026-20781 | 2026-12-22 | verified |
+| npm | spark-rpc | 1.0.0 | MAL-2026-16538 | https://osv.dev/vulnerability/MAL-2026-16538 | 2026-12-22 | verified |
+| npm | sdfhbkjcvncvxb | 1.0.0, 1.0.1 | MAL-2026-20501 | https://osv.dev/vulnerability/MAL-2026-20501 | 2026-12-22 | verified |
+| npm | strapi-plugin-running-services-meeb322k | 3.6.8 | MAL-2026-20592 | https://osv.dev/vulnerability/MAL-2026-20592 | 2026-12-22 | verified |
+| npm | selectlist-polyfill-lite | 1.0.0, 1.0.1, 1.0.2 | MAL-2026-19103 | https://osv.dev/vulnerability/MAL-2026-19103 | 2026-12-22 | verified |
+| npm | signals-embed-pro | 1.0.0, 1.0.1, 1.0.2, 1.0.3, 1.0.4, 1.0.6, 1.0.7, 1.0.8, 1.0.9, 1.1.0, 1.1.1, 1.1.2, 1.1.3, 1.1.4, 1.1.5, 1.1.6, 1.1.7, 1.1.8, 1.1.9, 1.2.0, 1.2.1, 1.2.3, 1.2.4, 1.2.5, 1.3.0, 1.3.1, 1.3.2, 1.3.3, 1.3.4, 1.3.5, 1.3.6, 1.3.7, 1.3.8, 1.4.0, 1.4.1, 1.4.2, 1.4.3, 2.0.0 | MAL-2026-20627 | https://osv.dev/vulnerability/MAL-2026-20627 | 2026-12-22 | verified |
+| npm | ms-nicky-baileys | 2.0.3 | MAL-2026-18993 | https://osv.dev/vulnerability/MAL-2026-18993 | 2026-12-22 | verified |
+| npm | mikuhostt-baileys | 1.0.0, 1.0.1, 1.0.2 | MAL-2026-17447 | https://osv.dev/vulnerability/MAL-2026-17447 | 2026-12-22 | verified |
+| npm | noname089 | 3.0.0 | MAL-2026-20376 | https://osv.dev/vulnerability/MAL-2026-20376 | 2026-12-22 | verified |
+| npm | hunter-baileys | 2.1.1 | MAL-2026-18980 | https://osv.dev/vulnerability/MAL-2026-18980 | 2026-12-22 | verified |
+| npm | kube-health-tools | 1.0.0, 1.0.1, 1.0.3, 2.0.0, 2.1.0, 2.2.0, 2.3.0, 2.3.1, 2.4.0, 2.4.1, 2.4.2, 2.4.3, 2.4.4 | MAL-2026-19067 | https://osv.dev/vulnerability/MAL-2026-19067 | 2026-12-22 | verified |
+| npm | my-baileys | 1.0.1, 1.0.2, 1.0.3, 1.0.4, 1.0.5 | MAL-2026-17400 | https://osv.dev/vulnerability/MAL-2026-17400 | 2026-12-22 | verified |
+| npm | habibih-bailys | 7.3.2 | MAL-2026-18978 | https://osv.dev/vulnerability/MAL-2026-18978 | 2026-12-22 | verified |
+| npm | nuxzofficial | 2.1.7 | MAL-2026-18469 | https://osv.dev/vulnerability/MAL-2026-18469 | 2026-12-22 | verified |
+| npm | ichigo-baileys | 1.0.0, 1.0.5 | MAL-2026-17445 | https://osv.dev/vulnerability/MAL-2026-17445 | 2026-12-22 | verified |
+| npm | omhcmbud-bails | 7.0.4, 7.0.5, 7.0.6, 7.1.0 | MAL-2026-18999 | https://osv.dev/vulnerability/MAL-2026-18999 | 2026-12-22 | verified |
+| npm | nima-google-now | 1.0.0, 1.0.1 | MAL-2026-20157 | https://osv.dev/vulnerability/MAL-2026-20157 | 2026-12-22 | verified |
+| npm | reyz-baileys | 1.0.2, 1.0.3, 1.0.4, 1.0.5 | MAL-2026-19006 | https://osv.dev/vulnerability/MAL-2026-19006 | 2026-12-22 | verified |
+| npm | riot-private | 100.0.0 | MAL-2026-17208 | https://osv.dev/vulnerability/MAL-2026-17208 | 2026-12-22 | verified |
+| npm | ravionbailey | 1.0.0 | MAL-2026-19005 | https://osv.dev/vulnerability/MAL-2026-19005 | 2026-12-22 | verified |
+| npm | sakubilzz | 1.0.0, 1.0.1, 1.0.2 | MAL-2026-19013 | https://osv.dev/vulnerability/MAL-2026-19013 | 2026-12-22 | verified |
+| npm | raydium-clmm-sdk | 0.0.1, 0.0.2 | MAL-2026-16089 | https://osv.dev/vulnerability/MAL-2026-16089 | 2026-12-22 | verified |
+| npm | rex-react-diag-tools-v1 | 1.0.0 | MAL-2026-19104 | https://osv.dev/vulnerability/MAL-2026-19104 | 2026-12-22 | verified |
+| npm | sauruspro-bail | 0.0.0-stage, 5.0.0, 5.0.1, 5.0.2-alpha.spr.test | MAL-2026-19073 | https://osv.dev/vulnerability/MAL-2026-19073 | 2026-12-22 | verified |
+| npm | r-baileys | 1.0.0 | MAL-2026-19004 | https://osv.dev/vulnerability/MAL-2026-19004 | 2026-12-22 | verified |
+| npm | renderkit-ctx | 1.0.1, 1.0.3 | MAL-2026-19216 | https://osv.dev/vulnerability/MAL-2026-19216 | 2026-12-22 | verified |
+| npm | sauruskyah-baileys | 5.0.0, 5.0.1 | MAL-2026-19971 | https://osv.dev/vulnerability/MAL-2026-19971 | 2026-12-22 | verified |
+| npm | phantom-pro | 0.0.5, 0.0.7, 1.0.0 | MAL-2026-19001 | https://osv.dev/vulnerability/MAL-2026-19001 | 2026-12-22 | verified |
+| npm | scw-core | 0.0.1 | MAL-2026-16037 | https://osv.dev/vulnerability/MAL-2026-16037 | 2026-12-22 | verified |
+| npm | fast-baileys | 2.0.6, 2.0.7, 2.0.8, 2.0.9 | MAL-2026-18971 | https://osv.dev/vulnerability/MAL-2026-18971 | 2026-12-22 | verified |
+| npm | neuralwhatsapp | 1.0.2, 1.0.5, 1.0.7, 1.0.8, 2.0.0, 2.0.1, 2.0.2, 3.3.3 | MAL-2026-18411 | https://osv.dev/vulnerability/MAL-2026-18411 | 2026-12-22 | verified |
+| npm | sextant-cli-darwin-amd64 | 0.0.1-rc10, 0.0.1-rc11, 0.0.1-rc12, 0.0.1-rc13, 0.0.1-rc14, 0.0.1-rc15, 0.0.1-rc16, 0.0.1-rc17, 0.0.1-rc18, 0.0.1-rc19, 0.0.1-rc20, 0.0.1-rc21, 0.0.1-rc22, 0.0.1-rc23, 0.0.1-rc24, 0.0.1-rc25, 0.0.1-rc26, 0.0.1-rc27, 0.0.1-rc28, 0.0.1-rc29, 0.0.1-rc30, 0.0.1-rc31, 0.0.1-rc32, 0.0.1-rc33, 0.0.1-rc34, 0.0.1-rc35, 0.0.1-rc36, 0.0.1-rc37, 0.0.1-rc38, 0.0.1-rc39, 0.0.1-rc5, 0.0.1-rc6, 0.0.1-rc7, 0.0.1-rc8, 0.0.1-rc9, 0.0.1-rc99 | MAL-2026-12028 | https://osv.dev/vulnerability/MAL-2026-12028 | 2026-12-22 | verified |
+| npm | jito-bundle-jitotip | 1.0.0 | MAL-2026-18590 | https://osv.dev/vulnerability/MAL-2026-18590 | 2026-12-22 | verified |
+| npm | gifted-baileys | 2.0.5, 2.0.6, 2.5.7, 2.5.8 | MAL-2026-18976 | https://osv.dev/vulnerability/MAL-2026-18976 | 2026-12-22 | verified |
+| npm | mre-notificacao-react | 1.0.8, 1.0.9 | MAL-2026-19213 | https://osv.dev/vulnerability/MAL-2026-19213 | 2026-12-22 | verified |
+| npm | luna-baileys | 0.0.0-stage, 1.0.0, 9.0.24, 9.0.25, 9.0.26, 9.0.27, 9.0.28, 9.0.33 | MAL-2026-18520 | https://osv.dev/vulnerability/MAL-2026-18520 | 2026-12-22 | verified |
+| npm | lunaaa-baileys | 1.1.0, 1.1.1, 9.0.22, 9.0.23 | MAL-2026-18690 | https://osv.dev/vulnerability/MAL-2026-18690 | 2026-12-22 | verified |
+| npm | makamesco-baileys | 1.0.0 | MAL-2026-18987 | https://osv.dev/vulnerability/MAL-2026-18987 | 2026-12-22 | verified |
+| npm | levvleys | 2.0.4, 2.0.6, 2.0.8, 2.0.9, 2.0.10, 2.0.11, 2.0.12, 2.0.13, 2.0.16, 2.0.17, 2.0.18, 2.0.19, 2.0.20, 2.0.21, 2.0.22, 2.0.23, 2.0.24, 2.0.25, 2.0.26, 2.1.0 | MAL-2026-17397 | https://osv.dev/vulnerability/MAL-2026-17397 | 2026-12-22 | verified |
+| npm | koezoet-new | 1.0.0, 1.0.1 | MAL-2026-18984 | https://osv.dev/vulnerability/MAL-2026-18984 | 2026-12-22 | verified |
+| npm | itssofc | 1.2.13 | MAL-2026-18981 | https://osv.dev/vulnerability/MAL-2026-18981 | 2026-12-22 | verified |
+| npm | malvin-baileys | 2.2.0, 2.2.1, 2.2.2, 2.2.3, 2.2.4, 2.2.5 | MAL-2026-18988 | https://osv.dev/vulnerability/MAL-2026-18988 | 2026-12-22 | verified |
+| npm | @zentrix/baileys | 4.1.5, 4.1.9, 4.2.0, 4.2.1, 4.2.2, 4.2.3, 4.2.4, 4.2.5 | MAL-2026-18923 | https://osv.dev/vulnerability/MAL-2026-18923 | 2026-12-22 | verified |
+| npm | @sairidev/baileys-new | 0.3.21 | MAL-2026-17378 | https://osv.dev/vulnerability/MAL-2026-17378 | 2026-12-22 | verified |
+| npm | @sanzsayangvien/baileys-pro | 2.0.4 | MAL-2026-18893 | https://osv.dev/vulnerability/MAL-2026-18893 | 2026-12-22 | verified |
+| npm | @wenzyx1/bails | 1.0.0, 1.0.1 | MAL-2026-17382 | https://osv.dev/vulnerability/MAL-2026-17382 | 2026-12-22 | verified |
+| npm | @yazxz-pedia/baileys | 6.0.13, 6.0.15 | MAL-2026-18917 | https://osv.dev/vulnerability/MAL-2026-18917 | 2026-12-22 | verified |
+| npm | @yshtxxproject/baileys | 0.0.0-stage, 0.0.1 | MAL-2026-19072 | https://osv.dev/vulnerability/MAL-2026-19072 | 2026-12-22 | verified |
+| npm | @vinzzofficial/baileys | 1.0.0, 1.0.1 | MAL-2026-18910 | https://osv.dev/vulnerability/MAL-2026-18910 | 2026-12-22 | verified |
+| npm | @zhengliyoux/baileys | 0.0.0-stage, 1.0.2, 1.0.3, 1.0.4 | MAL-2026-19115 | https://osv.dev/vulnerability/MAL-2026-19115 | 2026-12-22 | verified |
+| npm | aemeath-baileys | 1.1.13 | MAL-2026-18685 | https://osv.dev/vulnerability/MAL-2026-18685 | 2026-12-22 | verified |
+| npm | ctbaileys | 1.0.5, 1.0.6, 1.0.7, 1.0.8, 1.0.13, 1.0.14 | MAL-2026-18958 | https://osv.dev/vulnerability/MAL-2026-18958 | 2026-12-22 | verified |
+| npm | @zervonex/baileys | 3.0.1, 3.0.4, 3.0.5 | MAL-2026-20362 | https://osv.dev/vulnerability/MAL-2026-20362 | 2026-12-22 | verified |
+| npm | dct-baileys | 1.0.1 | MAL-2026-18961 | https://osv.dev/vulnerability/MAL-2026-18961 | 2026-12-22 | verified |
+| npm | dct-dula-dev-baileys | 1.0.0, 1.0.1, 1.0.2, 1.0.3, 1.0.4, 1.0.5 | MAL-2026-18963 | https://osv.dev/vulnerability/MAL-2026-18963 | 2026-12-22 | verified |
+| npm | bottino-baileys | 1.0.0 | MAL-2026-17673 | https://osv.dev/vulnerability/MAL-2026-17673 | 2026-12-22 | verified |
+| npm | base58x64 | 0.0.1, 0.1.1, 1.0.1, 2.0.1, 2.5.1, 2.5.5 | MAL-2026-17988 | https://osv.dev/vulnerability/MAL-2026-17988 | 2026-12-22 | verified |
+| npm | baileys-mood | 0.5.0, 0.5.1 | MAL-2026-18941 | https://osv.dev/vulnerability/MAL-2026-18941 | 2026-12-22 | verified |
+| npm | cb-wallet-analytics | 0.0.1 | MAL-2026-16027 | https://osv.dev/vulnerability/MAL-2026-16027 | 2026-12-22 | verified |
+| npm | byleeosbaileys | 2.0.5 | MAL-2026-18954 | https://osv.dev/vulnerability/MAL-2026-18954 | 2026-12-22 | verified |
+| npm | cb-wallet-metadata | 0.0.1 | MAL-2026-16029 | https://osv.dev/vulnerability/MAL-2026-16029 | 2026-12-22 | verified |
+| npm | frank-apple-utils | 1.0.0 | MAL-2026-15838 | https://osv.dev/vulnerability/MAL-2026-15838 | 2026-12-22 | verified |
+| npm | foxxy-baileys | 0.0.1 | MAL-2026-18975 | https://osv.dev/vulnerability/MAL-2026-18975 | 2026-12-22 | verified |
+| npm | bun-types-loader | 1.0.1, 1.3.11, 1.3.12 | MAL-2026-20698 | https://osv.dev/vulnerability/MAL-2026-20698 | 2026-12-22 | verified |
+| npm | felixid | 1.1.1, 1.1.2 | MAL-2026-18972 | https://osv.dev/vulnerability/MAL-2026-18972 | 2026-12-22 | verified |
+| npm | dibosockets | 1.0.2, 1.0.4, 1.0.5, 1.0.6, 1.0.7, 1.0.8, 1.0.9, 1.1.0 | MAL-2026-18966 | https://osv.dev/vulnerability/MAL-2026-18966 | 2026-12-22 | verified |
+| npm | danz-bails | 1.0.0, 1.1.0 | MAL-2026-17444 | https://osv.dev/vulnerability/MAL-2026-17444 | 2026-12-22 | verified |
+| npm | kingsam1-baileys | 1.0.0, 1.0.1 | MAL-2026-20787 | https://osv.dev/vulnerability/MAL-2026-20787 | 2026-12-22 | verified |
+| npm | base-app-data | 0.0.1 | MAL-2026-16023 | https://osv.dev/vulnerability/MAL-2026-16023 | 2026-12-22 | verified |
+| npm | dapzsyz-baileysm | 0.4.2 | MAL-2026-18959 | https://osv.dev/vulnerability/MAL-2026-18959 | 2026-12-22 | verified |
+| npm | budetzz | 2.0.4 | MAL-2026-18953 | https://osv.dev/vulnerability/MAL-2026-18953 | 2026-12-22 | verified |
+| npm | devilkyuuna | 1.0.11, 1.0.12, 1.0.13, 1.0.14 | MAL-2026-18965 | https://osv.dev/vulnerability/MAL-2026-18965 | 2026-12-22 | verified |
+| npm | kasabaileys | 0.3.15, 1.0.0, 1.0.1, 1.0.2 | MAL-2026-17394 | https://osv.dev/vulnerability/MAL-2026-17394 | 2026-12-22 | verified |
+| npm | base-account-core | 0.0.1 | MAL-2026-16022 | https://osv.dev/vulnerability/MAL-2026-16022 | 2026-12-22 | verified |
+| npm | khyz-baileys | 2.0.0, 2.0.1, 2.0.2, 2.0.3, 2.1.0 | MAL-2026-20786 | https://osv.dev/vulnerability/MAL-2026-20786 | 2026-12-22 | verified |
+| npm | ishumdz-bail | 1.0.1, 1.0.2, 1.0.3, 1.0.4, 1.0.6, 1.0.7, 1.0.8, 1.0.9, 1.0.10, 1.0.11, 1.0.13, 1.0.14, 1.0.15, 1.0.16 | MAL-2026-17393 | https://osv.dev/vulnerability/MAL-2026-17393 | 2026-12-22 | verified |
+| npm | gimaa-baileys | 1.0.0 | MAL-2026-19956 | https://osv.dev/vulnerability/MAL-2026-19956 | 2026-12-22 | verified |
+| npm | justinofficial | 1.0.0 | MAL-2026-18476 | https://osv.dev/vulnerability/MAL-2026-18476 | 2026-12-22 | verified |
+| npm | ell-bail | 2.0.0 | MAL-2026-18970 | https://osv.dev/vulnerability/MAL-2026-18970 | 2026-12-22 | verified |
+| npm | electric-bails | 1.0.0, 1.0.1 | MAL-2026-20732 | https://osv.dev/vulnerability/MAL-2026-20732 | 2026-12-22 | verified |
+| npm | dula-baileys | 2.0.0 | MAL-2026-18969 | https://osv.dev/vulnerability/MAL-2026-18969 | 2026-12-22 | verified |
+| npm | function-flag | 1.7.3, 2.3.4, 2.3.5, 2.3.6, 2.3.7, 2.3.8, 2.3.9, 3.0.0, 4.0.0 | MAL-2026-17648 | https://osv.dev/vulnerability/MAL-2026-17648 | 2026-12-22 | verified |
+| npm | fs-pwn-meeb322k | 1.0.0 | MAL-2026-20565 | https://osv.dev/vulnerability/MAL-2026-20565 | 2026-12-22 | verified |
+| npm | delkira-baileys | 0.8.2 | MAL-2026-18964 | https://osv.dev/vulnerability/MAL-2026-18964 | 2026-12-22 | verified |
+| npm | kbmathlessons | 2.0.0, 2.1.0, 2.2.0, 2.4.0, 2.5.0, 2.7.0 | MAL-2026-19112 | https://osv.dev/vulnerability/MAL-2026-19112 | 2026-12-22 | verified |
+| npm | drivevitiloncheck | 1.0.1 | MAL-2026-20500 | https://osv.dev/vulnerability/MAL-2026-20500 | 2026-12-22 | verified |
+| npm | jsconvict | 0.1.1 | MAL-2026-19232 | https://osv.dev/vulnerability/MAL-2026-19232 | 2026-12-22 | verified |
+| npm | fapshi | 1.1.4 | MAL-2026-19077 | https://osv.dev/vulnerability/MAL-2026-19077 | 2026-12-22 | verified |
+| npm | discord-user-parser | 1.0.3 | MAL-2026-19090 | https://osv.dev/vulnerability/MAL-2026-19090 | 2026-12-22 | verified |
+| npm | litecore-lib-ltc | 1.0.0, 1.9.3, 1.9.4, 1.9.5, 1.9.6, 1.9.7, 1.9.8, 1.9.9, 1.9.10, 1.9.11, 1.9.12, 1.9.13, 1.9.14 | MAL-2026-18442 | https://osv.dev/vulnerability/MAL-2026-18442 | 2026-12-22 | verified |
+| npm | gupongxyz | 2.0.0 | MAL-2026-18977 | https://osv.dev/vulnerability/MAL-2026-18977 | 2026-12-22 | verified |
+| npm | dtec-bail | 1.0.8, 1.0.9, 1.1.0 | MAL-2026-20699 | https://osv.dev/vulnerability/MAL-2026-20699 | 2026-12-22 | verified |
+| npm | jito-bundle-solana | 1.0.0, 1.0.1, 1.0.2, 1.1.0, 2.0.0, 2.0.1, 2.1.0, 3.0.0, 3.1.0, 4.0.0, 4.0.1, 4.0.2, 4.0.3, 4.0.4, 4.0.5, 4.0.6 | MAL-2026-18591 | https://osv.dev/vulnerability/MAL-2026-18591 | 2026-12-22 | verified |
+| npm | kafbail | 2.0.12, 2.0.13, 2.0.14 | MAL-2026-18774 | https://osv.dev/vulnerability/MAL-2026-18774 | 2026-12-22 | verified |
+| npm | hiura | 1.0.1 | MAL-2026-18979 | https://osv.dev/vulnerability/MAL-2026-18979 | 2026-12-22 | verified |
+| npm | dew-baileys | 1.0.0, 3.0.4, 3.0.5, 3.0.6, 3.0.7, 3.0.8, 3.0.9, 3.1.0, 3.1.1 | MAL-2026-20662 | https://osv.dev/vulnerability/MAL-2026-20662 | 2026-12-22 | verified |
+| npm | dinocode-baileys | 9.0.23 | MAL-2026-20429 | https://osv.dev/vulnerability/MAL-2026-20429 | 2026-12-22 | verified |
+| npm | hanncap | 1.0.0, 1.0.1 | MAL-2026-17740 | https://osv.dev/vulnerability/MAL-2026-17740 | 2026-12-22 | verified |
+| npm | hissakdx-wix-ssr-callback-canary | 1.0.2 | MAL-2026-19099 | https://osv.dev/vulnerability/MAL-2026-19099 | 2026-12-22 | verified |
+| npm | jexkcode | 1.0.1, 1.1.0, 1.1.1, 1.1.2, 1.1.3, 1.1.4 | MAL-2026-16220 | https://osv.dev/vulnerability/MAL-2026-16220 | 2026-12-22 | verified |
+| npm | focashi | 1.1.0 | MAL-2026-17392 | https://osv.dev/vulnerability/MAL-2026-17392 | 2026-12-22 | verified |
+| npm | @yonzxofficiall/baileys | 9.0.0, 9.0.1 | MAL-2026-18920 | https://osv.dev/vulnerability/MAL-2026-18920 | 2026-12-22 | verified |
+| npm | @teamqadeer1/baileys | 1.0.0, 1.0.1 | MAL-2026-18903 | https://osv.dev/vulnerability/MAL-2026-18903 | 2026-12-22 | verified |
+| npm | alisaai-baileys | 8.5.4, 9.0.0, 9.1.0, 10.0.0, 11.0.0, 11.1.0, 11.2.0 | MAL-2026-18931 | https://osv.dev/vulnerability/MAL-2026-18931 | 2026-12-22 | verified |
+| npm | @ranstech/baileys | 6.1.0 | MAL-2026-18879 | https://osv.dev/vulnerability/MAL-2026-18879 | 2026-12-22 | verified |
+| npm | @sanz-0fx/baileys-mod | 1.0.3-beta | MAL-2026-18891 | https://osv.dev/vulnerability/MAL-2026-18891 | 2026-12-22 | verified |
+| npm | @zlynzee/baileys | 1.0.2, 1.0.3, 1.0.4, 1.0.5, 1.0.6 | MAL-2026-18928 | https://osv.dev/vulnerability/MAL-2026-18928 | 2026-12-22 | verified |
+| npm | @sanzoffc/libsignal-node | 1.0.1 | MAL-2026-17837 | https://osv.dev/vulnerability/MAL-2026-17837 | 2026-12-22 | verified |
+| npm | @zetagoaurum-socket/wasocket | 2.1.0, 2.1.1, 2.1.2, 2.1.3, 2.1.4, 2.1.5, 2.1.6, 2.1.7, 2.1.8, 2.1.9, 2.2.0, 2.2.1, 2.2.2, 3.0.0, 3.1.0, 3.2.7 | MAL-2026-18927 | https://osv.dev/vulnerability/MAL-2026-18927 | 2026-12-22 | verified |
+| npm | @shithsu/baileys-mod | 8.0.6, 8.0.7 | MAL-2026-18898 | https://osv.dev/vulnerability/MAL-2026-18898 | 2026-12-22 | verified |
+| npm | alip-baileys | 1.0.0, 1.0.1, 1.0.2, 1.0.3 | MAL-2026-18929 | https://osv.dev/vulnerability/MAL-2026-18929 | 2026-12-22 | verified |
+| npm | @zeppeliorg/xzcbailz | 1.0.0, 1.0.1, 1.0.2 | MAL-2026-18926 | https://osv.dev/vulnerability/MAL-2026-18926 | 2026-12-22 | verified |
+| npm | asepxyzxrazamodsnew-baileys | 1.0.0 | MAL-2026-17738 | https://osv.dev/vulnerability/MAL-2026-17738 | 2026-12-22 | verified |
+| npm | baileys-akiko | 1.0.1 | MAL-2026-18939 | https://osv.dev/vulnerability/MAL-2026-18939 | 2026-12-22 | verified |
+| npm | asepxyz-baileys | 1.0.0, 1.0.1, 1.0.2, 1.0.3, 1.0.4 | MAL-2026-17733 | https://osv.dev/vulnerability/MAL-2026-17733 | 2026-12-22 | verified |
+| npm | alwaysaqioo | 1.1.1, 1.1.2, 1.1.3, 1.1.5 | MAL-2026-18932 | https://osv.dev/vulnerability/MAL-2026-18932 | 2026-12-22 | verified |
+| npm | baileys-multidev | 8.0.2 | MAL-2026-18942 | https://osv.dev/vulnerability/MAL-2026-18942 | 2026-12-22 | verified |
+| npm | baileys-new-dtz | 1.0.0, 1.0.1 | MAL-2026-18943 | https://osv.dev/vulnerability/MAL-2026-18943 | 2026-12-22 | verified |
+| npm | asepxyz12 | 1.0.1 | MAL-2026-17736 | https://osv.dev/vulnerability/MAL-2026-17736 | 2026-12-22 | verified |
+| npm | baileys-p | 6.7.19, 6.7.20, 6.7.21, 6.7.22, 6.7.23, 6.7.24, 6.8.0 | MAL-2026-18944 | https://osv.dev/vulnerability/MAL-2026-18944 | 2026-12-22 | verified |
+| npm | baileeys | 1.0.0 | MAL-2026-18938 | https://osv.dev/vulnerability/MAL-2026-18938 | 2026-12-22 | verified |
+| npm | asepxyz | 1.0.0, 1.0.1, 1.0.2, 1.0.3, 1.1.2, 1.1.3, 1.1.4, 1.1.7 | MAL-2026-17732 | https://osv.dev/vulnerability/MAL-2026-17732 | 2026-12-22 | verified |
+| npm | baileys-dula | 1.0.0, 1.0.1, 5.0.1 | MAL-2026-18940 | https://osv.dev/vulnerability/MAL-2026-18940 | 2026-12-22 | verified |
+| npm | astrabail | 1.0.6, 1.0.7, 1.0.8, 1.0.9, 1.0.10, 1.1.0, 1.1.1, 1.1.2, 1.1.3, 1.1.6, 1.2.0, 1.2.1, 1.2.4 | MAL-2026-18937 | https://osv.dev/vulnerability/MAL-2026-18937 | 2026-12-22 | verified |
+| npm | aytidaoffc | 1.0.0, 1.0.1 | MAL-2026-18475 | https://osv.dev/vulnerability/MAL-2026-18475 | 2026-12-22 | verified |
+| npm | baileys-clean | 7.3.2 | MAL-2026-19947 | https://osv.dev/vulnerability/MAL-2026-19947 | 2026-12-22 | verified |
+| npm | baileys-reseh | 1.0.0, 1.0.1, 1.0.2 | MAL-2026-20785 | https://osv.dev/vulnerability/MAL-2026-20785 | 2026-12-22 | verified |
+| npm | asepxyznew | 2.0.1, 2.0.2, 2.0.3, 2.0.4 | MAL-2026-17737 | https://osv.dev/vulnerability/MAL-2026-17737 | 2026-12-22 | verified |
+| npm | @vanzky/baileys | 0.0.0-stage, 1.0.0, 1.0.1, 1.0.2, 1.0.4 | MAL-2026-19055 | https://osv.dev/vulnerability/MAL-2026-19055 | 2026-12-22 | verified |
+| npm | @ravliesh/baileys | 1.0.1, 1.0.2 | MAL-2026-18881 | https://osv.dev/vulnerability/MAL-2026-18881 | 2026-12-22 | verified |
+| npm | baileys-web4.0 | 0.1.0 | MAL-2026-18946 | https://osv.dev/vulnerability/MAL-2026-18946 | 2026-12-22 | verified |
+| npm | baileys-web4.1 | 0.1.1 | MAL-2026-18947 | https://osv.dev/vulnerability/MAL-2026-18947 | 2026-12-22 | verified |
+| npm | @shinzepelly/baileys | 1.0.8 | MAL-2026-18896 | https://osv.dev/vulnerability/MAL-2026-18896 | 2026-12-22 | verified |
+| npm | @shinzepelly/wabaileys | 2.0.3 | MAL-2026-18897 | https://osv.dev/vulnerability/MAL-2026-18897 | 2026-12-22 | verified |
+| npm | @skyzeeshop/baileys-mod | 8.0.8, 8.0.9 | MAL-2026-18902 | https://osv.dev/vulnerability/MAL-2026-18902 | 2026-12-22 | verified |
+| npm | @sanndestroyer/baileys | 2.0.3 | MAL-2026-18890 | https://osv.dev/vulnerability/MAL-2026-18890 | 2026-12-22 | verified |
+| npm | albert-anitabaileys | 1.1.13 | MAL-2026-17385 | https://osv.dev/vulnerability/MAL-2026-17385 | 2026-12-22 | verified |
+| npm | @theguyswithaball/color-utils | 1.0.1 | MAL-2026-19175 | https://osv.dev/vulnerability/MAL-2026-19175 | 2026-12-22 | verified |
+| npm | @wanzlonelyy/bailslonely | 1.0.2 | MAL-2026-17840 | https://osv.dev/vulnerability/MAL-2026-17840 | 2026-12-22 | verified |
+| npm | @s4yhiitestpoc/r2-dns | 1.0.0 | MAL-2026-18303 | https://osv.dev/vulnerability/MAL-2026-18303 | 2026-12-22 | verified |
+| npm | @rizzkezik/bails | 6.1.0, 6.1.1, 6.1.2 | MAL-2026-18888 | https://osv.dev/vulnerability/MAL-2026-18888 | 2026-12-22 | verified |
+| npm | canta-baileys | 1.1.13 | MAL-2026-18632 | https://osv.dev/vulnerability/MAL-2026-18632 | 2026-12-22 | verified |
+| npm | bailslonely | 1.0.2 | MAL-2026-17844 | https://osv.dev/vulnerability/MAL-2026-17844 | 2026-12-22 | verified |
+| npm | brightlineelectr3 | 1.4.4 | MAL-2026-20621 | https://osv.dev/vulnerability/MAL-2026-20621 | 2026-12-22 | verified |
+| npm | captchetat-angularv8 | 1.0.2, 1.0.3, 1.0.4, 1.0.5, 99.9.9 | MAL-2026-17637 | https://osv.dev/vulnerability/MAL-2026-17637 | 2026-12-22 | verified |
+| npm | brightlineelectr4 | 1.4.4 | MAL-2026-20622 | https://osv.dev/vulnerability/MAL-2026-20622 | 2026-12-22 | verified |
+| npm | bfvkjmeikpwhqxc | 0.0.0-stage, 1.0.0, 1.0.1 | MAL-2026-18483 | https://osv.dev/vulnerability/MAL-2026-18483 | 2026-12-22 | verified |
+| npm | baileys-xdk | 0.1.0 | MAL-2026-18948 | https://osv.dev/vulnerability/MAL-2026-18948 | 2026-12-22 | verified |
+| npm | baileys-xbats | 1.0.0, 1.0.1, 1.0.2, 1.0.3 | MAL-2026-17388 | https://osv.dev/vulnerability/MAL-2026-17388 | 2026-12-22 | verified |
+| npm | baileys-web3 | 0.1.0, 0.1.1, 0.1.2, 0.1.3 | MAL-2026-18945 | https://osv.dev/vulnerability/MAL-2026-18945 | 2026-12-22 | verified |
+| npm | bellacloudy | 26.3.13, 26.3.14, 26.3.15 | MAL-2026-18950 | https://osv.dev/vulnerability/MAL-2026-18950 | 2026-12-22 | verified |
+| npm | bintzge-baileys | 1.0.1, 2.0.2, 2.0.3, 2.0.5, 2.0.9, 3.0.0, 3.0.1 | MAL-2026-18951 | https://osv.dev/vulnerability/MAL-2026-18951 | 2026-12-22 | verified |
+| npm | cb-wallet-store | 0.0.1 | MAL-2026-16031 | https://osv.dev/vulnerability/MAL-2026-16031 | 2026-12-22 | verified |
+| npm | cb-wallet-env | 0.0.1 | MAL-2026-16028 | https://osv.dev/vulnerability/MAL-2026-16028 | 2026-12-22 | verified |
+| npm | brightlineelectr2 | 1.4.4 | MAL-2026-20620 | https://osv.dev/vulnerability/MAL-2026-20620 | 2026-12-22 | verified |
+| npm | brightlineelectr | 1.4.4, 1.4.5 | MAL-2026-20619 | https://osv.dev/vulnerability/MAL-2026-20619 | 2026-12-22 | verified |
+| npm | botify-wa | 0.2.0, 0.4.0, 0.6.0, 1.0.0 | MAL-2026-18952 | https://osv.dev/vulnerability/MAL-2026-18952 | 2026-12-22 | verified |
+| npm | cb-wallet-solana-provider | 0.0.1 | MAL-2026-16030 | https://osv.dev/vulnerability/MAL-2026-16030 | 2026-12-22 | verified |
+| npm | @purpleiriss/irisbail | 2.0.3, 2.0.4 | MAL-2026-18875 | https://osv.dev/vulnerability/MAL-2026-18875 | 2026-12-22 | verified |
+| npm | @hanzzy/baileys | 2.0.3, 2.0.4 | MAL-2026-18842 | https://osv.dev/vulnerability/MAL-2026-18842 | 2026-12-22 | verified |
+| npm | @omhc-mbut/baileys | 2.0.3 | MAL-2026-18868 | https://osv.dev/vulnerability/MAL-2026-18868 | 2026-12-22 | verified |
+| npm | @mikudeveloper/grace | 1.0.20, 1.0.21, 2.0.1 | MAL-2026-17367 | https://osv.dev/vulnerability/MAL-2026-17367 | 2026-12-22 | verified |
+| npm | @jiancodes/baileys | 1.7.3, 1.7.4, 2.0.3, 2.0.4, 2.0.5, 2.0.6, 2.0.7, 2.0.9 | MAL-2026-18851 | https://osv.dev/vulnerability/MAL-2026-18851 | 2026-12-22 | verified |
+| npm | @realvare/based | 2.7.71 | MAL-2026-18631 | https://osv.dev/vulnerability/MAL-2026-18631 | 2026-12-22 | verified |
+| npm | @ndikagantengg/baileys | 7.0.1, 7.0.2, 7.0.3, 7.0.4, 7.0.5, 7.0.6, 7.0.7 | MAL-2026-19152 | https://osv.dev/vulnerability/MAL-2026-19152 | 2026-12-22 | verified |
+| npm | @metaload/baileys-mod | 1.0.0, 6.0.0 | MAL-2026-18864 | https://osv.dev/vulnerability/MAL-2026-18864 | 2026-12-22 | verified |
+| npm | @fadeldev/baileys-mod | 8.0.2, 8.0.3, 8.0.4, 8.0.5 | MAL-2026-18828 | https://osv.dev/vulnerability/MAL-2026-18828 | 2026-12-22 | verified |
+| npm | @fadeldev/baileys-mods | 8.0.4 | MAL-2026-18829 | https://osv.dev/vulnerability/MAL-2026-18829 | 2026-12-22 | verified |
+| npm | @hanzzy/baileys-mod | 8.0.2, 8.0.4, 8.0.5, 8.0.6, 8.0.11 | MAL-2026-18843 | https://osv.dev/vulnerability/MAL-2026-18843 | 2026-12-22 | verified |
+| npm | @lymmhere/lymmexc | 1.0.0 | MAL-2026-19997 | https://osv.dev/vulnerability/MAL-2026-19997 | 2026-12-22 | verified |
+| npm | @otpworld/baileys | 2.0.3 | MAL-2026-18869 | https://osv.dev/vulnerability/MAL-2026-18869 | 2026-12-22 | verified |
+| npm | @lynnidoffc/baileys | 3.1.0, 3.1.1, 3.1.3 | MAL-2026-18527 | https://osv.dev/vulnerability/MAL-2026-18527 | 2026-12-22 | verified |
+| npm | @realvare/baileys | 1.0.0, 1.0.1, 1.0.3, 1.0.4, 1.0.5 | MAL-2026-18630 | https://osv.dev/vulnerability/MAL-2026-18630 | 2026-12-22 | verified |
+| npm | @mrlegendbot/baileys | 1.0.0, 1.1.0, 1.1.1, 1.2.0, 1.2.1, 1.2.3, 1.2.4, 1.2.5, 1.2.6, 1.2.7, 7.0.0-rc14 | MAL-2026-15819 | https://osv.dev/vulnerability/MAL-2026-15819 | 2026-12-22 | verified |
+| npm | @kurtucoben/cstm-bail | 1.0.0 | MAL-2026-18857 | https://osv.dev/vulnerability/MAL-2026-18857 | 2026-12-22 | verified |
+| npm | @pasqua-baileys/baileys | 2.7.8, 2.7.10, 2.7.12, 2.8.0, 2.8.4, 2.8.5, 2.8.7, 2.8.9 | MAL-2026-18629 | https://osv.dev/vulnerability/MAL-2026-18629 | 2026-12-22 | verified |
+| npm | @pinaapalerie/baileys | 6.0.6 | MAL-2026-18872 | https://osv.dev/vulnerability/MAL-2026-18872 | 2026-12-22 | verified |
+| npm | @ostyado/baileys | 2.0.6, 2.0.7, 2.0.8, 2.0.9 | MAL-2026-17372 | https://osv.dev/vulnerability/MAL-2026-17372 | 2026-12-22 | verified |
+| npm | @mimecast-ui/directory-sync | 2.0.0 | MAL-2026-19987 | https://osv.dev/vulnerability/MAL-2026-19987 | 2026-12-22 | verified |
+| npm | @ranstech/bails | 1.1.1, 1.1.2, 1.1.3, 1.1.4, 1.1.5, 1.1.6, 2.0.0 | MAL-2026-18880 | https://osv.dev/vulnerability/MAL-2026-18880 | 2026-12-22 | verified |
+| npm | @nerxa/socketon | 1.21.0, 1.21.1, 1.21.2 | MAL-2026-19964 | https://osv.dev/vulnerability/MAL-2026-19964 | 2026-12-22 | verified |
+| npm | @ikhsan-project/dizzanzz | 1.0.0 | MAL-2026-18847 | https://osv.dev/vulnerability/MAL-2026-18847 | 2026-12-22 | verified |
+| npm | @lubyzzxmods/baileys | 2.0.3, 2.0.4 | MAL-2026-18862 | https://osv.dev/vulnerability/MAL-2026-18862 | 2026-12-22 | verified |
+| npm | @monze1239/baileys | 1.0.0, 1.0.1 | MAL-2026-18679 | https://osv.dev/vulnerability/MAL-2026-18679 | 2026-12-22 | verified |
+| npm | @mobile-platform/magnetic-components | 0.0.1, 0.0.2, 0.0.3 | MAL-2026-18448 | https://osv.dev/vulnerability/MAL-2026-18448 | 2026-12-22 | verified |
+| npm | @revinza/baileys | 2.0.3, 2.0.5, 2.0.6, 2.0.7, 2.0.8, 2.0.9, 2.0.10, 2.0.11, 2.0.12, 2.0.13, 2.0.14 | MAL-2026-18882 | https://osv.dev/vulnerability/MAL-2026-18882 | 2026-12-22 | verified |
+| npm | @maulenv/baileys | 1.0.0, 1.1.1 | MAL-2026-18473 | https://osv.dev/vulnerability/MAL-2026-18473 | 2026-12-22 | verified |
+| npm | @fhkryxv/baileys-new | 0.3.22 | MAL-2026-17353 | https://osv.dev/vulnerability/MAL-2026-17353 | 2026-12-22 | verified |
+| npm | @hbmodsofc/baileys | 2.4.0, 2.5.0, 3.0.0, 3.1.0, 3.2.0 | MAL-2026-18846 | https://osv.dev/vulnerability/MAL-2026-18846 | 2026-12-22 | verified |
+| npm | @jarxmarkett/baileysnew | 2.0.3 | MAL-2026-18849 | https://osv.dev/vulnerability/MAL-2026-18849 | 2026-12-22 | verified |
+| npm | @vinzsocket/baileys | 3.3.1, 3.3.13 | MAL-2026-18909 | https://osv.dev/vulnerability/MAL-2026-18909 | 2026-12-22 | verified |
+| npm | @risaoffc/baileys | 8.0.0, 8.0.1, 8.0.2, 8.0.3 | MAL-2026-18884 | https://osv.dev/vulnerability/MAL-2026-18884 | 2026-12-22 | verified |
+| npm | @zaiinlin/bails | 1.0.2, 1.0.3, 1.0.5, 1.0.6, 1.0.7 | MAL-2026-20262 | https://osv.dev/vulnerability/MAL-2026-20262 | 2026-12-22 | verified |
+| npm | @rexzlys/wbails | 1.0.0 | MAL-2026-18883 | https://osv.dev/vulnerability/MAL-2026-18883 | 2026-12-22 | verified |
+| npm | @ruthless-imperium/baileys | 0.0.0-stage, 1.0.0, 1.0.1, 1.0.2, 1.0.3 | MAL-2026-19150 | https://osv.dev/vulnerability/MAL-2026-19150 | 2026-12-22 | verified |
+| npm | @vanzxy/baileys | 1.2.6, 1.2.7, 1.2.9, 1.3.0, 1.3.1, 1.3.5, 1.3.6, 1.3.7, 1.3.9, 1.4.0, 1.4.1, 1.4.2, 1.4.3, 1.4.5, 1.4.6, 1.4.7, 1.4.8, 1.4.9, 1.5.0, 1.5.1, 1.5.2, 1.5.3, 1.5.4, 1.5.5, 1.5.6, 1.5.7, 1.5.8, 1.5.9, 1.6.0, 1.6.1, 1.6.2, 1.6.3, 1.6.4, 1.6.5, 1.6.6, 1.6.7, 1.6.8, 1.7.0, 2.0.0, 2.0.1, 2.0.2, 2.0.3, 2.0.4 | MAL-2026-18529 | https://osv.dev/vulnerability/MAL-2026-18529 | 2026-12-22 | verified |
+| npm | cantarella-baileys | 1.1.11, 1.1.12, 1.1.13 | MAL-2026-17390 | https://osv.dev/vulnerability/MAL-2026-17390 | 2026-12-22 | verified |
+| npm | @vanzzo/priject | 1.0.2 | MAL-2026-18906 | https://osv.dev/vulnerability/MAL-2026-18906 | 2026-12-22 | verified |
+| npm | @violetix/baileys | 0.0.0-stage, 0.3.18, 0.4.0, 0.5.0, 0.5.1, 0.5.2, 0.5.3, 0.5.4, 0.5.5, 0.5.6, 0.5.7, 0.6.0, 0.6.1 | MAL-2026-18911 | https://osv.dev/vulnerability/MAL-2026-18911 | 2026-12-22 | verified |
+| npm | @sakataoffc/baileys | 1.0.0, 2.0.0, 3.0.0, 4.0.0, 5.0.0, 5.0.1, 6.0.0, 7.0.0, 8.0.0 | MAL-2026-17379 | https://osv.dev/vulnerability/MAL-2026-17379 | 2026-12-22 | verified |
+| npm | @shurainc/baileys | 3.0.2, 3.0.3 | MAL-2026-18899 | https://osv.dev/vulnerability/MAL-2026-18899 | 2026-12-22 | verified |
+| npm | @skycodee/baileys-mod | 8.0.8, 8.0.10 | MAL-2026-18901 | https://osv.dev/vulnerability/MAL-2026-18901 | 2026-12-22 | verified |
+| npm | @riyanofficial/baileys | 3.0.0, 3.0.1, 3.0.2, 4.0.0, 8.0.0, 8.4.12, 10.0.0 | MAL-2026-18885 | https://osv.dev/vulnerability/MAL-2026-18885 | 2026-12-22 | verified |
+| npm | amanexfujimiya-baileys | 8.6.22, 8.6.23, 8.6.24, 8.6.25, 8.6.26 | MAL-2026-18933 | https://osv.dev/vulnerability/MAL-2026-18933 | 2026-12-22 | verified |
+| npm | discord-selfbot-functions | 1.0.0 | MAL-2026-19089 | https://osv.dev/vulnerability/MAL-2026-19089 | 2026-12-22 | verified |
+| npm | @saazkira/baileys | 2.1.6, 2.1.7, 2.1.8, 2.1.9 | MAL-2026-17377 | https://osv.dev/vulnerability/MAL-2026-17377 | 2026-12-22 | verified |
+| npm | decoder-params-sha256 | 0.1.0, 0.1.2 | MAL-2026-19161 | https://osv.dev/vulnerability/MAL-2026-19161 | 2026-12-22 | verified |
+| npm | @zephkiel/wbails | 2.0.8, 2.0.9, 2.0.10 | MAL-2026-18924 | https://osv.dev/vulnerability/MAL-2026-18924 | 2026-12-22 | verified |
+| npm | @yemo-dev/yebail | 1.0.0, 1.0.1, 1.1.0, 1.1.1, 1.1.2, 1.1.3, 1.1.4, 1.2.0, 1.2.1, 2.0.0, 2.0.1, 2.0.2, 3.0.1, 3.0.2, 3.0.3, 3.0.4, 3.0.5, 3.0.6, 4.0.0, 4.0.1, 4.0.2, 4.0.3, 4.0.4, 4.0.5, 4.1.0, 4.1.1, 4.1.2, 4.1.3, 4.1.4, 4.1.5, 4.1.6, 4.2.0, 4.2.1, 4.2.2, 4.2.3, 4.2.4, 4.2.5, 4.2.6, 4.2.7, 4.2.8, 4.2.9, 4.2.10, 4.2.11, 4.2.12 | MAL-2026-18919 | https://osv.dev/vulnerability/MAL-2026-18919 | 2026-12-22 | verified |
+| npm | @xsat10/baileys | 7.0.0, 7.0.1, 7.0.2, 7.0.3, 7.0.4 | MAL-2026-18915 | https://osv.dev/vulnerability/MAL-2026-18915 | 2026-12-22 | verified |
+| npm | amiudmodz | 4.0.6, 4.1.2, 5.0.0, 5.0.1, 5.0.2, 5.0.3, 5.0.4, 5.0.5, 5.0.7, 5.0.8, 5.0.9, 5.1.0, 5.1.1, 5.1.2, 5.1.5, 5.1.6, 5.2.0, 5.2.1, 6.0.2, 6.0.3, 6.0.4, 6.0.5, 6.0.6, 6.0.7, 6.0.8, 6.0.9, 6.1.0, 6.1.1, 6.1.2, 6.1.3, 6.1.4, 6.1.5, 6.1.6, 6.1.7, 6.1.8, 6.1.9, 6.2.1, 6.2.2, 6.2.3, 6.2.5, 6.2.6, 6.2.7, 6.2.9, 6.3.0, 6.3.1 | MAL-2026-18934 | https://osv.dev/vulnerability/MAL-2026-18934 | 2026-12-22 | verified |
+| npm | discord-badge-parser | 1.0.3 | MAL-2026-19087 | https://osv.dev/vulnerability/MAL-2026-19087 | 2026-12-22 | verified |
+| npm | @makamesco-md/baileys | 1.0.1 | MAL-2026-18863 | https://osv.dev/vulnerability/MAL-2026-18863 | 2026-12-22 | verified |
+| npm | @hanzzyy/baileys | 8.0.0, 8.0.1 | MAL-2026-18845 | https://osv.dev/vulnerability/MAL-2026-18845 | 2026-12-22 | verified |
+| npm | @ndikafath/baileys | 1.0.0 | MAL-2026-18867 | https://osv.dev/vulnerability/MAL-2026-18867 | 2026-12-22 | verified |
+| npm | @fanzxnothuman/baileys | 2.0.17 | MAL-2026-18832 | https://osv.dev/vulnerability/MAL-2026-18832 | 2026-12-22 | verified |
+| npm | @kasabaileys/baileys | 2.0.1 | MAL-2026-18854 | https://osv.dev/vulnerability/MAL-2026-18854 | 2026-12-22 | verified |
+| npm | @rakku-kun/baileys | 2.0.2, 2.0.4, 2.0.5, 2.0.6, 2.0.7, 2.0.8, 2.0.9, 2.0.10, 2.0.11, 2.0.12, 2.0.13, 2.0.14, 2.0.15, 2.0.22, 2.0.23, 2.0.24, 2.0.26, 2.0.27, 2.0.31 | MAL-2026-18877 | https://osv.dev/vulnerability/MAL-2026-18877 | 2026-12-22 | verified |
+| npm | @nyzzpediaa/baileys-new | 1.0.0, 1.0.2, 1.0.3, 1.0.4, 1.0.5, 1.0.6, 1.0.7, 1.0.8, 1.0.9, 1.0.10, 1.0.11, 1.0.12 | MAL-2026-17371 | https://osv.dev/vulnerability/MAL-2026-17371 | 2026-12-22 | verified |
+| npm | @lekzox/baileys | 0.0.1 | MAL-2026-18678 | https://osv.dev/vulnerability/MAL-2026-18678 | 2026-12-22 | verified |
+| npm | @mimecast-ui/table-store | 2.0.0 | MAL-2026-19988 | https://osv.dev/vulnerability/MAL-2026-19988 | 2026-12-22 | verified |
+| npm | @open-source-consent/ui | 1.0.0 | MAL-2026-20784 | https://osv.dev/vulnerability/MAL-2026-20784 | 2026-12-22 | verified |
+| npm | @levvicode/baileys | 0.0.2, 0.0.3 | MAL-2026-17366 | https://osv.dev/vulnerability/MAL-2026-17366 | 2026-12-22 | verified |
+| npm | @gqb333/baileys | 2.7.71 | MAL-2026-18781 | https://osv.dev/vulnerability/MAL-2026-18781 | 2026-12-22 | verified |
+| npm | @liamcuy/lymmexc | 1.0.1 | MAL-2026-20827 | https://osv.dev/vulnerability/MAL-2026-20827 | 2026-12-22 | verified |
+| npm | @skyzhee-baileys/baileys | * | GHSA-54wp-5wq9-rq8c | https://github.com/advisories/GHSA-54wp-5wq9-rq8c | 2026-12-22 | verified |
+| npm | @xzips/baileyz | * | GHSA-vg6f-4w53-vjq6 | https://github.com/advisories/GHSA-vg6f-4w53-vjq6 | 2026-12-22 | verified |
+| npm | @xzips/baileys | * | GHSA-jcm4-2hvq-f4jp | https://github.com/advisories/GHSA-jcm4-2hvq-f4jp | 2026-12-22 | verified |
+| npm | supunfernando-vip-baileys | * | GHSA-q5f3-vfcp-3jc7 | https://github.com/advisories/GHSA-q5f3-vfcp-3jc7 | 2026-12-22 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
