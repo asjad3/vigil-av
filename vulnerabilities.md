@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-22T17:54:12Z -->
+<!-- vigil:updated=2026-12-22T23:45:16Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -2033,6 +2033,73 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | upshift-sdk | 8.20.1 | MAL-2026-19995 | https://osv.dev/vulnerability/MAL-2026-19995 | 2026-12-22 | verified |
 | npm | arslanmd-baileys | * | GHSA-842v-4vjp-h8gp | https://github.com/advisories/GHSA-842v-4vjp-h8gp | 2026-12-22 | verified |
 | npm | @lexzytechasia/baileys | * | GHSA-4ccm-9m53-2cp9 | https://github.com/advisories/GHSA-4ccm-9m53-2cp9 | 2026-12-22 | verified |
+| npm | rmraf | 0.1.0 | MAL-2026-20167 | https://osv.dev/vulnerability/MAL-2026-20167 | 2026-12-22 | verified |
+| npm | warpcast | 1.0.0 | MAL-2026-20086 | https://osv.dev/vulnerability/MAL-2026-20086 | 2026-12-22 | verified |
+| npm | termchalk | 2.2.0 | MAL-2026-19114 | https://osv.dev/vulnerability/MAL-2026-19114 | 2026-12-22 | verified |
+| npm | mrnima-openai-chatgpt-bot | 0.0.3 | MAL-2026-20155 | https://osv.dev/vulnerability/MAL-2026-20155 | 2026-12-22 | verified |
+| npm | ios-news | 1.0.1 | MAL-2026-20151 | https://osv.dev/vulnerability/MAL-2026-20151 | 2026-12-22 | verified |
+| npm | @modelcontextprotcol/cleint | * | MAL-2026-22232 | https://osv.dev/vulnerability/MAL-2026-22232 | 2026-12-22 | verified |
+| npm | @modelcontextprotcol/util11 | * | MAL-2026-22241 | https://osv.dev/vulnerability/MAL-2026-22241 | 2026-12-22 | verified |
+| npm | @modelcontextprotcol/sever | * | MAL-2026-22238 | https://osv.dev/vulnerability/MAL-2026-22238 | 2026-12-22 | verified |
+| npm | chrome-devtools-mp | * | MAL-2026-22258 | https://osv.dev/vulnerability/MAL-2026-22258 | 2026-12-22 | verified |
+| npm | @modelcontextprotcol/util8 | * | MAL-2026-22255 | https://osv.dev/vulnerability/MAL-2026-22255 | 2026-12-22 | verified |
+| npm | @modelcontextprotcol/util10 | * | MAL-2026-22240 | https://osv.dev/vulnerability/MAL-2026-22240 | 2026-12-22 | verified |
+| npm | @modelcontextprotcol/ext-app | * | MAL-2026-22235 | https://osv.dev/vulnerability/MAL-2026-22235 | 2026-12-22 | verified |
+| npm | @modelcontextprotcol/util4 | * | MAL-2026-22251 | https://osv.dev/vulnerability/MAL-2026-22251 | 2026-12-22 | verified |
+| npm | hrome-devtools-mcp | * | MAL-2026-22263 | https://osv.dev/vulnerability/MAL-2026-22263 | 2026-12-22 | verified |
+| npm | @modelcontextprotcol/util1 | * | MAL-2026-22239 | https://osv.dev/vulnerability/MAL-2026-22239 | 2026-12-22 | verified |
+| npm | @modelcontextprotcol/cor | * | MAL-2026-22234 | https://osv.dev/vulnerability/MAL-2026-22234 | 2026-12-22 | verified |
+| npm | @modelcontextprotcol/util5 | * | MAL-2026-22252 | https://osv.dev/vulnerability/MAL-2026-22252 | 2026-12-22 | verified |
+| npm | @modelcontextprotcol/util9 | * | MAL-2026-22256 | https://osv.dev/vulnerability/MAL-2026-22256 | 2026-12-22 | verified |
+| npm | @modelcontextprotcol/util14 | * | MAL-2026-22244 | https://osv.dev/vulnerability/MAL-2026-22244 | 2026-12-22 | verified |
+| npm | @modelcontextprotcol/util12 | * | MAL-2026-22242 | https://osv.dev/vulnerability/MAL-2026-22242 | 2026-12-22 | verified |
+| npm | @modelcontextprotcol/util6 | * | MAL-2026-22253 | https://osv.dev/vulnerability/MAL-2026-22253 | 2026-12-22 | verified |
+| npm | chrrome-devtools-mcp | * | MAL-2026-22261 | https://osv.dev/vulnerability/MAL-2026-22261 | 2026-12-22 | verified |
+| npm | @modelcontextprotcol/clien | * | MAL-2026-22233 | https://osv.dev/vulnerability/MAL-2026-22233 | 2026-12-22 | verified |
+| npm | @modelcontextprotcol/util15 | * | MAL-2026-22245 | https://osv.dev/vulnerability/MAL-2026-22245 | 2026-12-22 | verified |
+| npm | @modelcontextprotcol/util16 | * | MAL-2026-22246 | https://osv.dev/vulnerability/MAL-2026-22246 | 2026-12-22 | verified |
+| npm | chroe-devtools-mcp | * | MAL-2026-22257 | https://osv.dev/vulnerability/MAL-2026-22257 | 2026-12-22 | verified |
+| npm | @modelcontextprotcol/util3 | * | MAL-2026-22250 | https://osv.dev/vulnerability/MAL-2026-22250 | 2026-12-22 | verified |
+| npm | chrome-devtoosl-mcp | * | MAL-2026-22259 | https://osv.dev/vulnerability/MAL-2026-22259 | 2026-12-22 | verified |
+| npm | @modelcontextprotcol/serve | * | MAL-2026-22237 | https://osv.dev/vulnerability/MAL-2026-22237 | 2026-12-22 | verified |
+| npm | mpc-handler | * | MAL-2026-22264 | https://osv.dev/vulnerability/MAL-2026-22264 | 2026-12-22 | verified |
+| npm | @modelcontextprotcol/util18 | * | MAL-2026-22248 | https://osv.dev/vulnerability/MAL-2026-22248 | 2026-12-22 | verified |
+| npm | simple-timer-util | * | MAL-2026-22266 | https://osv.dev/vulnerability/MAL-2026-22266 | 2026-12-22 | verified |
+| npm | mpc-remote | * | MAL-2026-22265 | https://osv.dev/vulnerability/MAL-2026-22265 | 2026-12-22 | verified |
+| npm | @modelcontextprotcol/util13 | * | MAL-2026-22243 | https://osv.dev/vulnerability/MAL-2026-22243 | 2026-12-22 | verified |
+| npm | @modelcontextprotcol/nod | * | MAL-2026-22236 | https://osv.dev/vulnerability/MAL-2026-22236 | 2026-12-22 | verified |
+| npm | tiny-json-format | * | MAL-2026-22267 | https://osv.dev/vulnerability/MAL-2026-22267 | 2026-12-22 | verified |
+| npm | @modelcontextprotcol/util17 | * | MAL-2026-22247 | https://osv.dev/vulnerability/MAL-2026-22247 | 2026-12-22 | verified |
+| npm | chrome-dvtools-mcp | * | MAL-2026-22260 | https://osv.dev/vulnerability/MAL-2026-22260 | 2026-12-22 | verified |
+| npm | @modelcontextprotcol/util7 | * | MAL-2026-22254 | https://osv.dev/vulnerability/MAL-2026-22254 | 2026-12-22 | verified |
+| npm | @modelcontextprotcol/util2 | * | MAL-2026-22249 | https://osv.dev/vulnerability/MAL-2026-22249 | 2026-12-22 | verified |
+| npm | dsh-native-uia | 0.10.4, 0.10.5, 0.10.6 | MAL-2026-22262 | https://osv.dev/vulnerability/MAL-2026-22262 | 2026-12-22 | verified |
+| npm | @okki-aireach/aireach-cli-darwin-arm64 | * | MAL-2026-22271 | https://osv.dev/vulnerability/MAL-2026-22271 | 2026-12-22 | verified |
+| npm | @okki-aireach/aireach-cli-mac-x64 | * | MAL-2026-22276 | https://osv.dev/vulnerability/MAL-2026-22276 | 2026-12-22 | verified |
+| npm | @okki-global/okki-go | * | MAL-2026-22282 | https://osv.dev/vulnerability/MAL-2026-22282 | 2026-12-22 | verified |
+| npm | @okki-global/okki-claw | * | MAL-2026-22281 | https://osv.dev/vulnerability/MAL-2026-22281 | 2026-12-22 | verified |
+| npm | @okki-aireach/aireach-cli-darwin-x64 | * | MAL-2026-22272 | https://osv.dev/vulnerability/MAL-2026-22272 | 2026-12-22 | verified |
+| npm | @okkishops/aireach-cli | * | MAL-2026-22284 | https://osv.dev/vulnerability/MAL-2026-22284 | 2026-12-22 | verified |
+| npm | @okkishops/social-cli-darwin-arm64 | * | MAL-2026-22292 | https://osv.dev/vulnerability/MAL-2026-22292 | 2026-12-22 | verified |
+| npm | @okkishops/aireach-cli-darwin-arm64 | * | MAL-2026-22285 | https://osv.dev/vulnerability/MAL-2026-22285 | 2026-12-22 | verified |
+| npm | @okkishops/aireach-cli-linux-arm64 | * | MAL-2026-22287 | https://osv.dev/vulnerability/MAL-2026-22287 | 2026-12-22 | verified |
+| npm | @okki-aireach/aireach-cli-windows-ia32 | * | MAL-2026-22279 | https://osv.dev/vulnerability/MAL-2026-22279 | 2026-12-22 | verified |
+| npm | @okkishops/aireach-cli-darwin-x64 | * | MAL-2026-22286 | https://osv.dev/vulnerability/MAL-2026-22286 | 2026-12-22 | verified |
+| npm | @okki-aireach/aireach-cli-linux-arm64 | * | MAL-2026-22273 | https://osv.dev/vulnerability/MAL-2026-22273 | 2026-12-22 | verified |
+| npm | @okki-aireach/aireach-cli-win32 | * | MAL-2026-22277 | https://osv.dev/vulnerability/MAL-2026-22277 | 2026-12-22 | verified |
+| npm | @okkishops/social-cli-linux-x64 | * | MAL-2026-22294 | https://osv.dev/vulnerability/MAL-2026-22294 | 2026-12-22 | verified |
+| npm | @okkishops/aireach-cli-windows-ia32 | * | MAL-2026-22289 | https://osv.dev/vulnerability/MAL-2026-22289 | 2026-12-22 | verified |
+| npm | @okki-aireach/aireach-cli-windows-x64 | * | MAL-2026-22280 | https://osv.dev/vulnerability/MAL-2026-22280 | 2026-12-22 | verified |
+| npm | @okkishops/social-cli-win32-x64 | * | MAL-2026-22295 | https://osv.dev/vulnerability/MAL-2026-22295 | 2026-12-22 | verified |
+| npm | @okki-aireach/aireach-cli-win64 | * | MAL-2026-22278 | https://osv.dev/vulnerability/MAL-2026-22278 | 2026-12-22 | verified |
+| npm | @okki-aireach/aireach-cli-mac-arm64 | * | MAL-2026-22275 | https://osv.dev/vulnerability/MAL-2026-22275 | 2026-12-22 | verified |
+| npm | @okkishops/aireach-cli-linux-x64 | * | MAL-2026-22288 | https://osv.dev/vulnerability/MAL-2026-22288 | 2026-12-22 | verified |
+| npm | @okkishops/social-cli | * | MAL-2026-22291 | https://osv.dev/vulnerability/MAL-2026-22291 | 2026-12-22 | verified |
+| npm | @okki-aireach/aireach-cli-linux-x64 | * | MAL-2026-22274 | https://osv.dev/vulnerability/MAL-2026-22274 | 2026-12-22 | verified |
+| npm | @okki-global/okki-go-taroball | * | MAL-2026-22283 | https://osv.dev/vulnerability/MAL-2026-22283 | 2026-12-22 | verified |
+| npm | @okki-aireach/aireach-cli | * | MAL-2026-22270 | https://osv.dev/vulnerability/MAL-2026-22270 | 2026-12-22 | verified |
+| npm | @okkishops/aireach-cli-windows-x64 | * | MAL-2026-22290 | https://osv.dev/vulnerability/MAL-2026-22290 | 2026-12-22 | verified |
+| npm | @okkishops/social-cli-darwin-x64 | * | MAL-2026-22293 | https://osv.dev/vulnerability/MAL-2026-22293 | 2026-12-22 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
