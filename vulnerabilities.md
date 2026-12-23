@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-23T17:47:30Z -->
+<!-- vigil:updated=2026-12-23T23:42:00Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -2114,6 +2114,22 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | @johnruff215-dev/solana-wallet-tracker | * | GHSA-pv96-mh9f-g53v | https://github.com/advisories/GHSA-pv96-mh9f-g53v | 2026-12-23 | verified |
 | npm | @notrainer/nobtrainer-sdk | * | GHSA-23q5-m4gh-xvv5 | https://github.com/advisories/GHSA-23q5-m4gh-xvv5 | 2026-12-23 | verified |
 | npm | supunfernando-baileys | 0.0.16, 0.0.17, 0.0.18, 0.0.19, 0.0.20, 0.0.22, 0.0.23, 0.0.24 | GHSA-6vxf-36jm-44c8 | https://github.com/advisories/GHSA-6vxf-36jm-44c8 | 2026-12-23 | verified |
+| npm | @dcdavidev/thehouse-win32-x64 | 2.9.1 | MAL-2026-22304 | https://osv.dev/vulnerability/MAL-2026-22304 | 2026-12-23 | verified |
+| npm | lane-m-ws-be8706 | * | MAL-2026-22306 | https://osv.dev/vulnerability/MAL-2026-22306 | 2026-12-23 | verified |
+| npm | quiet-lantern-ae19c5 | * | MAL-2026-22308 | https://osv.dev/vulnerability/MAL-2026-22308 | 2026-12-23 | verified |
+| npm | quiet-lantern-a88c | * | MAL-2026-22307 | https://osv.dev/vulnerability/MAL-2026-22307 | 2026-12-23 | verified |
+| npm | tiny-redwood-ae19c5 | * | MAL-2026-22309 | https://osv.dev/vulnerability/MAL-2026-22309 | 2026-12-23 | verified |
+| npm | lane-m-snackager-clean2 | * | GHSA-cfcf-pm7c-67pf | https://github.com/advisories/GHSA-cfcf-pm7c-67pf | 2026-12-23 | verified |
+| npm | lane-m-snackager-probe | * | GHSA-8p5g-2jx8-x9j8 | https://github.com/advisories/GHSA-8p5g-2jx8-x9j8 | 2026-12-23 | verified |
+| npm | lane-m-snackager-clean | * | GHSA-m7qj-jjq2-f352 | https://github.com/advisories/GHSA-m7qj-jjq2-f352 | 2026-12-23 | verified |
+| npm | lane-m2-snackager-probe | * | GHSA-2qqc-p8vh-g66q | https://github.com/advisories/GHSA-2qqc-p8vh-g66q | 2026-12-23 | verified |
+| npm | lane-m2-probe-late | * | GHSA-w6g2-xchc-xq77 | https://github.com/advisories/GHSA-w6g2-xchc-xq77 | 2026-12-23 | verified |
+| npm | quiet-lantern-e9db | * | GHSA-cvpm-m95p-8g2v | https://github.com/advisories/GHSA-cvpm-m95p-8g2v | 2026-12-23 | verified |
+| npm | quiet-lantern-b4f6 | * | GHSA-r7w7-6qc2-5rw4 | https://github.com/advisories/GHSA-r7w7-6qc2-5rw4 | 2026-12-23 | verified |
+| npm | quiet-lantern-741e | * | GHSA-p483-fx22-3h75 | https://github.com/advisories/GHSA-p483-fx22-3h75 | 2026-12-23 | verified |
+| npm | supunfernando-baileys | * | GHSA-vjxg-5m5g-7rq5 | https://github.com/advisories/GHSA-vjxg-5m5g-7rq5 | 2026-12-23 | verified |
+| npm | test-forge-utils-helper | * | GHSA-v384-jxxm-qj8c | https://github.com/advisories/GHSA-v384-jxxm-qj8c | 2026-12-23 | verified |
+| npm | @xzipss/baileys | * | GHSA-97vc-v8xc-g89f | https://github.com/advisories/GHSA-97vc-v8xc-g89f | 2026-12-23 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
