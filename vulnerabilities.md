@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-22T23:45:16Z -->
+<!-- vigil:updated=2026-12-23T09:43:09Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -2100,6 +2100,8 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | @okki-aireach/aireach-cli | * | MAL-2026-22270 | https://osv.dev/vulnerability/MAL-2026-22270 | 2026-12-22 | verified |
 | npm | @okkishops/aireach-cli-windows-x64 | * | MAL-2026-22290 | https://osv.dev/vulnerability/MAL-2026-22290 | 2026-12-22 | verified |
 | npm | @okkishops/social-cli-darwin-x64 | * | MAL-2026-22293 | https://osv.dev/vulnerability/MAL-2026-22293 | 2026-12-22 | verified |
+| npm | termtint | 1.0.0, 1.0.1, 1.0.2 | MAL-2026-22296 | https://osv.dev/vulnerability/MAL-2026-22296 | 2026-12-23 | verified |
+| npm | @vinzzstarid/baileys | 7.0.4 | MAL-2026-22297 | https://osv.dev/vulnerability/MAL-2026-22297 | 2026-12-23 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
