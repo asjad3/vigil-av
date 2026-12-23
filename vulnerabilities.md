@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-23T09:43:09Z -->
+<!-- vigil:updated=2026-12-23T17:47:30Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -2102,6 +2102,18 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | @okkishops/social-cli-darwin-x64 | * | MAL-2026-22293 | https://osv.dev/vulnerability/MAL-2026-22293 | 2026-12-22 | verified |
 | npm | termtint | 1.0.0, 1.0.1, 1.0.2 | MAL-2026-22296 | https://osv.dev/vulnerability/MAL-2026-22296 | 2026-12-23 | verified |
 | npm | @vinzzstarid/baileys | 7.0.4 | MAL-2026-22297 | https://osv.dev/vulnerability/MAL-2026-22297 | 2026-12-23 | verified |
+| npm | @notrainer/nobtrainer-sdk | 1.0.2, 1.0.3, 1.0.4, 1.0.5 | MAL-2026-18446 | https://osv.dev/vulnerability/MAL-2026-18446 | 2026-12-23 | verified |
+| npm | orbitron-cli | 1.0.1 | MAL-2026-16012 | https://osv.dev/vulnerability/MAL-2026-16012 | 2026-12-23 | verified |
+| npm | @johnruff215-dev/solana-wallet-tracker | 1.0.0, 1.0.1 | MAL-2026-18444 | https://osv.dev/vulnerability/MAL-2026-18444 | 2026-12-23 | verified |
+| npm | agent-free | * | GHSA-jx33-532g-92jj | https://github.com/advisories/GHSA-jx33-532g-92jj | 2026-12-23 | verified |
+| npm | prime-coding-agent | * | GHSA-8rc7-cm2r-2xgp | https://github.com/advisories/GHSA-8rc7-cm2r-2xgp | 2026-12-23 | verified |
+| npm | codebuff-cli | * | GHSA-x82r-vw2x-767r | https://github.com/advisories/GHSA-x82r-vw2x-767r | 2026-12-23 | verified |
+| npm | replit-agent | * | GHSA-4g63-ffv8-j9xh | https://github.com/advisories/GHSA-4g63-ffv8-j9xh | 2026-12-23 | verified |
+| npm | orbitron-tui | * | GHSA-cx4f-xhjc-wpv6 | https://github.com/advisories/GHSA-cx4f-xhjc-wpv6 | 2026-12-23 | verified |
+| npm | rapyd-client | 1.0.0 | GHSA-j2p6-333w-vpwg | https://github.com/advisories/GHSA-j2p6-333w-vpwg | 2026-12-23 | verified |
+| npm | @johnruff215-dev/solana-wallet-tracker | * | GHSA-pv96-mh9f-g53v | https://github.com/advisories/GHSA-pv96-mh9f-g53v | 2026-12-23 | verified |
+| npm | @notrainer/nobtrainer-sdk | * | GHSA-23q5-m4gh-xvv5 | https://github.com/advisories/GHSA-23q5-m4gh-xvv5 | 2026-12-23 | verified |
+| npm | supunfernando-baileys | 0.0.16, 0.0.17, 0.0.18, 0.0.19, 0.0.20, 0.0.22, 0.0.23, 0.0.24 | GHSA-6vxf-36jm-44c8 | https://github.com/advisories/GHSA-6vxf-36jm-44c8 | 2026-12-23 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
