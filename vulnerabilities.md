@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-23T23:42:00Z -->
+<!-- vigil:updated=2026-12-24T09:58:46Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -2130,6 +2130,17 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | supunfernando-baileys | * | GHSA-vjxg-5m5g-7rq5 | https://github.com/advisories/GHSA-vjxg-5m5g-7rq5 | 2026-12-23 | verified |
 | npm | test-forge-utils-helper | * | GHSA-v384-jxxm-qj8c | https://github.com/advisories/GHSA-v384-jxxm-qj8c | 2026-12-23 | verified |
 | npm | @xzipss/baileys | * | GHSA-97vc-v8xc-g89f | https://github.com/advisories/GHSA-97vc-v8xc-g89f | 2026-12-23 | verified |
+| npm | @invulnerabile/baileys | 1.0.0 | MAL-2026-22310 | https://osv.dev/vulnerability/MAL-2026-22310 | 2026-12-24 | verified |
+| npm | @revizahoshii/baileys | 0.3.18, 0.4.0, 0.4.1, 0.4.2, 0.5.0, 0.5.1, 0.5.2, 0.5.3, 0.5.4 | MAL-2026-17375 | https://osv.dev/vulnerability/MAL-2026-17375 | 2026-12-24 | verified |
+| npm | @vinxwhy1st/bails | 2.0.0 | MAL-2026-18908 | https://osv.dev/vulnerability/MAL-2026-18908 | 2026-12-24 | verified |
+| npm | mzazibaileys | 2.3.0, 2.3.1, 2.3.2 | MAL-2026-22311 | https://osv.dev/vulnerability/MAL-2026-22311 | 2026-12-24 | verified |
+| npm | @thunderx/baileys | 2.0.0 | MAL-2026-18904 | https://osv.dev/vulnerability/MAL-2026-18904 | 2026-12-24 | verified |
+| npm | kaileys | 7.0.0-rc11 | MAL-2026-20779 | https://osv.dev/vulnerability/MAL-2026-20779 | 2026-12-24 | verified |
+| npm | @mivesensei/baileys | 0.4.2 | MAL-2026-17368 | https://osv.dev/vulnerability/MAL-2026-17368 | 2026-12-24 | verified |
+| npm | @baileysmod-ubed/baileys | 0.3.18, 0.3.19 | MAL-2026-19981 | https://osv.dev/vulnerability/MAL-2026-19981 | 2026-12-24 | verified |
+| npm | ichigokurosaki-baileys | 1.0.0 | MAL-2026-18687 | https://osv.dev/vulnerability/MAL-2026-18687 | 2026-12-24 | verified |
+| npm | @nakanoo/baileys | 1.0.0, 1.0.1 | MAL-2026-20712 | https://osv.dev/vulnerability/MAL-2026-20712 | 2026-12-24 | verified |
+| npm | @erlanzz/baileys | 1.0.0 | MAL-2026-17440 | https://osv.dev/vulnerability/MAL-2026-17440 | 2026-12-24 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
