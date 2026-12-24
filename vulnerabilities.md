@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-24T09:58:46Z -->
+<!-- vigil:updated=2026-12-24T17:37:03Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -2141,6 +2141,16 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | ichigokurosaki-baileys | 1.0.0 | MAL-2026-18687 | https://osv.dev/vulnerability/MAL-2026-18687 | 2026-12-24 | verified |
 | npm | @nakanoo/baileys | 1.0.0, 1.0.1 | MAL-2026-20712 | https://osv.dev/vulnerability/MAL-2026-20712 | 2026-12-24 | verified |
 | npm | @erlanzz/baileys | 1.0.0 | MAL-2026-17440 | https://osv.dev/vulnerability/MAL-2026-17440 | 2026-12-24 | verified |
+| npm | mtsso-token-exchange | 1.0.0, 3.4.0, 99.0.0 | MAL-2026-22329 | https://osv.dev/vulnerability/MAL-2026-22329 | 2026-12-24 | verified |
+| npm | mtsso-skills-official | 10.1.0 | MAL-2026-22328 | https://osv.dev/vulnerability/MAL-2026-22328 | 2026-12-24 | verified |
+| npm | mtsso-identity-skills-official | 10.1.0 | MAL-2026-22326 | https://osv.dev/vulnerability/MAL-2026-22326 | 2026-12-24 | verified |
+| npm | oa-skill | 10.1.0 | MAL-2026-22330 | https://osv.dev/vulnerability/MAL-2026-22330 | 2026-12-24 | verified |
+| npm | ip-simple-helper | 1.0.0 | MAL-2026-22325 | https://osv.dev/vulnerability/MAL-2026-22325 | 2026-12-24 | verified |
+| npm | mtsso-introspect-token | 10.1.0 | MAL-2026-22327 | https://osv.dev/vulnerability/MAL-2026-22327 | 2026-12-24 | verified |
+| npm | dsh-whaley | 0.6.0, 0.6.1 | MAL-2026-22333 | https://osv.dev/vulnerability/MAL-2026-22333 | 2026-12-24 | verified |
+| npm | dsh-plugin-realtime-agent | 0.0.3 | GHSA-6cvj-q4mm-j86v | https://github.com/advisories/GHSA-6cvj-q4mm-j86v | 2026-12-24 | verified |
+| npm | @khafaxyz2010/baileys | * | GHSA-h5mm-c65m-7jjg | https://github.com/advisories/GHSA-h5mm-c65m-7jjg | 2026-12-24 | verified |
+| npm | @vantaloom/plugin-conversations | 3.3.0-win32-x64 | GHSA-qhhp-j634-xjq4 | https://github.com/advisories/GHSA-qhhp-j634-xjq4 | 2026-12-24 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
