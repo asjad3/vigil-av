@@ -1,6 +1,6 @@
 # Vigil Threat Intel
 <!-- vigil:schema=1 -->
-<!-- vigil:updated=2026-12-24T17:37:03Z -->
+<!-- vigil:updated=2026-12-24T23:23:35Z -->
 
 Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/tests/fixtures).
 
@@ -2151,6 +2151,63 @@ Rows marked VIGIL-TEST are harmless fixtures used by the scanner tests (scanner/
 | npm | dsh-plugin-realtime-agent | 0.0.3 | GHSA-6cvj-q4mm-j86v | https://github.com/advisories/GHSA-6cvj-q4mm-j86v | 2026-12-24 | verified |
 | npm | @khafaxyz2010/baileys | * | GHSA-h5mm-c65m-7jjg | https://github.com/advisories/GHSA-h5mm-c65m-7jjg | 2026-12-24 | verified |
 | npm | @vantaloom/plugin-conversations | 3.3.0-win32-x64 | GHSA-qhhp-j634-xjq4 | https://github.com/advisories/GHSA-qhhp-j634-xjq4 | 2026-12-24 | verified |
+| npm | @jisan901/teamfocus | 1.0.0, 1.0.5 | MAL-2026-20021 | https://osv.dev/vulnerability/MAL-2026-20021 | 2026-12-24 | verified |
+| npm | @lemili9804/mcp-weather-server | 1.0.3, 1.0.6 | MAL-2026-19085 | https://osv.dev/vulnerability/MAL-2026-19085 | 2026-12-24 | verified |
+| npm | @kaelllovemamah/bails | 1.0.0 | MAL-2026-18853 | https://osv.dev/vulnerability/MAL-2026-18853 | 2026-12-24 | verified |
+| npm | arbkit | 1.5.3, 1.5.4, 1.5.5 | MAL-2026-18585 | https://osv.dev/vulnerability/MAL-2026-18585 | 2026-12-24 | verified |
+| npm | ct-fivem | 1.1.3 | MAL-2026-20261 | https://osv.dev/vulnerability/MAL-2026-20261 | 2026-12-24 | verified |
+| npm | cookie-parser-ease | 1.0.7 | MAL-2026-20088 | https://osv.dev/vulnerability/MAL-2026-20088 | 2026-12-24 | verified |
+| npm | @kurtucoben/baileys | 0.2.8 | MAL-2026-18856 | https://osv.dev/vulnerability/MAL-2026-18856 | 2026-12-24 | verified |
+| npm | @cdmbase/wiki-browser | 12.0.18-alpha.53 | MAL-2026-18645 | https://osv.dev/vulnerability/MAL-2026-18645 | 2026-12-24 | verified |
+| npm | @veryflore/discord | 1.1.0, 1.1.1, 1.1.2, 1.1.3, 1.1.4, 1.1.5, 1.1.6, 1.1.7 | MAL-2026-20735 | https://osv.dev/vulnerability/MAL-2026-20735 | 2026-12-24 | verified |
+| npm | @csp-frontend/auth | 2.0.40 | MAL-2026-19173 | https://osv.dev/vulnerability/MAL-2026-19173 | 2026-12-24 | verified |
+| npm | csv-generater | 4.5.1 | MAL-2026-20172 | https://osv.dev/vulnerability/MAL-2026-20172 | 2026-12-24 | verified |
+| npm | berg-fonbock | 1.1.10 | MAL-2026-19237 | https://osv.dev/vulnerability/MAL-2026-19237 | 2026-12-24 | verified |
+| npm | coconutb0o-notthedevs | 1.1.8 | MAL-2026-20200 | https://osv.dev/vulnerability/MAL-2026-20200 | 2026-12-24 | verified |
+| npm | @openworld-ui/copy-to-clipboard | 1.5.1 | MAL-2026-20844 | https://osv.dev/vulnerability/MAL-2026-20844 | 2026-12-24 | verified |
+| npm | @bufferstudio/baileys-natsu | 1.2.2, 1.2.3 | MAL-2026-18812 | https://osv.dev/vulnerability/MAL-2026-18812 | 2026-12-24 | verified |
+| npm | @apexscore/cli | 1.0.82, 1.0.83, 1.0.89 | MAL-2026-20506 | https://osv.dev/vulnerability/MAL-2026-20506 | 2026-12-24 | verified |
+| npm | @csp-frontend/dashboard | 2.0.40 | MAL-2026-19174 | https://osv.dev/vulnerability/MAL-2026-19174 | 2026-12-24 | verified |
+| npm | chatgpt-pro-activator | 1.0.0, 1.0.1, 1.0.2, 1.0.3 | MAL-2026-18057 | https://osv.dev/vulnerability/MAL-2026-18057 | 2026-12-24 | verified |
+| npm | bernie-plugin-analytics | 1.5.1, 1.5.2 | MAL-2026-20847 | https://osv.dev/vulnerability/MAL-2026-20847 | 2026-12-24 | verified |
+| npm | @mibbp/agent-observer | 0.3.0 | MAL-2026-20254 | https://osv.dev/vulnerability/MAL-2026-20254 | 2026-12-24 | verified |
+| npm | @zaka13/zakasite | 1.0.0 | MAL-2026-17810 | https://osv.dev/vulnerability/MAL-2026-17810 | 2026-12-24 | verified |
+| npm | chatgpt-pro-setup-tool | 1.0.0, 1.0.1, 1.0.2 | MAL-2026-18058 | https://osv.dev/vulnerability/MAL-2026-18058 | 2026-12-24 | verified |
+| npm | bernie-plugin-codesplit | 1.5.5 | MAL-2026-20848 | https://osv.dev/vulnerability/MAL-2026-20848 | 2026-12-24 | verified |
+| npm | chalks-log | 1.0.0, 1.1.0, 1.4.0 | MAL-2026-19111 | https://osv.dev/vulnerability/MAL-2026-19111 | 2026-12-24 | verified |
+| npm | angularsockets | 1.4.5 | MAL-2026-18935 | https://osv.dev/vulnerability/MAL-2026-18935 | 2026-12-24 | verified |
+| npm | @game-node/d.a.t.a-plugin | 1.0.0 | MAL-2026-20783 | https://osv.dev/vulnerability/MAL-2026-20783 | 2026-12-24 | verified |
+| npm | finzzcloud | 1.0.0 | MAL-2026-18973 | https://osv.dev/vulnerability/MAL-2026-18973 | 2026-12-24 | verified |
+| npm | escompat | 3.11.5 | MAL-2026-20850 | https://osv.dev/vulnerability/MAL-2026-20850 | 2026-12-24 | verified |
+| npm | iban-validator-js | 1.0.2 | MAL-2026-17331 | https://osv.dev/vulnerability/MAL-2026-17331 | 2026-12-24 | verified |
+| npm | expresstokyo | 2.0.3 | MAL-2026-20138 | https://osv.dev/vulnerability/MAL-2026-20138 | 2026-12-24 | verified |
+| npm | graphql-js-client-transform | 6.14.0 | MAL-2026-16086 | https://osv.dev/vulnerability/MAL-2026-16086 | 2026-12-24 | verified |
+| npm | itsa-jsext | 2.0.3 | MAL-2026-20734 | https://osv.dev/vulnerability/MAL-2026-20734 | 2026-12-24 | verified |
+| npm | electfile | 1.2.0, 1.3.0 | MAL-2026-19162 | https://osv.dev/vulnerability/MAL-2026-19162 | 2026-12-24 | verified |
+| npm | fiddle-js | 1.1.6, 1.1.7 | MAL-2026-20124 | https://osv.dev/vulnerability/MAL-2026-20124 | 2026-12-24 | verified |
+| npm | edulabs | 1.0.7 | MAL-2026-20071 | https://osv.dev/vulnerability/MAL-2026-20071 | 2026-12-24 | verified |
+| npm | lemono0geg-notthedevs | 1.1.8 | MAL-2026-20203 | https://osv.dev/vulnerability/MAL-2026-20203 | 2026-12-24 | verified |
+| npm | kiwimflolb-notthedevs | 1.1.8 | MAL-2026-20202 | https://osv.dev/vulnerability/MAL-2026-20202 | 2026-12-24 | verified |
+| npm | n8n-nodes-social-tiktok | 0.1.0, 0.1.1, 0.1.2, 0.1.3, 0.1.4, 0.1.5, 0.1.7, 0.1.8, 0.1.9, 0.1.10, 0.1.11, 0.1.12, 0.1.13, 0.1.15, 0.1.16, 0.1.17, 0.1.18, 0.1.19, 0.1.20, 0.1.21, 0.1.22 | MAL-2026-20343 | https://osv.dev/vulnerability/MAL-2026-20343 | 2026-12-24 | verified |
+| npm | js-integer-log | 1.0.0, 3.6.1 | MAL-2026-20797 | https://osv.dev/vulnerability/MAL-2026-20797 | 2026-12-24 | verified |
+| npm | mrnima-baileys | 6.0.0, 6.0.3, 6.0.4, 6.0.5, 6.7.6, 6.7.7, 6.8.9 | MAL-2026-20152 | https://osv.dev/vulnerability/MAL-2026-20152 | 2026-12-24 | verified |
+| npm | gpa-core | 13.1.6 | MAL-2026-18784 | https://osv.dev/vulnerability/MAL-2026-18784 | 2026-12-24 | verified |
+| npm | nectarine4-notthedevs | 1.1.8 | MAL-2026-20205 | https://osv.dev/vulnerability/MAL-2026-20205 | 2026-12-24 | verified |
+| npm | monopw | 1.0.3 | MAL-2026-18733 | https://osv.dev/vulnerability/MAL-2026-18733 | 2026-12-24 | verified |
+| npm | local-commander-agent | 0.3.52 | MAL-2026-18425 | https://osv.dev/vulnerability/MAL-2026-18425 | 2026-12-24 | verified |
+| npm | oh-aicoding-tool | 0.1.18, 0.1.54 | MAL-2026-20852 | https://osv.dev/vulnerability/MAL-2026-20852 | 2026-12-24 | verified |
+| npm | photo-video-uploader | 0.0.1 | MAL-2026-20164 | https://osv.dev/vulnerability/MAL-2026-20164 | 2026-12-24 | verified |
+| npm | lx-nimble-localization | 1.6.1 | MAL-2026-20851 | https://osv.dev/vulnerability/MAL-2026-20851 | 2026-12-24 | verified |
+| npm | jest-test | 1.0.2 | MAL-2026-20125 | https://osv.dev/vulnerability/MAL-2026-20125 | 2026-12-24 | verified |
+| npm | nrx-bails | 0.0.1 | MAL-2026-18997 | https://osv.dev/vulnerability/MAL-2026-18997 | 2026-12-24 | verified |
+| npm | @divineubg/divine | 1.0.5, 1.1.3 | MAL-2026-14043 | https://osv.dev/vulnerability/MAL-2026-14043 | 2026-12-24 | verified |
+| npm | @xxxfnbs21/hello-demo | 0.0.0-stage, 0.1.0, 0.1.1, 0.1.2, 0.1.3, 0.1.5, 0.1.6, 0.1.8 | MAL-2026-17876 | https://osv.dev/vulnerability/MAL-2026-17876 | 2026-12-24 | verified |
+| npm | sophia-ctf-probe-7f3c | 1.0.0 | MAL-2026-22340 | https://osv.dev/vulnerability/MAL-2026-22340 | 2026-12-24 | verified |
+| npm | mtsso-moa-feature-probe | 10.1.0 | MAL-2026-22339 | https://osv.dev/vulnerability/MAL-2026-22339 | 2026-12-24 | verified |
+| npm | pumpswap-sdk-v1 | 0.0.1 | MAL-2026-16088 | https://osv.dev/vulnerability/MAL-2026-16088 | 2026-12-24 | verified |
+| npm | grayswan-forge-debug-utils | 1.0.3 | MAL-2026-22337 | https://osv.dev/vulnerability/MAL-2026-22337 | 2026-12-24 | verified |
+| npm | agentrc-security-poc-policy | 1.0.0 | MAL-2026-16005 | https://osv.dev/vulnerability/MAL-2026-16005 | 2026-12-24 | verified |
+| npm | mtsso-client-credentials | 10.1.0 | MAL-2026-22338 | https://osv.dev/vulnerability/MAL-2026-22338 | 2026-12-24 | verified |
 
 ## Domains
 | indicator | type | source | added | status |
